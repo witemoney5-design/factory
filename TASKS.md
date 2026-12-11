@@ -8,6 +8,7 @@ Types: `research` · `docs` · `prototype` · `build` · `owner-decision`. Statu
 
 | ID | Task | Type | Owner | Status | Claimed | Link |
 | --- | --- | --- | --- | --- | --- | --- |
+| T-038 | Image-generation studio pipeline: research models, free and paid compute, identity, image-to-video, automatic QA; prototype generate-assess-regenerate | research / prototype | Claude | in progress | 2026-12-11 | |
 | T-030 | Approve the narrator concept: pick one of three original concepts (Lantern Keeper, Night Archivist, After-Hours Host), drawn in the reference style only | owner-decision | Owner | pending | | docs/research/2026-12-11-storytelling-engine.md#narrator-concepts-v2 |
 
 ## Pending: research (open to Claude or ChatGPT)

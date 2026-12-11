@@ -34,8 +34,8 @@ Both assistants follow [AGENTS.md](AGENTS.md): claim work in [TASKS.md](TASKS.md
 | [RESEARCH.md](RESEARCH.md) | Verified findings, corrections, open questions and sources |
 | [CHANGELOG.md](CHANGELOG.md) | History of every change to this repository |
 | [docs/research/](docs/research/) | The full research reports |
-| [prototypes/](prototypes/) | Research prototypes: style tests, mascot concepts, the character system, the storytelling engine pilot |
+| [prototypes/](prototypes/) | Research prototypes: style tests, mascot concepts, the character system, the storytelling engine pilot, the image-generation studio |
 
 ## Planned stack (not yet built)
 
-Oracle Always Free Arm VM (Ubuntu 24.04) · TypeScript on Node 22 · Remotion 4 · FFmpeg · Kokoro-82M (local voice) · whisper.cpp (local word timings) · SQLite · YouTube Data API · Metricool or manual posting for TikTok · a private iPhone control panel (PWA).
+Oracle Always Free Arm VM (Ubuntu 24.04) · TypeScript on Node 22 · Remotion 4 · FFmpeg · open anime and cinematic image models with automatic QA, run on free or rented GPUs (see [the image pipeline research](docs/research/2026-12-11-image-pipeline.md)) · Kokoro-82M (local voice) · whisper.cpp (local word timings) · SQLite · YouTube Data API · Metricool or manual posting for TikTok · a private iPhone control panel (PWA).

@@ -1,0 +1,12 @@
+{
+  "model": { "file": "models/animagine-xl-4.0-opt.safetensors", "config": "cagliostrolab/animagine-xl-4.0", "name": "Animagine XL 4.0 Opt", "license": "CreativeML Open RAIL++-M" },
+  "defaults": {
+    "quality": "masterpiece, high score, great score, absurdres",
+    "negative": "lowres, text, error, cropped, worst quality, low quality, low score, bad score, average score, signature, watermark, username, blurry, 1girl, 1boy, people",
+    "width": 832, "height": 1216, "steps": 26, "cfg": 5, "candidates": 1, "max_rounds": 2, "pass": 0.65
+  },
+  "shots": [
+    { "id": "env-hallway", "prompt": "scenery, no humans, indoors, apartment hallway, night, dark, wooden door at end of hallway, light under door, picture frame, carpet, one-point perspective, dim lighting, horror (theme), cinematic lighting", "require": ["scenery", "no humans", "door", "indoors"], "heads": 0 },
+    { "id": "env-kitchen", "prompt": "scenery, no humans, indoors, kitchen, night, moonlight through window, wooden table, two mugs, steam, wall clock, chair, dark, blue theme, cinematic lighting, still life", "require": ["scenery", "no humans", "kitchen", "table", "mug"], "heads": 0 }
+  ]
+}

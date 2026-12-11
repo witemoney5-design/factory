@@ -1,0 +1,12 @@
+{
+  "model": { "file": "models/animagine-xl-4.0-opt.safetensors", "config": "cagliostrolab/animagine-xl-4.0", "name": "Animagine XL 4.0 Opt", "license": "CreativeML Open RAIL++-M" },
+  "defaults": {
+    "quality": "masterpiece, high score, great score, absurdres",
+    "negative": "lowres, bad anatomy, bad hands, text, error, cropped, worst quality, low quality, low score, bad score, average score, signature, watermark, username, blurry, child, 1girl",
+    "width": 1216, "height": 832, "steps": 26, "cfg": 5, "candidates": 1, "max_rounds": 1, "pass": 0.0
+  },
+  "shots": [
+    { "id": "sheet-keeper", "prompt": "reference sheet, multiple views, from front, from side, from behind, 1boy, male focus, original, adult, black hair, long hair, low ponytail, hair over one eye, green streak, green eyes, long white coat, green trim, black boots, holding lantern, full body, simple background, white background",
+      "require": ["reference sheet", "multiple views", "black hair", "white coat"], "heads": 3 }
+  ]
+}

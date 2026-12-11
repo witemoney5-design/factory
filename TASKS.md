@@ -9,7 +9,8 @@ Types: `research` · `docs` · `prototype` · `build` · `owner-decision`. Statu
 | ID | Task | Type | Owner | Status | Claimed | Link |
 | --- | --- | --- | --- | --- | --- | --- |
 | T-038 | Image-generation studio pipeline: research models, free and paid compute, identity, image-to-video, automatic QA; prototype generate-assess-regenerate | research / prototype | Claude | in progress | 2026-12-11 | |
-| T-030 | Approve the narrator concept: pick one of three original concepts (Lantern Keeper, Night Archivist, After-Hours Host), drawn in the reference style only | owner-decision | Owner | pending | | docs/research/2026-12-11-storytelling-engine.md#narrator-concepts-v2 |
+| T-030 | Approve the narrator concept: pick one of the three generated concepts (v3: Lantern Keeper, Night Archivist, After-Hours Host); the code-drawn v2 sheets were rejected by the owner | owner-decision | Owner | pending | | docs/research/2026-12-11-image-pipeline.md |
+| T-039 | Approve GPU compute: a Modal account (free $30 monthly credit; check whether a card is needed) and, later, an hourly GPU rental with a monthly cap you set | owner-decision | Owner | pending | | docs/research/2026-12-11-image-pipeline.md#2-compute-free-allowances-cheap-rental-and-oracle |
 
 ## Pending: research (open to Claude or ChatGPT)
 
@@ -29,7 +30,11 @@ Types: `research` · `docs` · `prototype` · `build` · `owner-decision`. Statu
 | ID | Task | Type | Owner | Status | Claimed | Link |
 | --- | --- | --- | --- | --- | --- | --- |
 | T-033 | Verify Chatterbox TTS licence from its repository; measure CPU speed and emotional range against Kokoro | research | unassigned | pending | | |
-| T-034 | Cut-out narrator pipeline: layered SVG from Inkscape (parts named by convention) loaded onto the cast rig with lip sync and identity lock | prototype | unassigned | blocked by T-030 | | |
+| T-034 | Layering of generated art: cut out characters, background plates and depth for 2.5D camera and lighting in Remotion; inpainted mouth and eye variants with Rhubarb lip sync (replaces the Inkscape cut-out plan) | prototype | unassigned | blocked by T-030 | | |
+| T-041 | Narrator model sheet (turnaround, expressions, outfit details) and character LoRA; extend the identity lock with the LoRA and CCIP checks | prototype | unassigned | blocked by T-030, T-039 | | |
+| T-042 | Image-to-video test: Wan 2.2 I2V with Lightning LoRAs on a GPU; measure time and cost per second; per-frame identity and flicker QA | prototype | unassigned | blocked by T-039 | | |
+| T-043 | Shot-list and prompt builder: beat sheet to keyframe prompts (characters, location bible, lighting and camera vocabulary) | prototype | unassigned | pending | | |
+| T-044 | Vision-language judge for composition and hands (local Qwen-VL on the GPU worker; Claude vision only for final checks) | research | unassigned | pending | | |
 | T-035 | Series bible and continuity file; a beat-sheet validator (hook timing, clues before twist, one target feeling) | prototype | unassigned | pending | | |
 | T-037 | Recorded CC0 sound starter pack (footsteps, doors, cloth, voices) with licence records | research | unassigned | pending | | |
 
@@ -48,7 +53,6 @@ Types: `research` · `docs` · `prototype` · `build` · `owner-decision`. Statu
 | T-018 | Approve the start of Phase 0 | owner-decision | Owner | pending | | |
 | T-031 | Choose the narrator's permanent voice (Kokoro voice, a consenting voice actor via Chatterbox, or the owner) | owner-decision | Owner | pending | | docs/research/2026-12-11-storytelling-engine.md#4-voice |
 | T-032 | Audience and intensity: horror episodes set "not made for kids"; how far scares may go (implied vs shown) | owner-decision | Owner | pending | | docs/research/2026-12-11-storytelling-engine.md#7-platform-policy |
-| T-036 | Art route for the narrator: draw it yourself, a volunteer, or a paid artist for the model sheet and parts (spending needs approval) | owner-decision | Owner | pending | | docs/research/2026-12-11-storytelling-engine.md#5-reaching-the-anime-look |
 
 ## Blocked until Phase 0 is approved
 
@@ -68,6 +72,7 @@ Types: `research` · `docs` · `prototype` · `build` · `owner-decision`. Statu
 | 2026-12-10 | Claude and ChatGPT collaborate through this repository; no application development yet |
 | 2026-12-11 | The repository may be public |
 | 2026-12-11 | One permanent original narrator; voice, look and brand never rotate between videos. Research and prototyping continue before deployment |
+| 2026-12-11 | Professional anime and cinematic artwork from an image-generation pipeline; no characters drawn with code; image-to-video allowed; FACTORY to operate like an autonomous animation studio (DEC-022). The code-drawn concept sheets were rejected. T-036 (who draws the narrator) is closed by this decision |
 | 2026-12-11 | The HOSHI reference sheet is a style guide only (cel shading, palette, sheet layout); the narrator is a new original design |
 | 2026-12-11 | FACTORY becomes an animated storytelling media brand: original horror, suspense, mystery, emotional, wholesome and science-fiction stories with twists; videos should feel like miniature animated movies. Narrator style target: the owner's anime reference sheet (see CREATIVE-DIRECTION.md). T-025 (choose Sepi, Bramble or Glim) superseded by T-030 |
 

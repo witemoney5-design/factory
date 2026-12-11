@@ -1,0 +1,76 @@
+"""FACTORY studio: generate -> assess -> select -> regenerate.
+
+One job file describes shots. For each shot the script renders N candidates with
+different seeds, scores every candidate automatically, keeps the best, and renders
+a new batch if the best is below the quality bar (up to max_rounds). Everything it
+decides is written to manifest.json next to the images, so a person (or the next
+pipeline stage) can see why an image was chosen.
+
+Backends: "local" (diffusers on this machine, CPU or GPU). A ComfyUI or hosted
+backend plugs in by implementing generate(shot, seed) -> PIL.Image.
+
+Usage: python gen.py jobs/narrator-concepts.json out/narrator
+"""
+import json, sys, time, os, hashlib
+from pathlib import Path
+
+import torch
+from PIL import Image
+from qa import assess
+
+JOB, OUT = Path(sys.argv[1]), Path(sys.argv[2])
+job = json.loads(JOB.read_text())
+OUT.mkdir(parents=True, exist_ok=True)
+torch.set_num_threads(os.cpu_count())
+DTYPE = torch.bfloat16
+
+_pipe = None
+def pipe():
+    global _pipe
+    if _pipe is None:
+        from diffusers import StableDiffusionXLPipeline, EulerAncestralDiscreteScheduler
+        t = time.time()
+        _pipe = StableDiffusionXLPipeline.from_single_file(job["model"]["file"], config=job["model"]["config"], torch_dtype=DTYPE)
+        _pipe.scheduler = EulerAncestralDiscreteScheduler.from_config(_pipe.scheduler.config)
+        _pipe.set_progress_bar_config(disable=True)
+        print(f"model loaded in {time.time() - t:.1f}s", flush=True)
+    return _pipe
+
+def generate(shot, seed):
+    d = job["defaults"]
+    g = torch.Generator("cpu").manual_seed(seed)
+    with torch.inference_mode():
+        return pipe()(prompt=d["quality"] + ", " + shot["prompt"], negative_prompt=d["negative"],
+                      width=shot.get("width", d["width"]), height=shot.get("height", d["height"]),
+                      num_inference_steps=shot.get("steps", d["steps"]), guidance_scale=d["cfg"], generator=g).images[0]
+
+manifest = {"job": JOB.name, "model": job["model"], "shots": []}
+for shot in job["shots"]:
+    rec = {"id": shot["id"], "rounds": []}
+    best = None
+    seed0 = int(hashlib.sha1(shot["id"].encode()).hexdigest()[:6], 16)
+    for rnd in range(job["defaults"]["max_rounds"]):
+        for k in range(shot.get("candidates", job["defaults"]["candidates"])):
+            seed = seed0 + rnd * 100 + k
+            path = OUT / f"{shot['id']}-r{rnd}-s{seed}.png"
+            t = time.time()
+            if path.exists():  # resume: reuse a candidate rendered by an earlier run
+                gen_s = None
+            else:
+                generate(shot, seed).save(path)
+                gen_s = time.time() - t
+            ref = shot.get("reference")
+            score = assess(path, shot.get("require", []), ref and str(OUT / ref), heads=shot.get("heads", 1), must=shot.get("must", ()))
+            score.update(seed=seed, round=rnd, file=path.name, gen_s=gen_s and round(gen_s, 1))
+            rec["rounds"].append(score)
+            print(json.dumps(score), flush=True)
+            if best is None or score["total"] > best["total"]:
+                best = score
+        if best["total"] >= job["defaults"]["pass"]:
+            break
+        print(f"{shot['id']}: best {best['total']:.2f} below bar {job['defaults']['pass']}, regenerating", flush=True)
+    rec["best"] = best
+    Image.open(OUT / best["file"]).save(OUT / f"{shot['id']}.png")
+    manifest["shots"].append(rec)
+    (OUT / "manifest.json").write_text(json.dumps(manifest, indent=1))
+print("done")

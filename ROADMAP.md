@@ -28,7 +28,8 @@ flowchart TB
 | Character system and screen tests | Done 2026-12-11 |
 | Creative direction: animated storytelling brand ([CREATIVE-DIRECTION.md](CREATIVE-DIRECTION.md)) | Done 2026-12-11 (owner direction) |
 | Storytelling engine research and 45 s pilot episode | Done 2026-12-11 |
-| Narrator concept, voice and audience setting (T-030, T-031, T-032) | Waiting for the owner |
+| Image-generation studio research and CPU prototype (T-038) | Done 2026-12-11 |
+| Narrator concept, voice, audience setting and GPU compute (T-030, T-031, T-032, T-039) | Waiting for the owner |
 | Three demonstration episodes in different genres (T-026) | After T-030 and T-031 |
 | Open research questions (see TASKS.md) | Pending |
 

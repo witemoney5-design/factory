@@ -5,6 +5,7 @@ Verified findings, measurements, corrections and sources for FACTORY. Full repor
 - [Feasibility research report](docs/research/2026-12-10-research-report.md) (Claude, 2026-12-10): hosting, stack, publishing, policy, costs, risks, roadmap.
 - [Video production styles](docs/research/2026-12-10-video-styles.md) (Claude, 2026-12-10): 19 styles, 10 test renders, originality, retention, copyright.
 - [Character system](docs/research/2026-12-11-character-system.md) (Claude, 2026-12-11): rig, lip sync, identity lock, screen tests, measurements.
+- [Image-generation studio](docs/research/2026-12-11-image-pipeline.md) (Claude, 2026-12-11): open anime and cinematic models, licences, compute and costs, identity, image-to-video, automatic QA, CPU prototype.
 - [Storytelling engine](docs/research/2026-12-11-storytelling-engine.md) (Claude, 2026-12-11): animated story direction, beat sheets, lighting, procedural sound, free assets, anime look, pilot episode.
 
 Labels: **Verified** = on the provider's own page (linked) · **Reported** = third party · **Assumption** = estimate or judgment · **Measured** = run by an assistant, with machine and method stated. Pages were read on the date of the report; re-check before relying on them (T-008).
@@ -30,6 +31,19 @@ Labels: **Verified** = on the provider's own page (linked) · **Reported** = thi
 | TikTok | AI-generated content label exists | Reported (page linked, not fully read) |
 | Metricool | Free plan auto-publishes up to 20 posts a month; server-side API is on Advanced (from $53/month); free MCP route contradictory | Partly verified (T-006) |
 | Costs | About $1–$5 a month, almost all AI text generation | Assumption (prices verified, volumes assumed) |
+
+## Key findings: image-generation studio (2026-12-11)
+
+| Topic | Finding | Status |
+| --- | --- | --- |
+| Licences | Commercial use allowed: Animagine XL 4.0 (RAIL++-M), Illustrious XL v2.0 (OpenRAIL-M), Qwen-Image, Qwen-Image-Edit-2509/2511, Qwen-Image-2512, Z-Image, FLUX.2 klein 4B, Wan 2.2 (I2V, TI2V, Animate-2, S2V), Index-AniSora (all Apache 2.0 except the first two) | Verified (model cards) |
+| Licences | Not for commercial use or conditional: NoobAI-XL (Fair AI licence), Qwen-Image-2.1 (research only), FLUX.2 dev, FLUX.1 Kontext dev, Ideogram 4.6 dev; MiniMax H3 and H3-Image, LTX-2.x and Vidu S3 have revenue-gated community licences | Verified (model cards) |
+| Compute | Oracle Always Free has no GPU; Modal Starter gives $30 of compute a month, per-second billing (L4 about $0.74/h) | Verified (Modal pricing page) |
+| Compute | RTX 4090 rental about $0.30–$0.50/h (Vast.ai, RunPod Community); Cloudflare Workers AI free tier about 170–230 FLUX schnell images a day | Reported |
+| Speed | Animagine XL 4.0 on 4 CPU cores with AMX bf16: 7.4 s per step, about 3.5 min per 832×1216 image | Measured |
+| QA | Anime aesthetic, tagger adherence, head and hand detection, CCIP identity and known-character detection run on CPU (dghs-imgutils, MIT) | Measured |
+| YouTube | Monetisation policy lists "using AI to visualize a unique character and narrative you invented" as allowed; mass-produced template AI content is not | Verified ([policy](https://support.google.com/youtube/answer/1311392)) |
+| Copyright | Purely prompt-generated images are not protected in the US; human selection and modification can be | Reported (Copyright Office report summaries) |
 
 ## Key findings: storytelling direction (2026-12-11)
 

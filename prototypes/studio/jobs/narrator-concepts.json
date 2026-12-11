@@ -1,0 +1,65 @@
+{
+ "model": {
+  "file": "models/animagine-xl-4.0-opt.safetensors",
+  "config": "cagliostrolab/animagine-xl-4.0",
+  "name": "Animagine XL 4.0 Opt",
+  "license": "CreativeML Open RAIL++-M"
+ },
+ "defaults": {
+  "quality": "masterpiece, high score, great score, absurdres",
+  "negative": "lowres, bad anatomy, bad hands, text, error, missing finger, extra digits, fewer digits, cropped, worst quality, low quality, low score, bad score, average score, signature, watermark, username, blurry, child, chibi",
+  "width": 832,
+  "height": 1216,
+  "steps": 26,
+  "cfg": 5,
+  "candidates": 2,
+  "max_rounds": 2,
+  "pass": 0.7
+ },
+ "shots": [
+  {
+   "id": "keeper",
+   "prompt": "1boy, solo, male focus, original, adult, black hair, long hair, low ponytail, hair over one eye, green streak, green eyes, long white coat, green trim, black boots, holding lantern, glowing lantern, green light, full body, light smile, looking at viewer, night",
+   "require": [
+    "1boy",
+    "black hair",
+    "green eyes",
+    "long hair",
+    "white coat",
+    "lantern"
+   ],
+   "must": [
+    "1boy"
+   ]
+  },
+  {
+   "id": "archivist",
+   "prompt": "1boy, solo, male focus, original, adult, masculine, black hair, short hair, messy hair, green inner hair, round eyewear, green eyes, white shirt, green vest, green scarf, black pants, holding book, glowing book, full body, library, bookshelf, night, warm lighting",
+   "require": [
+    "1boy",
+    "black hair",
+    "glasses",
+    "green eyes",
+    "holding book",
+    "scarf"
+   ],
+   "must": [
+    "1boy"
+   ]
+  },
+  {
+   "id": "host",
+   "prompt": "1boy, solo, male focus, original, adult, black hair, short hair, undercut, swept bangs, green hair tips, green eyes, white hoodie, green headphones, headphones around neck, black pants, sneakers, full body, radio studio, microphone, on air sign, neon lights, smile",
+   "require": [
+    "1boy",
+    "black hair",
+    "green eyes",
+    "hoodie",
+    "headphones around neck"
+   ],
+   "must": [
+    "1boy"
+   ]
+  }
+ ]
+}

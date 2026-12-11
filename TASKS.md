@@ -8,6 +8,7 @@ Types: `research` · `docs` · `prototype` · `build` · `owner-decision`. Statu
 
 | ID | Task | Type | Owner | Status | Claimed | Link |
 | --- | --- | --- | --- | --- | --- | --- |
+| T-028 | Creative direction: animated storytelling brand; storytelling engine research and pilot episode | research / prototype | Claude | in progress | 2026-12-11 | |
 | T-025 | Choose the narrator (Sepi, Bramble, Glim or a mix), its name and voice; see the screen tests | owner-decision | Owner | pending | | docs/research/2026-12-11-character-system.md |
 
 ## Pending: research (open to Claude or ChatGPT)

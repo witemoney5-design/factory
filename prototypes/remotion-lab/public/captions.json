@@ -1,0 +1,331 @@
+[
+ {
+  "text": "Every",
+  "startMs": 310,
+  "endMs": 440,
+  "timestampMs": 460,
+  "confidence": 0.96009
+ },
+ {
+  "text": " second",
+  "startMs": 440,
+  "endMs": 960,
+  "timestampMs": 860,
+  "confidence": 0.998397
+ },
+ {
+  "text": ",",
+  "startMs": 960,
+  "endMs": 1230,
+  "timestampMs": 1140,
+  "confidence": 0.907097
+ },
+ {
+  "text": " the",
+  "startMs": 1230,
+  "endMs": 1400,
+  "timestampMs": 1260,
+  "confidence": 0.990361
+ },
+ {
+  "text": " sun",
+  "startMs": 1400,
+  "endMs": 1660,
+  "timestampMs": 1460,
+  "confidence": 0.724305
+ },
+ {
+  "text": " turns",
+  "startMs": 1660,
+  "endMs": 2190,
+  "timestampMs": 1800,
+  "confidence": 0.998908
+ },
+ {
+  "text": " 4",
+  "startMs": 2190,
+  "endMs": 2320,
+  "timestampMs": 2280,
+  "confidence": 0.62605
+ },
+ {
+  "text": " million",
+  "startMs": 2320,
+  "endMs": 2780,
+  "timestampMs": 2620,
+  "confidence": 0.973431
+ },
+ {
+  "text": " tons",
+  "startMs": 2780,
+  "endMs": 3060,
+  "timestampMs": 2920,
+  "confidence": 0.842019
+ },
+ {
+  "text": " of",
+  "startMs": 3060,
+  "endMs": 3180,
+  "timestampMs": 3180,
+  "confidence": 0.9692
+ },
+ {
+  "text": " matter",
+  "startMs": 3180,
+  "endMs": 3560,
+  "timestampMs": 3420,
+  "confidence": 0.988383
+ },
+ {
+  "text": " into",
+  "startMs": 3560,
+  "endMs": 3900,
+  "timestampMs": 3760,
+  "confidence": 0.856354
+ },
+ {
+  "text": " pure",
+  "startMs": 3900,
+  "endMs": 4300,
+  "timestampMs": 4080,
+  "confidence": 0.981513
+ },
+ {
+  "text": " energy",
+  "startMs": 4300,
+  "endMs": 4700,
+  "timestampMs": 4440,
+  "confidence": 0.996694
+ },
+ {
+  "text": ".",
+  "startMs": 4700,
+  "endMs": 5080,
+  "timestampMs": 5320,
+  "confidence": 0.956581
+ },
+ {
+  "text": " That",
+  "startMs": 5080,
+  "endMs": 5380,
+  "timestampMs": 5460,
+  "confidence": 0.997423
+ },
+ {
+  "text": " light",
+  "startMs": 5380,
+  "endMs": 5730,
+  "timestampMs": 5680,
+  "confidence": 0.998411
+ },
+ {
+  "text": " takes",
+  "startMs": 5730,
+  "endMs": 6090,
+  "timestampMs": 6180,
+  "confidence": 0.99492
+ },
+ {
+  "text": " 8",
+  "startMs": 6090,
+  "endMs": 6340,
+  "timestampMs": 6440,
+  "confidence": 0.761804
+ },
+ {
+  "text": " minutes",
+  "startMs": 6340,
+  "endMs": 6800,
+  "timestampMs": 6660,
+  "confidence": 0.997065
+ },
+ {
+  "text": " to",
+  "startMs": 6800,
+  "endMs": 6950,
+  "timestampMs": 6920,
+  "confidence": 0.999275
+ },
+ {
+  "text": " reach",
+  "startMs": 6950,
+  "endMs": 7310,
+  "timestampMs": 7080,
+  "confidence": 0.999417
+ },
+ {
+  "text": " you",
+  "startMs": 7310,
+  "endMs": 7780,
+  "timestampMs": 7340,
+  "confidence": 0.999102
+ },
+ {
+  "text": ".",
+  "startMs": 7780,
+  "endMs": 7780,
+  "timestampMs": 7920,
+  "confidence": 0.712107
+ },
+ {
+  "text": " But",
+  "startMs": 7780,
+  "endMs": 8040,
+  "timestampMs": 8080,
+  "confidence": 0.996495
+ },
+ {
+  "text": " the",
+  "startMs": 8040,
+  "endMs": 8160,
+  "timestampMs": 8180,
+  "confidence": 0.991106
+ },
+ {
+  "text": " energy",
+  "startMs": 8160,
+  "endMs": 8550,
+  "timestampMs": 8500,
+  "confidence": 0.999417
+ },
+ {
+  "text": " inside",
+  "startMs": 8550,
+  "endMs": 8940,
+  "timestampMs": 8880,
+  "confidence": 0.99591
+ },
+ {
+  "text": " it",
+  "startMs": 8940,
+  "endMs": 9070,
+  "timestampMs": 9260,
+  "confidence": 0.77038
+ },
+ {
+  "text": " began",
+  "startMs": 9070,
+  "endMs": 9400,
+  "timestampMs": 9420,
+  "confidence": 0.99923
+ },
+ {
+  "text": " its",
+  "startMs": 9400,
+  "endMs": 9580,
+  "timestampMs": 9660,
+  "confidence": 0.972296
+ },
+ {
+  "text": " journey",
+  "startMs": 9580,
+  "endMs": 10080,
+  "timestampMs": 10040,
+  "confidence": 0.998643
+ },
+ {
+  "text": " about",
+  "startMs": 10080,
+  "endMs": 10430,
+  "timestampMs": 10340,
+  "confidence": 0.854369
+ },
+ {
+  "text": " 100",
+  "startMs": 10430,
+  "endMs": 11020,
+  "timestampMs": 10660,
+  "confidence": 0.815118
+ },
+ {
+  "text": ",",
+  "startMs": 11020,
+  "endMs": 11060,
+  "timestampMs": 10660,
+  "confidence": 0.956483
+ },
+ {
+  "text": "000",
+  "startMs": 11060,
+  "endMs": 11590,
+  "timestampMs": 11360,
+  "confidence": 0.994697
+ },
+ {
+  "text": " years",
+  "startMs": 11590,
+  "endMs": 11880,
+  "timestampMs": 11500,
+  "confidence": 0.997742
+ },
+ {
+  "text": " ago",
+  "startMs": 11880,
+  "endMs": 11960,
+  "timestampMs": 11780,
+  "confidence": 0.996065
+ },
+ {
+  "text": ",",
+  "startMs": 11960,
+  "endMs": 12080,
+  "timestampMs": 12200,
+  "confidence": 0.810607
+ },
+ {
+  "text": " bouncing",
+  "startMs": 12080,
+  "endMs": 12660,
+  "timestampMs": 12560,
+  "confidence": 0.993637
+ },
+ {
+  "text": " through",
+  "startMs": 12660,
+  "endMs": 13230,
+  "timestampMs": 12940,
+  "confidence": 0.998323
+ },
+ {
+  "text": " the",
+  "startMs": 13230,
+  "endMs": 13370,
+  "timestampMs": 13080,
+  "confidence": 0.997777
+ },
+ {
+  "text": " sun",
+  "startMs": 13370,
+  "endMs": 13580,
+  "timestampMs": 13340,
+  "confidence": 0.940109
+ },
+ {
+  "text": "'s",
+  "startMs": 13580,
+  "endMs": 13720,
+  "timestampMs": 13500,
+  "confidence": 0.992165
+ },
+ {
+  "text": " dense",
+  "startMs": 13720,
+  "endMs": 14070,
+  "timestampMs": 13660,
+  "confidence": 0.993267
+ },
+ {
+  "text": " core",
+  "startMs": 14070,
+  "endMs": 14620,
+  "timestampMs": 14020,
+  "confidence": 0.998599
+ },
+ {
+  "text": ".",
+  "startMs": 14620,
+  "endMs": 14620,
+  "timestampMs": 14400,
+  "confidence": 0.982639
+ }
+]

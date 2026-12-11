@@ -1,0 +1,21 @@
+{
+ "loadSec": 0.8,
+ "sepi": {
+  "voice": "af_heart",
+  "speed": 1.05,
+  "audioSec": 13.85,
+  "genSec": 3.11
+ },
+ "bramble": {
+  "voice": "bm_fable",
+  "speed": 0.95,
+  "audioSec": 13.97,
+  "genSec": 3.24
+ },
+ "glim": {
+  "voice": "am_puck",
+  "speed": 1.1,
+  "audioSec": 11.65,
+  "genSec": 2.25
+ }
+}

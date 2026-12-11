@@ -1,0 +1,20 @@
+{
+  "voices": {
+    "sepi": { "name": "Sepi", "voice": "af_heart", "speed": 1.05 },
+    "bramble": { "name": "Bramble", "voice": "bm_fable", "speed": 0.95 },
+    "glim": { "name": "Glim", "voice": "am_puck", "speed": 1.1 }
+  },
+  "leadIn": 0.5,
+  "gap": 0.35,
+  "tail": 1.4,
+  "screenTest": [
+    { "id": "intro", "style": "kinetic", "text": "Hi! I'm {N}. Every week, I turn one big question into a short, true story." },
+    { "id": "data", "style": "data", "text": "When the numbers start to move, I'll walk you through what changed, and why." },
+    { "id": "map", "style": "map", "text": "I'll take you to where it happened, on a map or a spinning globe." },
+    { "id": "quiz", "style": "quiz", "text": "I'll ask you a question or two, and cheer when you get it right!" },
+    { "id": "timeline", "style": "timeline", "text": "We'll walk through history together, step by step." },
+    { "id": "scale", "style": "scale", "text": "We'll find out how big things really are." },
+    { "id": "wonder", "style": "generative", "text": "And sometimes, we'll just stop, and wonder." },
+    { "id": "outro", "style": "outro", "text": "I'm {N}. See you in the next episode!" }
+  ]
+}

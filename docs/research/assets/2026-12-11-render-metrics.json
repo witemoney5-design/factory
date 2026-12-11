@@ -1,0 +1,10 @@
+{
+ "machine": "4 x Intel(R) Xeon(R) Processor @ 2.30GHz, 16 GB RAM, no GPU",
+ "concurrency": 4,
+ "note": "Final run of 2026-12-11, values as logged by scripts/cast-render.mjs",
+ "renders": {
+  "sepi": {"videoSec":27.73,"frames":832,"renderSec":33,"renderPerVideoSec":1.19,"msPerFrame":40,"cpuAvgPct":92,"cpuCoreSec":121,"peakExtraMemMB":2607,"fileMB":10.7},
+  "bramble": {"videoSec":33.77,"frames":1013,"renderSec":39.4,"renderPerVideoSec":1.17,"msPerFrame":39,"cpuAvgPct":90,"cpuCoreSec":142,"peakExtraMemMB":2800,"fileMB":10},
+  "glim": {"videoSec":25.57,"frames":767,"renderSec":32.5,"renderPerVideoSec":1.27,"msPerFrame":42,"cpuAvgPct":93,"cpuCoreSec":121,"peakExtraMemMB":2661,"fileMB":9.9}
+ }
+}

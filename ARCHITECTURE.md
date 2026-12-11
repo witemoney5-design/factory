@@ -113,3 +113,6 @@ Statuses: **Accepted** (owner approved) · **Proposed** (research recommendation
 | DEC-012 | Claude API for writing tasks only; compare Haiku 5.5 and Sonnet 5.5 in Phase 0 | Proposed; spending needs owner approval | Estimated $1–$5 a month (assumption) |
 | DEC-013 | Originality engine: seeded components, rotating art direction, diversity check, licence log | Proposed | Video styles report, "The originality engine" |
 | DEC-014 | Rejected formats: stock-footage narrative, music-visualiser loops, text over gameplay, AI video generation, voice cloning of real people | Rejected | Rights, reused-content and spam policy risk; cost |
+| DEC-015 | One permanent code-drawn narrator on a shared rig (SVG in Remotion); every style is a scene kit the narrator performs in | Proposed; owner chooses the character (T-025) | Character system research 2026-12-11: ~1.2 s render per video second on 4 cores |
+| DEC-016 | Identity lock: hash the character's design files and voice preset and compare a rendered reference sheet before every render | Proposed | Tested 2026-12-11: caught a voice-speed change |
+| DEC-017 | Lip sync with Rhubarb Lip Sync 1.14.0 (MIT), mouth cues from the narration audio and script | Proposed | 8–10 s per 30 s of speech; no official Arm Linux build (untested on Arm) |

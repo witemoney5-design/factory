@@ -1,0 +1,57 @@
+{
+  "name": "my-video",
+  "version": "1.0.0",
+  "description": "My Remotion video",
+  "repository": {},
+  "license": "UNLICENSED",
+  "engines": {
+    "node": "^20.19.0 || ^22.13.0 || >=24"
+  },
+  "private": true,
+  "dependencies": {
+    "@react-three/fiber": "^9.8.2",
+    "@remotion/captions": "^4.0.549",
+    "@remotion/cli": "4.0.549",
+    "@remotion/fonts": "^4.0.549",
+    "@remotion/google-fonts": "^4.0.549",
+    "@remotion/install-whisper-cpp": "^4.0.549",
+    "@remotion/layout-utils": "^4.0.549",
+    "@remotion/lottie": "^4.0.549",
+    "@remotion/media-utils": "^4.0.549",
+    "@remotion/noise": "^4.0.549",
+    "@remotion/paths": "^4.0.549",
+    "@remotion/shapes": "^4.0.549",
+    "@remotion/three": "^4.0.549",
+    "@remotion/transitions": "^4.0.549",
+    "d3-geo": "^3.1.2",
+    "d3-scale": "^4.0.3",
+    "d3-shape": "^3.2.1",
+    "kokoro-js": "^1.2.1",
+    "lottie-web": "^5.13.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.549",
+    "three": "^0.187.0",
+    "topojson-client": "^3.1.0",
+    "world-atlas": "^2.0.2"
+  },
+  "devDependencies": {
+    "@remotion/eslint-config-flat": "4.0.549",
+    "@types/d3-geo": "^3.1.1",
+    "@types/react": "19.3.0",
+    "@types/topojson-client": "^3.1.5",
+    "@types/web": "0.0.166",
+    "eslint": "10.15.0",
+    "prettier": "3.8.1",
+    "typescript": "5.9.3"
+  },
+  "scripts": {
+    "dev": "remotion studio",
+    "build": "remotion bundle",
+    "upgrade": "remotion upgrade",
+    "lint": "eslint src && tsc"
+  },
+  "allowScripts": {
+    "esbuild": false
+  }
+}

@@ -1,0 +1,50 @@
+{
+ "lockedAt": "2026-12-11",
+ "characters": {
+  "sepi": {
+   "files": {
+    "src/cast/chars/Sepi.tsx": "87e5cc8920fdf769",
+    "src/mascots/Sepi.tsx": "07b4bf4bdfebf327",
+    "src/mascots/Mouth.tsx": "a85578b7b80a670c",
+    "src/mascots/rig.ts": "95291504503ec60d",
+    "src/cast/core.ts": "52d490922034fd21"
+   },
+   "voice": {
+    "name": "Sepi",
+    "voice": "af_heart",
+    "speed": 1.05
+   },
+   "sheet": "src/cast/reference/sepi-sheet.png"
+  },
+  "bramble": {
+   "files": {
+    "src/cast/chars/Bramble.tsx": "68848a69e57a4acd",
+    "src/mascots/Bramble.tsx": "85e7af89f91e41c5",
+    "src/mascots/Mouth.tsx": "a85578b7b80a670c",
+    "src/mascots/rig.ts": "95291504503ec60d",
+    "src/cast/core.ts": "52d490922034fd21"
+   },
+   "voice": {
+    "name": "Bramble",
+    "voice": "bm_fable",
+    "speed": 0.95
+   },
+   "sheet": "src/cast/reference/bramble-sheet.png"
+  },
+  "glim": {
+   "files": {
+    "src/cast/chars/Glim.tsx": "a2d3b2d2f23797cb",
+    "src/mascots/Glim.tsx": "96e13e542300c4cd",
+    "src/mascots/Mouth.tsx": "a85578b7b80a670c",
+    "src/mascots/rig.ts": "95291504503ec60d",
+    "src/cast/core.ts": "52d490922034fd21"
+   },
+   "voice": {
+    "name": "Glim",
+    "voice": "am_puck",
+    "speed": 1.1
+   },
+   "sheet": "src/cast/reference/glim-sheet.png"
+  }
+ }
+}

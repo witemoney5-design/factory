@@ -90,6 +90,7 @@ Decisions in the decision log in [ARCHITECTURE.md](ARCHITECTURE.md) change only 
 | CHANGELOG.md | History | Either, one entry per change |
 | AGENTS.md | These rules | Owner approves changes |
 | docs/research/ | Full research reports | The author; others add corrections in RESEARCH.md |
+| prototypes/ | Research prototypes and benchmarks, not production code; each has a README | The author; others via pull request |
 
 ## 6. Assistant notes
 

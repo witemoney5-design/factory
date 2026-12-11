@@ -1,0 +1,18 @@
+{
+ "machine": "4 x Intel(R) Xeon(R) Processor @ 2.30GHz, 16 GB RAM, no GPU",
+ "concurrency": 2,
+ "bundleSec": 2.4,
+ "renders": {
+  "glim": {
+   "videoSec": 25.57,
+   "frames": 767,
+   "renderSec": 57.4,
+   "renderPerVideoSec": 2.24,
+   "msPerFrame": 75,
+   "cpuAvgPct": 48,
+   "cpuCoreSec": 110,
+   "peakExtraMemMB": 1445,
+   "fileMB": 9.9
+  }
+ }
+}

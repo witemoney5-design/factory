@@ -1,0 +1,18 @@
+import { installWhisperCpp, downloadWhisperModel, transcribe, toCaptions } from "@remotion/install-whisper-cpp";
+import { execSync } from "node:child_process";
+import fs from "node:fs";
+import path from "node:path";
+const to = path.join(process.cwd(), "whisper.cpp");
+let t = performance.now();
+await installWhisperCpp({ to, version: "1.5.5" });
+console.log("install s", ((performance.now() - t) / 1000).toFixed(1));
+t = performance.now();
+await downloadWhisperModel({ model: "base.en", folder: to });
+console.log("model s", ((performance.now() - t) / 1000).toFixed(1));
+execSync("ffmpeg -y -loglevel error -i public/narration-fp32.wav -ar 16000 -ac 1 /tmp/claude-0/s/674535328363/scratchpad/n16.wav");
+t = performance.now();
+const out = await transcribe({ inputPath: "/tmp/claude-0/s/674535328363/scratchpad/n16.wav", whisperPath: to, whisperCppVersion: "1.5.5", model: "base.en", tokenLevelTimestamps: true });
+console.log("transcribe s", ((performance.now() - t) / 1000).toFixed(2));
+const { captions } = toCaptions({ whisperCppOutput: out });
+fs.writeFileSync("public/captions.json", JSON.stringify(captions, null, 1));
+console.log("captions", captions.length, captions.slice(0, 6).map(c => c.text).join("|"));

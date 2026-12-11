@@ -1,0 +1,1290 @@
+{
+ "id": "sepi",
+ "voice": {
+  "name": "Sepi",
+  "voice": "af_heart",
+  "speed": 1.05
+ },
+ "rate": 24000,
+ "total": 27.721,
+ "segments": [
+  {
+   "id": "intro",
+   "style": "kinetic",
+   "text": "Hi! I'm Sepi. Every week, I turn one big question into a short, true story.",
+   "start": 0.5,
+   "end": 5.246
+  },
+  {
+   "id": "data",
+   "style": "data",
+   "text": "When the numbers start to move, I'll walk you through what changed, and why.",
+   "start": 5.596,
+   "end": 9.342
+  },
+  {
+   "id": "map",
+   "style": "map",
+   "text": "I'll take you to where it happened, on a map or a spinning globe.",
+   "start": 9.692,
+   "end": 12.714
+  },
+  {
+   "id": "quiz",
+   "style": "quiz",
+   "text": "I'll ask you a question or two, and cheer when you get it right!",
+   "start": 13.064,
+   "end": 16.149
+  },
+  {
+   "id": "timeline",
+   "style": "timeline",
+   "text": "We'll walk through history together, step by step.",
+   "start": 16.499,
+   "end": 19.033
+  },
+  {
+   "id": "scale",
+   "style": "scale",
+   "text": "We'll find out how big things really are.",
+   "start": 19.383,
+   "end": 21.211
+  },
+  {
+   "id": "wonder",
+   "style": "generative",
+   "text": "And sometimes, we'll just stop, and wonder.",
+   "start": 21.561,
+   "end": 23.781
+  },
+  {
+   "id": "outro",
+   "style": "outro",
+   "text": "I'm Sepi. See you in the next episode!",
+   "start": 24.131,
+   "end": 26.321
+  }
+ ],
+ "words": [
+  {
+   "text": " Hi,",
+   "start": 0.5,
+   "end": 0.55,
+   "seg": 0
+  },
+  {
+   "text": " I'm",
+   "start": 0.58,
+   "end": 0.98,
+   "seg": 0
+  },
+  {
+   "text": " Sepi.",
+   "start": 0.98,
+   "end": 1.93,
+   "seg": 0
+  },
+  {
+   "text": " Every",
+   "start": 2,
+   "end": 2.32,
+   "seg": 0
+  },
+  {
+   "text": " week",
+   "start": 2.32,
+   "end": 2.59,
+   "seg": 0
+  },
+  {
+   "text": " I",
+   "start": 2.59,
+   "end": 2.64,
+   "seg": 0
+  },
+  {
+   "text": " turn",
+   "start": 2.64,
+   "end": 2.9,
+   "seg": 0
+  },
+  {
+   "text": " one",
+   "start": 2.9,
+   "end": 3.09,
+   "seg": 0
+  },
+  {
+   "text": " big",
+   "start": 3.09,
+   "end": 3.32,
+   "seg": 0
+  },
+  {
+   "text": " question",
+   "start": 3.32,
+   "end": 3.8,
+   "seg": 0
+  },
+  {
+   "text": " into",
+   "start": 3.8,
+   "end": 4.02,
+   "seg": 0
+  },
+  {
+   "text": " a",
+   "start": 4.02,
+   "end": 4.07,
+   "seg": 0
+  },
+  {
+   "text": " short,",
+   "start": 4.07,
+   "end": 4.35,
+   "seg": 0
+  },
+  {
+   "text": " true",
+   "start": 4.57,
+   "end": 4.65,
+   "seg": 0
+  },
+  {
+   "text": " story.",
+   "start": 4.65,
+   "end": 4.86,
+   "seg": 0
+  },
+  {
+   "text": " When",
+   "start": 5.596,
+   "end": 5.646,
+   "seg": 1
+  },
+  {
+   "text": " the",
+   "start": 5.596,
+   "end": 5.646,
+   "seg": 1
+  },
+  {
+   "text": " numbers",
+   "start": 5.62,
+   "end": 6.02,
+   "seg": 1
+  },
+  {
+   "text": " start",
+   "start": 6.02,
+   "end": 6.42,
+   "seg": 1
+  },
+  {
+   "text": " to",
+   "start": 6.42,
+   "end": 6.53,
+   "seg": 1
+  },
+  {
+   "text": " move,",
+   "start": 6.53,
+   "end": 6.77,
+   "seg": 1
+  },
+  {
+   "text": " I'll",
+   "start": 7.03,
+   "end": 7.14,
+   "seg": 1
+  },
+  {
+   "text": " walk",
+   "start": 7.14,
+   "end": 7.26,
+   "seg": 1
+  },
+  {
+   "text": " you",
+   "start": 7.26,
+   "end": 7.36,
+   "seg": 1
+  },
+  {
+   "text": " through",
+   "start": 7.36,
+   "end": 7.6,
+   "seg": 1
+  },
+  {
+   "text": " what",
+   "start": 7.6,
+   "end": 7.8,
+   "seg": 1
+  },
+  {
+   "text": " changed",
+   "start": 7.8,
+   "end": 8,
+   "seg": 1
+  },
+  {
+   "text": " and",
+   "start": 8,
+   "end": 9,
+   "seg": 1
+  },
+  {
+   "text": " why.",
+   "start": 9,
+   "end": 9.05,
+   "seg": 1
+  },
+  {
+   "text": " I'll",
+   "start": 9.692,
+   "end": 9.742,
+   "seg": 2
+  },
+  {
+   "text": " take",
+   "start": 9.692,
+   "end": 9.742,
+   "seg": 2
+  },
+  {
+   "text": " you",
+   "start": 9.71,
+   "end": 9.76,
+   "seg": 2
+  },
+  {
+   "text": " to",
+   "start": 9.72,
+   "end": 9.87,
+   "seg": 2
+  },
+  {
+   "text": " where",
+   "start": 9.87,
+   "end": 10.17,
+   "seg": 2
+  },
+  {
+   "text": " it",
+   "start": 10.17,
+   "end": 10.29,
+   "seg": 2
+  },
+  {
+   "text": " happened,",
+   "start": 10.29,
+   "end": 10.82,
+   "seg": 2
+  },
+  {
+   "text": " on",
+   "start": 11.16,
+   "end": 11.24,
+   "seg": 2
+  },
+  {
+   "text": " a",
+   "start": 11.24,
+   "end": 11.29,
+   "seg": 2
+  },
+  {
+   "text": " map",
+   "start": 11.28,
+   "end": 11.48,
+   "seg": 2
+  },
+  {
+   "text": " or",
+   "start": 11.48,
+   "end": 11.64,
+   "seg": 2
+  },
+  {
+   "text": " a",
+   "start": 11.64,
+   "end": 11.81,
+   "seg": 2
+  },
+  {
+   "text": " spinning",
+   "start": 11.81,
+   "end": 12.35,
+   "seg": 2
+  },
+  {
+   "text": " globe.",
+   "start": 12.35,
+   "end": 12.714,
+   "seg": 2
+  },
+  {
+   "text": " I'll",
+   "start": 13.064,
+   "end": 13.21,
+   "seg": 3
+  },
+  {
+   "text": " ask",
+   "start": 13.21,
+   "end": 13.37,
+   "seg": 3
+  },
+  {
+   "text": " you",
+   "start": 13.37,
+   "end": 13.53,
+   "seg": 3
+  },
+  {
+   "text": " a",
+   "start": 13.53,
+   "end": 13.58,
+   "seg": 3
+  },
+  {
+   "text": " question",
+   "start": 13.58,
+   "end": 14.02,
+   "seg": 3
+  },
+  {
+   "text": " or",
+   "start": 14.02,
+   "end": 14.13,
+   "seg": 3
+  },
+  {
+   "text": " two,",
+   "start": 14.13,
+   "end": 14.3,
+   "seg": 3
+  },
+  {
+   "text": " and",
+   "start": 14.4,
+   "end": 14.8,
+   "seg": 3
+  },
+  {
+   "text": " cheer",
+   "start": 14.8,
+   "end": 14.85,
+   "seg": 3
+  },
+  {
+   "text": " when",
+   "start": 14.83,
+   "end": 15.05,
+   "seg": 3
+  },
+  {
+   "text": " you",
+   "start": 15.05,
+   "end": 15.21,
+   "seg": 3
+  },
+  {
+   "text": " get",
+   "start": 15.21,
+   "end": 15.37,
+   "seg": 3
+  },
+  {
+   "text": " it",
+   "start": 15.37,
+   "end": 15.48,
+   "seg": 3
+  },
+  {
+   "text": " right.",
+   "start": 15.48,
+   "end": 15.76,
+   "seg": 3
+  },
+  {
+   "text": " We'll",
+   "start": 16.499,
+   "end": 16.549,
+   "seg": 4
+  },
+  {
+   "text": " walk",
+   "start": 16.52,
+   "end": 16.58,
+   "seg": 4
+  },
+  {
+   "text": " through",
+   "start": 16.58,
+   "end": 17.03,
+   "seg": 4
+  },
+  {
+   "text": " history",
+   "start": 17.03,
+   "end": 17.48,
+   "seg": 4
+  },
+  {
+   "text": " together,",
+   "start": 17.48,
+   "end": 18.1,
+   "seg": 4
+  },
+  {
+   "text": " step",
+   "start": 18.14,
+   "end": 18.46,
+   "seg": 4
+  },
+  {
+   "text": " by",
+   "start": 18.46,
+   "end": 18.52,
+   "seg": 4
+  },
+  {
+   "text": " step.",
+   "start": 18.52,
+   "end": 18.78,
+   "seg": 4
+  },
+  {
+   "text": " We'll",
+   "start": 19.383,
+   "end": 19.433,
+   "seg": 5
+  },
+  {
+   "text": " find",
+   "start": 19.41,
+   "end": 19.59,
+   "seg": 5
+  },
+  {
+   "text": " out",
+   "start": 19.59,
+   "end": 19.72,
+   "seg": 5
+  },
+  {
+   "text": " how",
+   "start": 19.72,
+   "end": 19.9,
+   "seg": 5
+  },
+  {
+   "text": " big",
+   "start": 19.9,
+   "end": 20.08,
+   "seg": 5
+  },
+  {
+   "text": " things",
+   "start": 20.08,
+   "end": 20.44,
+   "seg": 5
+  },
+  {
+   "text": " really",
+   "start": 20.44,
+   "end": 20.8,
+   "seg": 5
+  },
+  {
+   "text": " are,",
+   "start": 20.8,
+   "end": 20.99,
+   "seg": 5
+  },
+  {
+   "text": " and",
+   "start": 21.561,
+   "end": 21.611,
+   "seg": 6
+  },
+  {
+   "text": " sometimes",
+   "start": 21.59,
+   "end": 22.07,
+   "seg": 6
+  },
+  {
+   "text": " we'll",
+   "start": 22.07,
+   "end": 22.47,
+   "seg": 6
+  },
+  {
+   "text": " just",
+   "start": 22.47,
+   "end": 22.8,
+   "seg": 6
+  },
+  {
+   "text": " stop",
+   "start": 22.8,
+   "end": 23.05,
+   "seg": 6
+  },
+  {
+   "text": " and",
+   "start": 23.05,
+   "end": 23.28,
+   "seg": 6
+  },
+  {
+   "text": " wonder.",
+   "start": 23.28,
+   "end": 23.781,
+   "seg": 6
+  },
+  {
+   "text": " I'm",
+   "start": 24.131,
+   "end": 24.25,
+   "seg": 7
+  },
+  {
+   "text": " Sepi.",
+   "start": 24.25,
+   "end": 24.58,
+   "seg": 7
+  },
+  {
+   "text": " See",
+   "start": 25.02,
+   "end": 25.08,
+   "seg": 7
+  },
+  {
+   "text": " you",
+   "start": 25.08,
+   "end": 25.33,
+   "seg": 7
+  },
+  {
+   "text": " in",
+   "start": 25.33,
+   "end": 25.5,
+   "seg": 7
+  },
+  {
+   "text": " the",
+   "start": 25.5,
+   "end": 25.74,
+   "seg": 7
+  },
+  {
+   "text": " next",
+   "start": 25.74,
+   "end": 26.09,
+   "seg": 7
+  },
+  {
+   "text": " episode.",
+   "start": 26.09,
+   "end": 26.321,
+   "seg": 7
+  }
+ ],
+ "timing": {
+  "loadSec": 9.25,
+  "ttsSec": 6.91,
+  "rhubarbSec": 9.58,
+  "whisperSec": 9.41
+ },
+ "tokens": [
+  {
+   "text": "Hi",
+   "start": 0,
+   "end": 0.54,
+   "seg": -1
+  },
+  {
+   "text": ",",
+   "start": 0.54,
+   "end": 0.58,
+   "seg": 0
+  },
+  {
+   "text": " I",
+   "start": 0.58,
+   "end": 0.7,
+   "seg": 0
+  },
+  {
+   "text": "'m",
+   "start": 0.7,
+   "end": 0.98,
+   "seg": 0
+  },
+  {
+   "text": " Sep",
+   "start": 0.98,
+   "end": 1.39,
+   "seg": 0
+  },
+  {
+   "text": "i",
+   "start": 1.39,
+   "end": 1.93,
+   "seg": 0
+  },
+  {
+   "text": ".",
+   "start": 1.93,
+   "end": 2,
+   "seg": 0
+  },
+  {
+   "text": " Every",
+   "start": 2,
+   "end": 2.32,
+   "seg": 0
+  },
+  {
+   "text": " week",
+   "start": 2.32,
+   "end": 2.59,
+   "seg": 0
+  },
+  {
+   "text": " I",
+   "start": 2.59,
+   "end": 2.64,
+   "seg": 0
+  },
+  {
+   "text": " turn",
+   "start": 2.64,
+   "end": 2.9,
+   "seg": 0
+  },
+  {
+   "text": " one",
+   "start": 2.9,
+   "end": 3.09,
+   "seg": 0
+  },
+  {
+   "text": " big",
+   "start": 3.09,
+   "end": 3.32,
+   "seg": 0
+  },
+  {
+   "text": " question",
+   "start": 3.32,
+   "end": 3.8,
+   "seg": 0
+  },
+  {
+   "text": " into",
+   "start": 3.8,
+   "end": 4.02,
+   "seg": 0
+  },
+  {
+   "text": " a",
+   "start": 4.02,
+   "end": 4.07,
+   "seg": 0
+  },
+  {
+   "text": " short",
+   "start": 4.07,
+   "end": 4.35,
+   "seg": 0
+  },
+  {
+   "text": ",",
+   "start": 4.35,
+   "end": 4.57,
+   "seg": 0
+  },
+  {
+   "text": " true",
+   "start": 4.57,
+   "end": 4.65,
+   "seg": 0
+  },
+  {
+   "text": " story",
+   "start": 4.65,
+   "end": 4.86,
+   "seg": 0
+  },
+  {
+   "text": ".",
+   "start": 4.86,
+   "end": 5,
+   "seg": 0
+  },
+  {
+   "text": " When",
+   "start": 5,
+   "end": 5.51,
+   "seg": 0
+  },
+  {
+   "text": " the",
+   "start": 5.51,
+   "end": 5.62,
+   "seg": 1
+  },
+  {
+   "text": " numbers",
+   "start": 5.62,
+   "end": 6.02,
+   "seg": 1
+  },
+  {
+   "text": " start",
+   "start": 6.02,
+   "end": 6.42,
+   "seg": 1
+  },
+  {
+   "text": " to",
+   "start": 6.42,
+   "end": 6.53,
+   "seg": 1
+  },
+  {
+   "text": " move",
+   "start": 6.53,
+   "end": 6.77,
+   "seg": 1
+  },
+  {
+   "text": ",",
+   "start": 6.77,
+   "end": 7.03,
+   "seg": 1
+  },
+  {
+   "text": " I",
+   "start": 7.03,
+   "end": 7.13,
+   "seg": 1
+  },
+  {
+   "text": "'ll",
+   "start": 7.13,
+   "end": 7.14,
+   "seg": 1
+  },
+  {
+   "text": " walk",
+   "start": 7.14,
+   "end": 7.26,
+   "seg": 1
+  },
+  {
+   "text": " you",
+   "start": 7.26,
+   "end": 7.36,
+   "seg": 1
+  },
+  {
+   "text": " through",
+   "start": 7.36,
+   "end": 7.6,
+   "seg": 1
+  },
+  {
+   "text": " what",
+   "start": 7.6,
+   "end": 7.8,
+   "seg": 1
+  },
+  {
+   "text": " changed",
+   "start": 7.8,
+   "end": 8,
+   "seg": 1
+  },
+  {
+   "text": " and",
+   "start": 8,
+   "end": 9,
+   "seg": 1
+  },
+  {
+   "text": " why",
+   "start": 9,
+   "end": 9,
+   "seg": 1
+  },
+  {
+   "text": ".",
+   "start": 9,
+   "end": 9,
+   "seg": 1
+  },
+  {
+   "text": " I",
+   "start": 9,
+   "end": 9.06,
+   "seg": 1
+  },
+  {
+   "text": "'ll",
+   "start": 9.06,
+   "end": 9.24,
+   "seg": 1
+  },
+  {
+   "text": " take",
+   "start": 9.24,
+   "end": 9.71,
+   "seg": 1
+  },
+  {
+   "text": " you",
+   "start": 9.71,
+   "end": 9.72,
+   "seg": 2
+  },
+  {
+   "text": " to",
+   "start": 9.72,
+   "end": 9.87,
+   "seg": 2
+  },
+  {
+   "text": " where",
+   "start": 9.87,
+   "end": 10.17,
+   "seg": 2
+  },
+  {
+   "text": " it",
+   "start": 10.17,
+   "end": 10.29,
+   "seg": 2
+  },
+  {
+   "text": " happened",
+   "start": 10.29,
+   "end": 10.82,
+   "seg": 2
+  },
+  {
+   "text": ",",
+   "start": 10.82,
+   "end": 11.16,
+   "seg": 2
+  },
+  {
+   "text": " on",
+   "start": 11.16,
+   "end": 11.24,
+   "seg": 2
+  },
+  {
+   "text": " a",
+   "start": 11.24,
+   "end": 11.28,
+   "seg": 2
+  },
+  {
+   "text": " map",
+   "start": 11.28,
+   "end": 11.48,
+   "seg": 2
+  },
+  {
+   "text": " or",
+   "start": 11.48,
+   "end": 11.64,
+   "seg": 2
+  },
+  {
+   "text": " a",
+   "start": 11.64,
+   "end": 11.81,
+   "seg": 2
+  },
+  {
+   "text": " spinning",
+   "start": 11.81,
+   "end": 12.35,
+   "seg": 2
+  },
+  {
+   "text": " globe",
+   "start": 12.35,
+   "end": 13,
+   "seg": 2
+  },
+  {
+   "text": ".",
+   "start": 13,
+   "end": 13,
+   "seg": 3
+  },
+  {
+   "text": " I",
+   "start": 13,
+   "end": 13.09,
+   "seg": 3
+  },
+  {
+   "text": "'ll",
+   "start": 13.09,
+   "end": 13.21,
+   "seg": 3
+  },
+  {
+   "text": " ask",
+   "start": 13.21,
+   "end": 13.37,
+   "seg": 3
+  },
+  {
+   "text": " you",
+   "start": 13.37,
+   "end": 13.53,
+   "seg": 3
+  },
+  {
+   "text": " a",
+   "start": 13.53,
+   "end": 13.58,
+   "seg": 3
+  },
+  {
+   "text": " question",
+   "start": 13.58,
+   "end": 14.02,
+   "seg": 3
+  },
+  {
+   "text": " or",
+   "start": 14.02,
+   "end": 14.13,
+   "seg": 3
+  },
+  {
+   "text": " two",
+   "start": 14.13,
+   "end": 14.3,
+   "seg": 3
+  },
+  {
+   "text": ",",
+   "start": 14.3,
+   "end": 14.4,
+   "seg": 3
+  },
+  {
+   "text": " and",
+   "start": 14.4,
+   "end": 14.8,
+   "seg": 3
+  },
+  {
+   "text": " cheer",
+   "start": 14.8,
+   "end": 14.83,
+   "seg": 3
+  },
+  {
+   "text": " when",
+   "start": 14.83,
+   "end": 15.05,
+   "seg": 3
+  },
+  {
+   "text": " you",
+   "start": 15.05,
+   "end": 15.21,
+   "seg": 3
+  },
+  {
+   "text": " get",
+   "start": 15.21,
+   "end": 15.37,
+   "seg": 3
+  },
+  {
+   "text": " it",
+   "start": 15.37,
+   "end": 15.48,
+   "seg": 3
+  },
+  {
+   "text": " right",
+   "start": 15.48,
+   "end": 15.76,
+   "seg": 3
+  },
+  {
+   "text": ".",
+   "start": 15.76,
+   "end": 16,
+   "seg": 3
+  },
+  {
+   "text": " We",
+   "start": 16,
+   "end": 16.32,
+   "seg": 3
+  },
+  {
+   "text": "'ll",
+   "start": 16.32,
+   "end": 16.52,
+   "seg": -1
+  },
+  {
+   "text": " walk",
+   "start": 16.52,
+   "end": 16.58,
+   "seg": 4
+  },
+  {
+   "text": " through",
+   "start": 16.58,
+   "end": 17.03,
+   "seg": 4
+  },
+  {
+   "text": " history",
+   "start": 17.03,
+   "end": 17.48,
+   "seg": 4
+  },
+  {
+   "text": " together",
+   "start": 17.48,
+   "end": 18.1,
+   "seg": 4
+  },
+  {
+   "text": ",",
+   "start": 18.1,
+   "end": 18.14,
+   "seg": 4
+  },
+  {
+   "text": " step",
+   "start": 18.14,
+   "end": 18.46,
+   "seg": 4
+  },
+  {
+   "text": " by",
+   "start": 18.46,
+   "end": 18.52,
+   "seg": 4
+  },
+  {
+   "text": " step",
+   "start": 18.52,
+   "end": 18.78,
+   "seg": 4
+  },
+  {
+   "text": ".",
+   "start": 18.78,
+   "end": 19,
+   "seg": 4
+  },
+  {
+   "text": " We",
+   "start": 19,
+   "end": 19.3,
+   "seg": 4
+  },
+  {
+   "text": "'ll",
+   "start": 19.3,
+   "end": 19.41,
+   "seg": 5
+  },
+  {
+   "text": " find",
+   "start": 19.41,
+   "end": 19.59,
+   "seg": 5
+  },
+  {
+   "text": " out",
+   "start": 19.59,
+   "end": 19.72,
+   "seg": 5
+  },
+  {
+   "text": " how",
+   "start": 19.72,
+   "end": 19.9,
+   "seg": 5
+  },
+  {
+   "text": " big",
+   "start": 19.9,
+   "end": 20.08,
+   "seg": 5
+  },
+  {
+   "text": " things",
+   "start": 20.08,
+   "end": 20.44,
+   "seg": 5
+  },
+  {
+   "text": " really",
+   "start": 20.44,
+   "end": 20.8,
+   "seg": 5
+  },
+  {
+   "text": " are",
+   "start": 20.8,
+   "end": 20.99,
+   "seg": 5
+  },
+  {
+   "text": ",",
+   "start": 20.99,
+   "end": 21.14,
+   "seg": 5
+  },
+  {
+   "text": " and",
+   "start": 21.14,
+   "end": 21.59,
+   "seg": 5
+  },
+  {
+   "text": " sometimes",
+   "start": 21.59,
+   "end": 22.07,
+   "seg": 6
+  },
+  {
+   "text": " we",
+   "start": 22.07,
+   "end": 22.22,
+   "seg": 6
+  },
+  {
+   "text": "'ll",
+   "start": 22.22,
+   "end": 22.47,
+   "seg": 6
+  },
+  {
+   "text": " just",
+   "start": 22.47,
+   "end": 22.8,
+   "seg": 6
+  },
+  {
+   "text": " stop",
+   "start": 22.8,
+   "end": 23.05,
+   "seg": 6
+  },
+  {
+   "text": " and",
+   "start": 23.05,
+   "end": 23.28,
+   "seg": 6
+  },
+  {
+   "text": " wonder",
+   "start": 23.28,
+   "end": 24,
+   "seg": 6
+  },
+  {
+   "text": ".",
+   "start": 24,
+   "end": 24,
+   "seg": 7
+  },
+  {
+   "text": " I",
+   "start": 24,
+   "end": 24.16,
+   "seg": 7
+  },
+  {
+   "text": "'m",
+   "start": 24.16,
+   "end": 24.25,
+   "seg": 7
+  },
+  {
+   "text": " Sep",
+   "start": 24.25,
+   "end": 24.56,
+   "seg": 7
+  },
+  {
+   "text": "i",
+   "start": 24.56,
+   "end": 24.58,
+   "seg": 7
+  },
+  {
+   "text": ".",
+   "start": 24.58,
+   "end": 25.02,
+   "seg": 7
+  },
+  {
+   "text": " See",
+   "start": 25.02,
+   "end": 25.08,
+   "seg": 7
+  },
+  {
+   "text": " you",
+   "start": 25.08,
+   "end": 25.33,
+   "seg": 7
+  },
+  {
+   "text": " in",
+   "start": 25.33,
+   "end": 25.5,
+   "seg": 7
+  },
+  {
+   "text": " the",
+   "start": 25.5,
+   "end": 25.74,
+   "seg": 7
+  },
+  {
+   "text": " next",
+   "start": 25.74,
+   "end": 26.09,
+   "seg": 7
+  },
+  {
+   "text": " episode",
+   "start": 26.09,
+   "end": 26.68,
+   "seg": 7
+  },
+  {
+   "text": ".",
+   "start": 26.68,
+   "end": 27,
+   "seg": -1
+  }
+ ]
+}

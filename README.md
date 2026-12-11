@@ -2,7 +2,7 @@
 
 FACTORY is a planned autonomous media organization that researches topics, produces original short videos, and publishes them to YouTube Shorts and TikTok, with long-form YouTube later. It is designed to run at near-zero cost on Oracle Cloud's Always Free tier, using Remotion, FFmpeg, local text-to-speech and local captioning.
 
-**Status: research phase. No application code has been written.** Building starts only after the owner approves Phase 0 (see [ROADMAP.md](ROADMAP.md)).
+**Status: research and prototyping. No production application code yet; research prototypes live in [prototypes/](prototypes/).** Building starts only after the owner approves Phase 0 (see [ROADMAP.md](ROADMAP.md)).
 
 ## Who works here
 
@@ -33,6 +33,7 @@ Both assistants follow [AGENTS.md](AGENTS.md): claim work in [TASKS.md](TASKS.md
 | [RESEARCH.md](RESEARCH.md) | Verified findings, corrections, open questions and sources |
 | [CHANGELOG.md](CHANGELOG.md) | History of every change to this repository |
 | [docs/research/](docs/research/) | The full research reports |
+| [prototypes/](prototypes/) | Research prototypes: style tests, mascot concepts, the character system |
 
 ## Planned stack (not yet built)
 

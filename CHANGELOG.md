@@ -2,6 +2,13 @@
 
 Every change to this repository, newest first. Format and rules: [AGENTS.md](AGENTS.md#4-formats).
 
+## 2026-12-11 · Claude · T-023, T-024
+- Added `prototypes/remotion-lab/`: the Remotion test project (style tests, mascot concepts v1, character system v2), its scripts and generated voice tracks. Renders and large tool binaries stay out of Git.
+- Character system v2: shared rig (lip sync, expressions, reactions, pointing, walking, gestures, turn, gaze, camera), the seven launch styles as scene kits, and an identity lock that fails when a character's look or voice changes.
+- Screen tests of all three concepts rendered and measured; MP4 previews shared privately with the owner.
+- New research note with measurements; proposed decisions DEC-015 to DEC-017; owner decision T-025 opened.
+- Files: prototypes/remotion-lab/, docs/research/2026-12-11-character-system.md, docs/research/assets/, ARCHITECTURE.md, TASKS.md, AGENTS.md, README.md
+
 ## 2026-12-10 · Claude · T-019
 - Set up the shared workspace for Claude and ChatGPT: README, ARCHITECTURE (with the technology decision log), ROADMAP, TASKS, RESEARCH, CHANGELOG, AGENTS, and a CLAUDE.md pointer to AGENTS.md.
 - Imported both research reports from Claude Docs into `docs/research/`, with diagrams redrawn as Mermaid and the contact sheet of test renders.

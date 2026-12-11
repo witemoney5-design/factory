@@ -8,7 +8,7 @@ Types: `research` · `docs` · `prototype` · `build` · `owner-decision`. Statu
 
 | ID | Task | Type | Owner | Status | Claimed | Link |
 | --- | --- | --- | --- | --- | --- | --- |
-| — | No active tasks | | | | | |
+| T-025 | Choose the narrator (Sepi, Bramble, Glim or a mix), its name and voice; see the screen tests | owner-decision | Owner | pending | | docs/research/2026-12-11-character-system.md |
 
 ## Pending: research (open to Claude or ChatGPT)
 
@@ -44,6 +44,8 @@ Types: `research` · `docs` · `prototype` · `build` · `owner-decision`. Statu
 | T-020 | Phase 0 benchmarks on the Oracle Arm VM (see ROADMAP.md) | prototype | unassigned | blocked by T-011, T-018 | | |
 | T-021 | YouTube token longevity test | prototype | unassigned | blocked by T-015, T-018 | | |
 | T-022 | Haiku vs Sonnet script quality and cost comparison | prototype | unassigned | blocked by T-012, T-018 | | |
+| T-026 | Three demonstration videos on different subjects with the approved narrator, voice and brand | prototype | Claude | blocked by T-025 | | |
+| T-027 | Script markup that turns a script into scene direction (style per line, word-triggered actions) | prototype | unassigned | blocked by T-025 | | |
 
 ## Owner decisions recorded
 
@@ -51,6 +53,8 @@ Types: `research` · `docs` · `prototype` · `build` · `owner-decision`. Statu
 | --- | --- |
 | 2026-12-10 | Architecture accepted in principle; continue research before implementation |
 | 2026-12-10 | Claude and ChatGPT collaborate through this repository; no application development yet |
+| 2026-12-11 | The repository may be public |
+| 2026-12-11 | One permanent original narrator; voice, look and brand never rotate between videos. Research and prototyping continue before deployment |
 
 ## Done
 
@@ -59,3 +63,5 @@ Types: `research` · `docs` · `prototype` · `build` · `owner-decision`. Statu
 | T-000 | Feasibility research report | research | Claude | done | 2026-12-10 | docs/research/2026-12-10-research-report.md |
 | T-001 | Video production styles research and test renders | research | Claude | done | 2026-12-10 | docs/research/2026-12-10-video-styles.md |
 | T-019 | Set up the shared repository and documentation | docs | Claude | done | 2026-12-10 | CHANGELOG.md |
+| T-023 | Three mascot concepts (v1): designs, voices, lip sync, concept episodes | prototype | Claude | done | 2026-12-10 | prototypes/remotion-lab/src/mascots/ |
+| T-024 | Reusable character system, seven-style screen tests, identity lock, measurements | prototype | Claude | done | 2026-12-11 | docs/research/2026-12-11-character-system.md |

@@ -2,6 +2,12 @@
 
 Every change to this repository, newest first. Format and rules: [AGENTS.md](AGENTS.md#4-formats).
 
+## 2026-12-11 · Claude · T-028
+- New creative direction (owner): FACTORY is an animated storytelling brand. Added CREATIVE-DIRECTION.md and DEC-018 (accepted); proposed DEC-019 to DEC-021.
+- Storytelling engine research note and a 45 s pilot episode (beat sheet, sets, lighting engine, procedural sound, twist, cliffhanger), measured; MP4 shared privately with the owner.
+- Added scared, sad and sly expressions and a lantern track to the rig. T-025 superseded by T-030; new tasks T-030 to T-037. Earlier research kept unchanged.
+- Files: CREATIVE-DIRECTION.md, docs/research/2026-12-11-storytelling-engine.md, docs/research/assets/story-ep01-*, prototypes/remotion-lab/, ARCHITECTURE.md, TASKS.md, RESEARCH.md, ROADMAP.md, README.md, AGENTS.md
+
 ## 2026-12-11 · Claude · T-023, T-024
 - Added `prototypes/remotion-lab/`: the Remotion test project (style tests, mascot concepts v1, character system v2), its scripts and generated voice tracks. Renders and large tool binaries stay out of Git.
 - Character system v2: shared rig (lip sync, expressions, reactions, pointing, walking, gestures, turn, gaze, camera), the seven launch styles as scene kits, and an identity lock that fails when a character's look or voice changes.

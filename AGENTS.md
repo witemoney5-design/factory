@@ -83,6 +83,7 @@ Decisions in the decision log in [ARCHITECTURE.md](ARCHITECTURE.md) change only 
 | Path | Purpose | Who edits |
 | --- | --- | --- |
 | README.md | Overview | Either, via pull request |
+| CREATIVE-DIRECTION.md | Brand, narrator, look, sound and storytelling rules | Owner sets the direction; either proposes changes |
 | ARCHITECTURE.md | Architecture and decision log | Either proposes; owner approves decisions |
 | ROADMAP.md | Phases and gates | Either proposes; owner approves |
 | TASKS.md | Assignments and claims | Either (claims go straight to `main`) |

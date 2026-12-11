@@ -13,6 +13,7 @@ import { Parallax } from "./styles/Parallax";
 import { Audiogram } from "./styles/Audiogram";
 import { MascotSheet } from "./mascots/Sheet";
 import { MascotEpisode } from "./mascots/Episode";
+import { Episode, episodeMetadata } from "./story/Episode";
 import { CastScreenTest, CastSheet, castMetadata } from "./cast/Comps";
 const v = { fps: 30, width: 1080, height: 1920 };
 export const RemotionRoot: React.FC = () => (
@@ -40,5 +41,6 @@ export const RemotionRoot: React.FC = () => (
         <Composition id={`CastSheet-${c}`} component={CastSheet} durationInFrames={1} fps={30} width={1920} height={1080} defaultProps={{ char: c }} />
       </React.Fragment>
     ))}
+      <Composition id="Story-ep01" component={Episode} defaultProps={{ ep: "ep01" }} calculateMetadata={episodeMetadata} durationInFrames={300} {...v} />
   </>
 );

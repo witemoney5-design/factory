@@ -25,6 +25,11 @@ flowchart TB
 | Feasibility research report: hosting, stack, publishing, policy, costs, risks | Done 2026-12-10 |
 | Video production styles research: 19 styles, 10 test renders, local voice and captions | Done 2026-12-10 |
 | Shared GitHub workspace for Claude and ChatGPT | Done 2026-12-10 |
+| Character system and screen tests | Done 2026-12-11 |
+| Creative direction: animated storytelling brand ([CREATIVE-DIRECTION.md](CREATIVE-DIRECTION.md)) | Done 2026-12-11 (owner direction) |
+| Storytelling engine research and 45 s pilot episode | Done 2026-12-11 |
+| Narrator concept, voice and audience setting (T-030, T-031, T-032) | Waiting for the owner |
+| Three demonstration episodes in different genres (T-026) | After T-030 and T-031 |
 | Open research questions (see TASKS.md) | Pending |
 
 ## Phase 0: feasibility tests on the real platform
@@ -46,13 +51,13 @@ Settles every assumption before building. Tests to run on the Oracle Arm VM:
 
 ## Phases 1–4
 
-See the diagram above. Detail in [docs/research/2026-12-10-research-report.md](docs/research/2026-12-10-research-report.md#phased-development-roadmap). Phase 1 uses the seven launch styles in [ARCHITECTURE.md](ARCHITECTURE.md#style-library), not the four in the first report.
+See the diagram above. Detail in [docs/research/2026-12-10-research-report.md](docs/research/2026-12-10-research-report.md#phased-development-roadmap). Phase 1 now produces animated story episodes from beat sheets with the permanent narrator (DEC-018, DEC-019); the seven explainer styles are kept as props inside stories.
 
 ## Owner decisions needed before Phase 0
 
 Tracked as owner tasks in [TASKS.md](TASKS.md):
 
-- Niche and language (the reports assume English and the US market).
+- Niche and language: niche set to animated storytelling (2026-12-11); language still assumed English and the US market.
 - Oracle signup: approve creating the account (a card is likely needed for verification) and choose the home region.
 - AI budget: approve an Anthropic Console account with a monthly cap, for example $10.
 - TikTok route: start with posting from the iPhone, and approve a Metricool Free test account.

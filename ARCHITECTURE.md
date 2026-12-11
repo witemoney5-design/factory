@@ -91,6 +91,8 @@ A style is a grammar of components with parameters (palette, type pairing, pacin
 
 ## Style library
 
+**Direction changed on 2026-12-11 (DEC-018):** the main channel tells animated stories; the styles below are kept as tools and props inside stories (a map in a mystery, a chart in a science-fiction log), not as the format. See [CREATIVE-DIRECTION.md](CREATIVE-DIRECTION.md).
+
 Launch set (Phase 1), all drawn by code and fully automatic: kinetic typography, data story and chart race, map and globe story, quiz and challenge, timeline and history, scale and comparison, generative-art essay. Word-caption audiogram is a caption layer used by every style. Phase 2 adds icon explainer, whiteboard drawing, simulation explainer, 3D accents, procedural parallax and code walkthrough. Full profiles of all 19 styles studied: [docs/research/2026-12-10-video-styles.md](docs/research/2026-12-10-video-styles.md).
 
 ## Technology decision log
@@ -113,6 +115,10 @@ Statuses: **Accepted** (owner approved) · **Proposed** (research recommendation
 | DEC-012 | Claude API for writing tasks only; compare Haiku 5.5 and Sonnet 5.5 in Phase 0 | Proposed; spending needs owner approval | Estimated $1–$5 a month (assumption) |
 | DEC-013 | Originality engine: seeded components, rotating art direction, diversity check, licence log | Proposed | Video styles report, "The originality engine" |
 | DEC-014 | Rejected formats: stock-footage narrative, music-visualiser loops, text over gameplay, AI video generation, voice cloning of real people | Rejected | Rights, reused-content and spam policy risk; cost |
-| DEC-015 | One permanent code-drawn narrator on a shared rig (SVG in Remotion); every style is a scene kit the narrator performs in | Proposed; owner chooses the character (T-025) | Character system research 2026-12-11: ~1.2 s render per video second on 4 cores |
+| DEC-015 | One permanent code-drawn narrator on a shared rig (SVG in Remotion); every style is a scene kit the narrator performs in | Proposed; rig kept, character now chosen under DEC-018 (T-030); DEC-019 proposes hand-drawn parts on the rig | Character system research 2026-12-11: ~1.2 s render per video second on 4 cores |
 | DEC-016 | Identity lock: hash the character's design files and voice preset and compare a rendered reference sheet before every render | Proposed | Tested 2026-12-11: caught a voice-speed change |
 | DEC-017 | Lip sync with Rhubarb Lip Sync 1.14.0 (MIT), mouth cues from the narration audio and script | Proposed | 8–10 s per 30 s of speech; no official Arm Linux build (untested on Arm) |
+| DEC-018 | Creative direction: animated storytelling brand (horror, suspense, mystery, emotional, wholesome, science fiction, twist endings), one permanent narrator in an original anime cel style; explainer styles become props inside stories | Accepted (owner, 2026-12-11) | [CREATIVE-DIRECTION.md](CREATIVE-DIRECTION.md); supersedes the explainer-first parts of the style library and DEC-013's story shapes for the main channel |
+| DEC-019 | Story engine: an episode is a JSON beat sheet (acts, sets, narration, camera, transitions, light, sound cues); code renders it. Narrator drawn once by hand as layered parts and rigged in code (cut-out animation) | Proposed (T-030, T-034) | Pilot 2026-12-11: 45 s episode, 1.5 s render per video second on 4 cores |
+| DEC-020 | Sound design synthesised with FFmpeg by default; recorded effects only from CC0 (or logged CC BY) sources | Proposed | Pilot: 8 effects in 0.9 s, no licences to track |
+| DEC-021 | Asset order of preference: made in code → CC0 → CC BY with credit. Never NC, personal-use-only, Pinterest or search-engine images | Proposed | [Storytelling engine research](docs/research/2026-12-11-storytelling-engine.md#3-assets-free-and-commercially-permitted) |

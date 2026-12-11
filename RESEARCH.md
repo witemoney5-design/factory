@@ -4,6 +4,8 @@ Verified findings, measurements, corrections and sources for FACTORY. Full repor
 
 - [Feasibility research report](docs/research/2026-12-10-research-report.md) (Claude, 2026-12-10): hosting, stack, publishing, policy, costs, risks, roadmap.
 - [Video production styles](docs/research/2026-12-10-video-styles.md) (Claude, 2026-12-10): 19 styles, 10 test renders, originality, retention, copyright.
+- [Character system](docs/research/2026-12-11-character-system.md) (Claude, 2026-12-11): rig, lip sync, identity lock, screen tests, measurements.
+- [Storytelling engine](docs/research/2026-12-11-storytelling-engine.md) (Claude, 2026-12-11): animated story direction, beat sheets, lighting, procedural sound, free assets, anime look, pilot episode.
 
 Labels: **Verified** = on the provider's own page (linked) · **Reported** = third party · **Assumption** = estimate or judgment · **Measured** = run by an assistant, with machine and method stated. Pages were read on the date of the report; re-check before relying on them (T-008).
 
@@ -28,6 +30,20 @@ Labels: **Verified** = on the provider's own page (linked) · **Reported** = thi
 | TikTok | AI-generated content label exists | Reported (page linked, not fully read) |
 | Metricool | Free plan auto-publishes up to 20 posts a month; server-side API is on Advanced (from $53/month); free MCP route contradictory | Partly verified (T-006) |
 | Costs | About $1–$5 a month, almost all AI text generation | Assumption (prices verified, volumes assumed) |
+
+## Key findings: storytelling direction (2026-12-11)
+
+| Topic | Finding | Status |
+| --- | --- | --- |
+| Story engine | A 45 s animated horror pilot with camera moves, transitions, lighting, a twist and a synthesised soundtrack renders at 1.50 s per video second (4 cores, concurrency 4, peak +2.1 GB) | Measured |
+| Sound | Rain, drone, thunder, buzz, heartbeat, knocks, static and a sting synthesised by FFmpeg in 0.9 s; no licence needed | Measured |
+| YouTube | Family-targeted content with mature themes (including violent cartoons aimed at children) is not allowed; horror must be "not made for kids" | Verified ([policy](https://support.google.com/youtube/answer/2801999)) |
+| Originality | The owner's anime reference resembles Gon Freecss (Hunter × Hunter); use the style, not the design | Reported (Wikipedia, fandom wiki) |
+| Assets | Kenney and Poly Haven are CC0 | Verified |
+| Assets | ambientCG and FreePD CC0; Sonniss GDC bundles royalty-free without attribution; Incompetech needs credit | Reported |
+| Voice | Chatterbox: MIT, emotion-intensity control, watermark | Reported (T-033) |
+| Voice | Kokoro has no emotion control and no child voices | Measured (voice list and pilot) |
+| Pinterest | Not reachable with the research tools available; use only as a private mood board, never as an asset source | Measured (no results returned) |
 
 ## Measurements (4-core x86 container, no GPU, Remotion 4.0.549, FFmpeg 6.1.1)
 

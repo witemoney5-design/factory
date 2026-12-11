@@ -26,6 +26,7 @@ export const OPEN: Record<Gesture, number> = { rest: 0.5, point: 0.1, reach: 0.8
 export type BodyProps = {
   e: ReturnType<typeof exprAt>; v: Viseme; blink: number; look: Pt; time: number; talk: number; id: string;
   hands: Record<Side, Hand>; walk: { phase: number; amt: number }; turn: number; headTilt: number; morph?: { from: string; to: string; t: number };
+  lantern?: { on: number; color: string };
 };
 
 // Everything the system needs to know about a character. Coordinates are the character's own
@@ -110,6 +111,7 @@ export type ActorScript = {
   look?: { t: number; at: Target | "cam" }[];
   beats?: { t: number; b: Beat }[];
   morph?: { t: number; v: string }[];
+  lantern?: { t: number; on: number; color: string }[];
   speechOffset: number; // scene time at which this scene's speech starts in the global mouth track
 };
 export type Targets = Record<string, Pt | ((t: number) => Pt)>;
@@ -203,8 +205,16 @@ export function actorAt(a: ActorScript, t: number, fps: number, targets: Targets
   return {
     pos, scale, face, turn, walk: { phase, amt: walkAmt }, rootY: bob + bt.y, rootRot, rootSquash: bt.squash, headTilt: bt.tilt,
     toWorld, toLocal, headW: toWorld(rig.head), chestW: toWorld(rig.chest),
-    body: { e, v, blink, look, time: t, talk, id: rig.id, hands, walk: { phase, amt: walkAmt }, turn: turn * face, headTilt: bt.tilt, morph },
+    body: { e, v, blink, look, time: t, talk, id: rig.id, hands, walk: { phase, amt: walkAmt }, turn: turn * face, headTilt: bt.tilt, morph, lantern: lanternAt(a.lantern, t) },
   };
+}
+
+function lanternAt(tr: { t: number; on: number; color: string }[] | undefined, t: number) {
+  if (!tr) return undefined;
+  const { from, to, k } = blendKey(tr, t, 0.6);
+  const hx = (c: string) => [1, 3, 5].map((i) => parseInt(c.slice(i, i + 2), 16));
+  const A = hx(from.color), B = hx(to.color);
+  return { on: lerp(from.on, to.on, k), color: "#" + A.map((v, i) => Math.round(lerp(v, B[i], k)).toString(16).padStart(2, "0")).join("") };
 }
 
 // ---------- camera ----------

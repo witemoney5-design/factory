@@ -1,0 +1,22 @@
+// Render an episode to MP4 and record wall time, CPU and peak memory (whole machine RSS delta).
+import { bundle } from "@remotion/bundler";
+import { renderMedia, selectComposition } from "@remotion/renderer";
+import { execSync } from "node:child_process";
+import fs from "node:fs";
+const ep = process.argv[2] || "ep01", concurrency = +(process.argv[3] || 4);
+const rss = () => +execSync("ps -eo rss= | awk '{s+=$1} END {print s}'").toString() / 1024;
+const cpu = () => fs.readFileSync("/proc/stat", "utf8").split("\n")[0].split(/\s+/).slice(1).map(Number);
+const base = rss(); let peak = base;
+const iv = setInterval(() => { peak = Math.max(peak, rss()); }, 500);
+const c0 = cpu(), t0 = performance.now();
+const serveUrl = await bundle({ entryPoint: "src/index.ts" });
+const composition = await selectComposition({ serveUrl, id: `Story-${ep}`, inputProps: { ep } });
+const out = `out/story/${ep}/Story-${ep}.mp4`;
+await renderMedia({ serveUrl, composition, codec: "h264", outputLocation: out, inputProps: { ep }, concurrency, crf: 20 });
+clearInterval(iv);
+const c1 = cpu(), sec = (performance.now() - t0) / 1000;
+const busy = (a) => a.reduce((x, y) => x + y, 0) - a[3] - a[4];
+const cpuPct = (100 * (busy(c1) - busy(c0))) / (c1.reduce((x, y) => x + y, 0) - c0.reduce((x, y) => x + y, 0));
+const m = { ep, concurrency, videoSec: composition.durationInFrames / 30, renderSec: +sec.toFixed(1), secPerVideoSec: +(sec / (composition.durationInFrames / 30)).toFixed(2), cpuPct: +cpuPct.toFixed(0), peakExtraMB: Math.round(peak - base), sizeMB: +(fs.statSync(out).size / 1e6).toFixed(1), cores: (await import("node:os")).cpus().length };
+fs.writeFileSync(`out/story/${ep}/render-metrics.json`, JSON.stringify(m, null, 1));
+console.log(JSON.stringify(m));

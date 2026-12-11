@@ -8,8 +8,7 @@ Types: `research` · `docs` · `prototype` · `build` · `owner-decision`. Statu
 
 | ID | Task | Type | Owner | Status | Claimed | Link |
 | --- | --- | --- | --- | --- | --- | --- |
-| T-028 | Creative direction: animated storytelling brand; storytelling engine research and pilot episode | research / prototype | Claude | in progress | 2026-12-11 | |
-| T-025 | Choose the narrator (Sepi, Bramble, Glim or a mix), its name and voice; see the screen tests | owner-decision | Owner | pending | | docs/research/2026-12-11-character-system.md |
+| T-030 | Approve the narrator concept: original design in the reference anime style (not the reference character), name, personality, signature prop | owner-decision | Owner | pending | | CREATIVE-DIRECTION.md |
 
 ## Pending: research (open to Claude or ChatGPT)
 
@@ -24,6 +23,15 @@ Types: `research` · `docs` · `prototype` · `build` · `owner-decision`. Statu
 | T-008 | Re-check every **Verified** item in RESEARCH.md that is older than 30 days before Phase 0 starts | research | unassigned | pending | | |
 | T-009 | Review both research reports for errors or weak sources; file disagreements under "Disputed" in RESEARCH.md | research | unassigned | pending | | |
 
+## Pending: research and prototypes (story direction)
+
+| ID | Task | Type | Owner | Status | Claimed | Link |
+| --- | --- | --- | --- | --- | --- | --- |
+| T-033 | Verify Chatterbox TTS licence from its repository; measure CPU speed and emotional range against Kokoro | research | unassigned | pending | | |
+| T-034 | Cut-out narrator pipeline: layered SVG from Inkscape (parts named by convention) loaded onto the cast rig with lip sync and identity lock | prototype | unassigned | blocked by T-030 | | |
+| T-035 | Series bible and continuity file; a beat-sheet validator (hook timing, clues before twist, one target feeling) | prototype | unassigned | pending | | |
+| T-037 | Recorded CC0 sound starter pack (footsteps, doors, cloth, voices) with licence records | research | unassigned | pending | | |
+
 ## Pending: owner decisions (block Phase 0)
 
 | ID | Task | Type | Owner | Status | Claimed | Link |
@@ -37,6 +45,9 @@ Types: `research` · `docs` · `prototype` · `build` · `owner-decision`. Statu
 | T-016 | Decide on labelling videos that use a synthetic voice | owner-decision | Owner | pending | | |
 | T-017 | Check TikTok Creator Rewards eligibility for your country in the app | owner-decision | Owner | pending | | |
 | T-018 | Approve the start of Phase 0 | owner-decision | Owner | pending | | |
+| T-031 | Choose the narrator's permanent voice (Kokoro voice, a consenting voice actor via Chatterbox, or the owner) | owner-decision | Owner | pending | | docs/research/2026-12-11-storytelling-engine.md#4-voice |
+| T-032 | Audience and intensity: horror episodes set "not made for kids"; how far scares may go (implied vs shown) | owner-decision | Owner | pending | | docs/research/2026-12-11-storytelling-engine.md#7-platform-policy |
+| T-036 | Art route for the narrator: draw it yourself, a volunteer, or a paid artist for the model sheet and parts (spending needs approval) | owner-decision | Owner | pending | | docs/research/2026-12-11-storytelling-engine.md#5-reaching-the-anime-look |
 
 ## Blocked until Phase 0 is approved
 
@@ -45,8 +56,8 @@ Types: `research` · `docs` · `prototype` · `build` · `owner-decision`. Statu
 | T-020 | Phase 0 benchmarks on the Oracle Arm VM (see ROADMAP.md) | prototype | unassigned | blocked by T-011, T-018 | | |
 | T-021 | YouTube token longevity test | prototype | unassigned | blocked by T-015, T-018 | | |
 | T-022 | Haiku vs Sonnet script quality and cost comparison | prototype | unassigned | blocked by T-012, T-018 | | |
-| T-026 | Three demonstration videos on different subjects with the approved narrator, voice and brand | prototype | Claude | blocked by T-025 | | |
-| T-027 | Script markup that turns a script into scene direction (style per line, word-triggered actions) | prototype | unassigned | blocked by T-025 | | |
+| T-026 | Three demonstration episodes in different genres (for example horror, wholesome, science fiction) with the approved narrator, voice and brand | prototype | Claude | blocked by T-030, T-031 | | |
+| T-027 | Script markup that turns a script into scene direction (style per line, word-triggered actions); superseded in part by the beat sheet (T-028) | prototype | unassigned | blocked by T-030 | | |
 
 ## Owner decisions recorded
 
@@ -56,6 +67,7 @@ Types: `research` · `docs` · `prototype` · `build` · `owner-decision`. Statu
 | 2026-12-10 | Claude and ChatGPT collaborate through this repository; no application development yet |
 | 2026-12-11 | The repository may be public |
 | 2026-12-11 | One permanent original narrator; voice, look and brand never rotate between videos. Research and prototyping continue before deployment |
+| 2026-12-11 | FACTORY becomes an animated storytelling media brand: original horror, suspense, mystery, emotional, wholesome and science-fiction stories with twists; videos should feel like miniature animated movies. Narrator style target: the owner's anime reference sheet (see CREATIVE-DIRECTION.md). T-025 (choose Sepi, Bramble or Glim) superseded by T-030 |
 
 ## Done
 
@@ -66,3 +78,5 @@ Types: `research` · `docs` · `prototype` · `build` · `owner-decision`. Statu
 | T-019 | Set up the shared repository and documentation | docs | Claude | done | 2026-12-10 | CHANGELOG.md |
 | T-023 | Three mascot concepts (v1): designs, voices, lip sync, concept episodes | prototype | Claude | done | 2026-12-10 | prototypes/remotion-lab/src/mascots/ |
 | T-024 | Reusable character system, seven-style screen tests, identity lock, measurements | prototype | Claude | done | 2026-12-11 | docs/research/2026-12-11-character-system.md |
+| T-025 | Choose the narrator among Sepi, Bramble and Glim | owner-decision | Owner | superseded by T-030 (owner, 2026-12-11) | | |
+| T-028 | Creative direction: animated storytelling brand; storytelling engine research and pilot episode | research / prototype | Claude | done | 2026-12-11 | docs/research/2026-12-11-storytelling-engine.md |

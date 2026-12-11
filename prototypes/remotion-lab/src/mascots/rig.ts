@@ -27,6 +27,9 @@ export const EXPRESSIONS = {
   surprised: { browL: 1, browR: 1, browAngle: -0.2, lid: 1, squint: 0, pupil: 0.7, smile: 0, blush: 0, mood: 2 },
   worried: { browL: 0.45, browR: 0.45, browAngle: -0.9, lid: 0.8, squint: 0.15, pupil: 0.9, smile: -0.6, blush: 0, mood: 5 },
   laughing: { browL: 0.5, browR: 0.5, browAngle: 0, lid: 0.08, squint: 1, pupil: 1, smile: 1, blush: 1, mood: 1 },
+  scared: { browL: 0.8, browR: 0.8, browAngle: -1, lid: 1, squint: 0, pupil: 0.55, smile: -0.7, blush: 0, mood: 5 },
+  sad: { browL: 0.3, browR: 0.3, browAngle: -0.9, lid: 0.55, squint: 0.2, pupil: 0.95, smile: -0.55, blush: 0.2, mood: 5 },
+  sly: { browL: -0.3, browR: 0.5, browAngle: 0.3, lid: 0.6, squint: 0.3, pupil: 0.9, smile: 0.6, blush: 0, mood: 4 },
 } satisfies Record<string, Expr>;
 export type ExprName = keyof typeof EXPRESSIONS;
 

@@ -1,0 +1,11 @@
+{
+ "ep": "ep01",
+ "concurrency": 4,
+ "videoSec": 45.233333333333334,
+ "renderSec": 67.8,
+ "secPerVideoSec": 1.5,
+ "cpuPct": 91,
+ "peakExtraMB": 2134,
+ "sizeMB": 8.9,
+ "cores": 4
+}

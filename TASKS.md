@@ -8,7 +8,7 @@ Types: `research` · `docs` · `prototype` · `build` · `owner-decision`. Statu
 
 | ID | Task | Type | Owner | Status | Claimed | Link |
 | --- | --- | --- | --- | --- | --- | --- |
-| T-030 | Approve the narrator concept: original design in the reference anime style (not the reference character), name, personality, signature prop | owner-decision | Owner | pending | | CREATIVE-DIRECTION.md |
+| T-030 | Approve the narrator concept: pick one of three original concepts (Lantern Keeper, Night Archivist, After-Hours Host), drawn in the reference style only | owner-decision | Owner | pending | | docs/research/2026-12-11-storytelling-engine.md#narrator-concepts-v2 |
 
 ## Pending: research (open to Claude or ChatGPT)
 
@@ -67,6 +67,7 @@ Types: `research` · `docs` · `prototype` · `build` · `owner-decision`. Statu
 | 2026-12-10 | Claude and ChatGPT collaborate through this repository; no application development yet |
 | 2026-12-11 | The repository may be public |
 | 2026-12-11 | One permanent original narrator; voice, look and brand never rotate between videos. Research and prototyping continue before deployment |
+| 2026-12-11 | The HOSHI reference sheet is a style guide only (cel shading, palette, sheet layout); the narrator is a new original design |
 | 2026-12-11 | FACTORY becomes an animated storytelling media brand: original horror, suspense, mystery, emotional, wholesome and science-fiction stories with twists; videos should feel like miniature animated movies. Narrator style target: the owner's anime reference sheet (see CREATIVE-DIRECTION.md). T-025 (choose Sepi, Bramble or Glim) superseded by T-030 |
 
 ## Done

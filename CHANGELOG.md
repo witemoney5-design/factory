@@ -2,6 +2,10 @@
 
 Every change to this repository, newest first. Format and rules: [AGENTS.md](AGENTS.md#4-formats).
 
+## 2026-12-11 · Claude · T-030 (concepts)
+- Owner decision: the HOSHI reference is a style guide only. Drew three original narrator concepts (sheets, expressions, silhouettes, line-up) for the owner to choose from; shared privately.
+- Files: prototypes/remotion-lab/src/narrator/, prototypes/remotion-lab/scripts/narrator-stills.mjs, docs/research/assets/narrator-*.jpg, docs/research/2026-12-11-storytelling-engine.md, CREATIVE-DIRECTION.md, TASKS.md
+
 ## 2026-12-11 · Claude · T-028
 - New creative direction (owner): FACTORY is an animated storytelling brand. Added CREATIVE-DIRECTION.md and DEC-018 (accepted); proposed DEC-019 to DEC-021.
 - Storytelling engine research note and a 45 s pilot episode (beat sheet, sets, lighting engine, procedural sound, twist, cliffhanger), measured; MP4 shared privately with the owner.

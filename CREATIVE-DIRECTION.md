@@ -27,6 +27,8 @@ Every episode names the one feeling it is built for (fear, curiosity, happiness,
 - **Signature (proposal)**: a lantern whose light colour follows the story's mood (warm amber for safety, green for mystery, red for danger). It ties the narrator to the lighting engine and is easy to recognise in a thumbnail. Shown as a placeholder silhouette in the pilot.
 - **Role in an episode**: opens and closes the story (cold open hook or framing line, final line and "next episode" hook), and appears at chosen moments; the story world itself carries most of the screen time.
 
+**Owner decision (2026-12-11):** the reference is a style guide only; the narrator is designed from scratch. Three original concepts are drawn for the owner to choose from (T-030): [Lantern Keeper](docs/research/assets/narrator-keeper.jpg), [Night Archivist](docs/research/assets/narrator-archivist.jpg), [After-Hours Host](docs/research/assets/narrator-host.jpg) ([line-up](docs/research/assets/narrator-lineup.jpg)).
+
 The design is **not final** until the owner approves it (T-030). Nothing is published before that.
 
 ## Look

@@ -92,6 +92,18 @@ Proposal for T-030: keep the anime cel style, the black/green/white palette and 
 3. **Age and role**: an ageless "keeper of stories" reads better as a horror host than a child hero, and avoids the made-for-kids problem.
 4. **Check before lock**: compare the final sheet against well-known anime characters (owner review plus a reverse-image search) and record the check.
 
+### Narrator concepts v2
+
+The owner chose (2026-12-11) to keep only the reference's style. Three original concepts, all named Hoshi for now, drawn in code as drafts (`prototypes/remotion-lab/src/narrator/Concepts.tsx`; render with `node scripts/narrator-stills.mjs`). Each sheet has a full figure, a silhouette, six expressions (neutral, smile, curious, scared, sad, surprised) and the palette.
+
+| # | Concept | Silhouette and costume | Signature | Personality |
+| --- | --- | --- | --- | --- |
+| 1 | [The Lantern Keeper](assets/narrator-keeper.jpg) | Long side fringe over one eye, low tail, one green streak; long white coat with green trim, hood, dark sash | Mood lantern (ties into the lighting engine) | Calm, kind, a little uncanny |
+| 2 | [The Night Archivist](assets/narrator-archivist.jpg) | Soft bob with a green under-layer, round glasses; dark green vest, white shirt, long scarf | Green book that lights up when a story begins | Curious, warm, leans in at clues |
+| 3 | [The After-Hours Host](assets/narrator-host.jpg) | Undercut with one swept quiff, green tips; oversized white hoodie, green headphones | On-air light that flickers with the mood | Easy charm, dry humour, sincere |
+
+None uses radial spikes, shorts with tall boots, or a child's proportions, so none shares the reference's resemblance to Gon Freecss. **Assumption:** an originality check (owner review and reverse-image search) is still due on the chosen design before it is locked. Faces share one code-drawn base; the final art (route B) would be redrawn by hand as layered parts.
+
 ## 7. Platform policy
 
 - **YouTube child safety**: content that targets young minors and families but contains violent, sexual or other mature themes is not allowed; cartoons with violence or death aimed at children are given as examples ([policy](https://support.google.com/youtube/answer/2801999)). Content for adults with mature themes may be age-restricted. **Verified.** So horror episodes are set "not made for kids" ([made-for-kids guidance](https://support.google.com/youtube/answer/9528076)), titles and thumbnails do not target children, and violence stays implied rather than shown (proposal).

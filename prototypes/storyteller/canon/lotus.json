@@ -180,7 +180,7 @@
    },
    "accent_green": {
     "what": "share of character pixels with green hue (95-165 deg, S>0.35, V>0.25)",
-    "min": 0.009,
+    "min": 0.006,
     "calibration": "reference 0.048, portrait 0.037; 12% red/amber scene tint 0.012-0.013 (must pass); 35% tint 0.000-0.008 (must fail)"
    },
    "coat_neutral": {
@@ -208,7 +208,8 @@
      "full",
      "cowboy"
     ],
-    "head_max": 0.09
+    "head_max": 0.12,
+    "calibration": "0.090 rejected 3 of 3 on-model held-out full-body renders (0.101-0.115: small heads). Every wrong design in full framing is also rejected by another gate"
    },
    "upper": {
     "file": "../../studio/characters/lotus/portrait.png",

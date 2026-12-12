@@ -9,8 +9,8 @@ Types: `research` · `docs` · `prototype` · `build` · `owner-decision`. Statu
 | ID | Task | Type | Owner | Status | Claimed | Link |
 | --- | --- | --- | --- | --- | --- | --- |
 | T-038 | Image-generation studio pipeline: research models, free and paid compute, identity, image-to-video, automatic QA; prototype generate-assess-regenerate | research / prototype | Claude | in progress | 2026-12-11 | |
-| T-046 | Approve read-only YouTube Analytics access (OAuth, scope yt-analytics.readonly) once the channel exists, so the learning loop can read retention and engagement. No spending, publishes nothing | owner-decision | Owner | pending | | |
-| T-039 | Approve GPU compute: a Modal account (free $30 monthly credit; check whether a card is needed) and, later, an hourly GPU rental with a monthly cap you set | owner-decision | Owner | pending | | docs/research/2026-12-11-image-pipeline.md#2-compute-free-allowances-cheap-rental-and-oracle |
+| T-046 | Approve read-only YouTube Analytics access (OAuth, scope yt-analytics.readonly) once the channel exists, so the learning loop can read retention and engagement. No spending, publishes nothing | owner-decision | Claude | in progress (script ready; owner signs in when the channel exists) | 2026-12-12 |  |
+| T-039 | Approve GPU compute: a Modal account (free $30 monthly credit; check whether a card is needed) and, later, an hourly GPU rental with a monthly cap you set | owner-decision | Claude | in progress (free-credit setup prepared; no spending) | 2026-12-12 | docs/research/2026-12-11-image-pipeline.md#2-compute-free-allowances-cheap-rental-and-oracle |
 
 ## Pending: research (open to Claude or ChatGPT)
 
@@ -31,7 +31,7 @@ Types: `research` · `docs` · `prototype` · `build` · `owner-decision`. Statu
 | --- | --- | --- | --- | --- | --- | --- |
 | T-033 | Verify Chatterbox TTS licence from its repository; measure CPU speed and emotional range against Kokoro | research | unassigned | pending | | |
 | T-034 | Layering of generated art: cut out characters, background plates and depth for 2.5D camera and lighting in Remotion; inpainted mouth and eye variants with Rhubarb lip sync (replaces the Inkscape cut-out plan) | prototype | unassigned | pending | | |
-| T-041 | Narrator model sheet (turnaround, expressions, outfit details) and character LoRA; extend the identity lock with the LoRA and CCIP checks | prototype | unassigned | blocked by T-039 | | |
+| T-041 | Narrator model sheet (turnaround, expressions, outfit details) and character LoRA; extend the identity lock with the LoRA and CCIP checks | prototype | Claude | in progress (model sheet on CPU; LoRA training needs GPU) | 2026-12-12 |  |
 | T-042 | Image-to-video test: Wan 2.2 I2V with Lightning LoRAs on a GPU; measure time and cost per second; per-frame identity and flicker QA | prototype | unassigned | blocked by T-039 | | |
 | T-043 | Shot-list and prompt builder: beat sheet to keyframe prompts (characters, location bible, lighting and camera vocabulary) | prototype | unassigned | pending | | |
 | T-044 | Vision-language judge for composition and hands (local Qwen-VL on the GPU worker; Claude vision only for final checks) | research | unassigned | pending | | |
@@ -51,7 +51,7 @@ Types: `research` · `docs` · `prototype` · `build` · `owner-decision`. Statu
 | T-016 | Decide on labelling videos that use a synthetic voice | owner-decision | Owner | pending | | |
 | T-017 | Check TikTok Creator Rewards eligibility for your country in the app | owner-decision | Owner | pending | | |
 | T-018 | Approve the start of Phase 0 | owner-decision | Owner | pending | | |
-| T-031 | Choose Lotus's permanent voice. Four Kokoro auditions ready (bf_emma, af_heart, bf_isabella, af_nicole, same lines); a consenting voice actor via Chatterbox or the owner remain options | owner-decision | Owner | pending | | docs/research/2026-12-12-lotus-storyteller.md |
+| T-031 | Choose Lotus's permanent voice. Four Kokoro auditions ready (bf_emma, af_heart, bf_isabella, af_nicole, same lines); a consenting voice actor via Chatterbox or the owner remain options | owner-decision | Claude (owner delegated: "Do all") | in progress | 2026-12-12 | docs/research/2026-12-12-lotus-storyteller.md |
 | T-032 | Audience and intensity: horror episodes set "not made for kids"; how far scares may go (implied vs shown) | owner-decision | Owner | pending | | docs/research/2026-12-11-storytelling-engine.md#7-platform-policy |
 
 ## Blocked until Phase 0 is approved
@@ -61,7 +61,7 @@ Types: `research` · `docs` · `prototype` · `build` · `owner-decision`. Statu
 | T-020 | Phase 0 benchmarks on the Oracle Arm VM (see ROADMAP.md) | prototype | unassigned | blocked by T-011, T-018 | | |
 | T-021 | YouTube token longevity test | prototype | unassigned | blocked by T-015, T-018 | | |
 | T-022 | Haiku vs Sonnet script quality and cost comparison | prototype | unassigned | blocked by T-012, T-018 | | |
-| T-026 | Three demonstration episodes in different genres with Lotus, the chosen voice and brand (the sci-fi demo from T-045 uses a provisional voice) | prototype | Claude | blocked by T-031 | | |
+| T-026 | Three demonstration episodes in different genres with Lotus, the chosen voice and brand (the sci-fi demo from T-045 uses a provisional voice) | prototype | Claude | in progress | 2026-12-12 |  |
 | T-027 | Script markup that turns a script into scene direction (style per line, word-triggered actions); superseded in part by the beat sheet (T-028) | prototype | unassigned | pending | | |
 
 ## Owner decisions recorded

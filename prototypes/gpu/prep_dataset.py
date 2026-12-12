@@ -1,6 +1,8 @@
 """Build the Lotus LoRA training set from images that passed every identity gate (T-041). Run in the studio venv.
 
-  python prep_dataset.py out/model-sheet/manifest.json dataset/ [--extra characters/lotus/reference.png ...]
+  python prep_dataset.py out/model-sheet/manifest.json dataset/ [--labels calib/labels-v3.json] [--extra characters/lotus/reference.png ...]
+
+--labels: a person's (or Claude's) by-eye labels; an image the gates passed but a person marked off-model is left out.
 
 Captions: trigger word, then the tags that should stay controllable (framing, pose, view, expression, background).
 Identity tags are removed so the trigger word, not the prompt, carries her face, hair, eyes, coat and lantern.
@@ -23,10 +25,12 @@ def caption(img):
 if __name__ == "__main__":
     man, out = Path(sys.argv[1]), Path(sys.argv[2]); out.mkdir(parents=True, exist_ok=True)
     extra = sys.argv[sys.argv.index("--extra") + 1:] if "--extra" in sys.argv else []
+    labels = json.loads(Path(sys.argv[sys.argv.index("--labels") + 1]).read_text())["labels"] if "--labels" in sys.argv else {}
+    vetoed = {Path(k).name for k, v in labels.items() if not v["lotus"]}
     picks = []
     for s in json.loads(man.read_text())["shots"]:
         for r in s["rounds"]:  # every passing candidate, not only the best one: more variety for training
-            if r["total"] > 0 and (r.get("identity") or {}).get("pass"): picks.append(man.parent / r["file"])
+            if r["total"] > 0 and (r.get("identity") or {}).get("pass") and r["file"] not in vetoed: picks.append(man.parent / r["file"])
     picks += [Path(p) for p in extra]
     for i, p in enumerate(picks):
         dst = out / f"{i:03d}{p.suffix}"; shutil.copy(p, dst); dst.with_suffix(".txt").write_text(caption(p))

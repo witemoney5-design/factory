@@ -32,7 +32,12 @@ function cut(poseId) {
   if (cutMeta[poseId] !== undefined) return cutMeta[poseId];
   const [, gesture, frame, expr] = poseId.split("--");
   const body = `lotus--${gesture}--${frame}`;
+  // chest-up and face prompts carry no gesture (hands are out of frame), so another passing pose of the same framing
+  // is an equivalent substitute; prefer one that has the wanted expression
+  const same = (frame === "upper" || frame === "face") ? (mPoses?.shots || []).filter((x) => x.id.endsWith(`--${frame}`) && x.id !== body && !x.best?.rejected).map((x) => x.id) : [];
   const cands = [[`${assets}/expr/${poseId}.png`, "expression"], [manifestOk(mPoses, body) ? `${assets}/poses/${body}.png` : null, "body pose (calm face)"],
+    ...same.map((b) => [`${assets}/expr/${b}--${expr}.png`, `substitute ${b} with expression`]),
+    ...same.map((b) => [`${assets}/poses/${b}.png`, `substitute ${b} (calm face)`]),
     [`${STUDIO}/characters/lotus/reference.png`, "reference (fallback)"]];
   const [src, kind] = cands.find(([p]) => p && fs.existsSync(p));
   if (kind !== "expression") log.push(`${poseId}: using ${kind}`);

@@ -8,6 +8,7 @@ Types: `research` · `docs` · `prototype` · `build` · `owner-decision`. Statu
 
 | ID | Task | Type | Owner | Status | Claimed | Link |
 | --- | --- | --- | --- | --- | --- | --- |
+| T-045 | Lotus multi-genre storyteller: canon and identity gates, nine genre modules, story compiler and linter, recurring lore, in-world shots, analytics learning loop (CPU first, GPU optional) | prototype | Claude | in progress | 2026-12-12 | |
 | T-038 | Image-generation studio pipeline: research models, free and paid compute, identity, image-to-video, automatic QA; prototype generate-assess-regenerate | research / prototype | Claude | in progress | 2026-12-11 | |
 | T-039 | Approve GPU compute: a Modal account (free $30 monthly credit; check whether a card is needed) and, later, an hourly GPU rental with a monthly cap you set | owner-decision | Owner | pending | | docs/research/2026-12-11-image-pipeline.md#2-compute-free-allowances-cheap-rental-and-oracle |
 

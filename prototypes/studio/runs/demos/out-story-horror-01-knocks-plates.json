@@ -1,0 +1,228 @@
+{
+ "job": "job-plates.json",
+ "model": {
+  "file": "models/animagine-xl-4.0-opt.safetensors",
+  "config": "cagliostrolab/animagine-xl-4.0",
+  "name": "Animagine XL 4.0 Opt",
+  "license": "CreativeML Open RAIL++-M"
+ },
+ "shots": [
+  {
+   "id": "corner-bedroom--wide",
+   "rounds": [
+    {
+     "aesthetic": 0.467,
+     "aesthetic_label": "normal",
+     "adherence": 1.0,
+     "missing": [],
+     "heads": 0,
+     "hands": 0,
+     "sharpness": 68.2,
+     "known_characters": {},
+     "fails": [],
+     "total": 0.706,
+     "seed": 4331739,
+     "round": 0,
+     "file": "corner-bedroom--wide-r0-s4331739.png",
+     "gen_s": 204.1
+    }
+   ],
+   "best": {
+    "aesthetic": 0.467,
+    "aesthetic_label": "normal",
+    "adherence": 1.0,
+    "missing": [],
+    "heads": 0,
+    "hands": 0,
+    "sharpness": 68.2,
+    "known_characters": {},
+    "fails": [],
+    "total": 0.706,
+    "seed": 4331739,
+    "round": 0,
+    "file": "corner-bedroom--wide-r0-s4331739.png",
+    "gen_s": 204.1
+   }
+  },
+  {
+   "id": "corner-bedroom--detail",
+   "rounds": [
+    {
+     "aesthetic": 0.45,
+     "aesthetic_label": "normal",
+     "adherence": 1.0,
+     "missing": [],
+     "heads": 1,
+     "hands": 0,
+     "sharpness": 93.6,
+     "known_characters": {},
+     "fails": [],
+     "total": 0.615,
+     "seed": 6071663,
+     "round": 0,
+     "file": "corner-bedroom--detail-r0-s6071663.png",
+     "gen_s": 200.4
+    },
+    {
+     "aesthetic": 0.57,
+     "aesthetic_label": "good",
+     "adherence": 1.0,
+     "missing": [],
+     "heads": 0,
+     "hands": 0,
+     "sharpness": 122.4,
+     "known_characters": {},
+     "fails": [],
+     "total": 0.788,
+     "seed": 6071763,
+     "round": 1,
+     "file": "corner-bedroom--detail-r1-s6071763.png",
+     "gen_s": 194.6
+    }
+   ],
+   "best": {
+    "aesthetic": 0.57,
+    "aesthetic_label": "good",
+    "adherence": 1.0,
+    "missing": [],
+    "heads": 0,
+    "hands": 0,
+    "sharpness": 122.4,
+    "known_characters": {},
+    "fails": [],
+    "total": 0.788,
+    "seed": 6071763,
+    "round": 1,
+    "file": "corner-bedroom--detail-r1-s6071763.png",
+    "gen_s": 194.6
+   }
+  },
+  {
+   "id": "corner-bedroom--upper",
+   "rounds": [
+    {
+     "aesthetic": 0.222,
+     "aesthetic_label": "low",
+     "adherence": 1.0,
+     "missing": [],
+     "heads": 0,
+     "hands": 0,
+     "sharpness": 78.7,
+     "known_characters": {},
+     "fails": [],
+     "total": 0.602,
+     "seed": 6315866,
+     "round": 0,
+     "file": "corner-bedroom--upper-r0-s6315866.png",
+     "gen_s": 200.4
+    },
+    {
+     "aesthetic": 0.381,
+     "aesthetic_label": "normal",
+     "adherence": 1.0,
+     "missing": [],
+     "heads": 0,
+     "hands": 0,
+     "sharpness": 74.9,
+     "known_characters": {},
+     "fails": [],
+     "total": 0.671,
+     "seed": 6315966,
+     "round": 1,
+     "file": "corner-bedroom--upper-r1-s6315966.png",
+     "gen_s": 201.9
+    }
+   ],
+   "best": {
+    "aesthetic": 0.381,
+    "aesthetic_label": "normal",
+    "adherence": 1.0,
+    "missing": [],
+    "heads": 0,
+    "hands": 0,
+    "sharpness": 74.9,
+    "known_characters": {},
+    "fails": [],
+    "total": 0.671,
+    "seed": 6315966,
+    "round": 1,
+    "file": "corner-bedroom--upper-r1-s6315966.png",
+    "gen_s": 201.9
+   }
+  },
+  {
+   "id": "hall-measure--cowboy",
+   "rounds": [
+    {
+     "aesthetic": 0.401,
+     "aesthetic_label": "normal",
+     "adherence": 1.0,
+     "missing": [],
+     "heads": 0,
+     "hands": 0,
+     "sharpness": 331.3,
+     "known_characters": {},
+     "fails": [],
+     "total": 0.73,
+     "seed": 15115959,
+     "round": 0,
+     "file": "hall-measure--cowboy-r0-s15115959.png",
+     "gen_s": 199.5
+    }
+   ],
+   "best": {
+    "aesthetic": 0.401,
+    "aesthetic_label": "normal",
+    "adherence": 1.0,
+    "missing": [],
+    "heads": 0,
+    "hands": 0,
+    "sharpness": 331.3,
+    "known_characters": {},
+    "fails": [],
+    "total": 0.73,
+    "seed": 15115959,
+    "round": 0,
+    "file": "hall-measure--cowboy-r0-s15115959.png",
+    "gen_s": 199.5
+   }
+  },
+  {
+   "id": "apartment-hallway--wide",
+   "rounds": [
+    {
+     "aesthetic": 0.278,
+     "aesthetic_label": "normal",
+     "adherence": 1.0,
+     "missing": [],
+     "heads": 0,
+     "hands": 0,
+     "sharpness": 221.2,
+     "known_characters": {},
+     "fails": [],
+     "total": 0.675,
+     "seed": 591202,
+     "round": 0,
+     "file": "apartment-hallway--wide-r0-s591202.png",
+     "gen_s": 198.8
+    }
+   ],
+   "best": {
+    "aesthetic": 0.278,
+    "aesthetic_label": "normal",
+    "adherence": 1.0,
+    "missing": [],
+    "heads": 0,
+    "hands": 0,
+    "sharpness": 221.2,
+    "known_characters": {},
+    "fails": [],
+    "total": 0.675,
+    "seed": 591202,
+    "round": 0,
+    "file": "apartment-hallway--wide-r0-s591202.png",
+    "gen_s": 198.8
+   }
+  }
+ ]
+}

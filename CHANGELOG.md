@@ -2,6 +2,15 @@
 
 Every change to this repository, newest first. Format and rules: [AGENTS.md](AGENTS.md#4-formats).
 
+## 2026-12-12 · Claude · T-031, T-026, T-041, T-046, T-039 (owner: "Do all")
+- Voice locked: Kokoro af_heart (measured warmth and pitch against the canon spec, package grade A); the build refuses any other voice.
+- Fixed a silent prompt bug: negative prompts over CLIP's 77 tokens had dropped "hood, dress, skirt, multiple girls"; gen.py now warns on any truncation. Headroom rule for chest-up poses.
+- Three private demo episodes (sci-fi, horror, comedy) from one shared pose library; same-framing substitutes for rejected chest-up poses; expression variants judged against their verified pose; no weather indoors.
+- Model sheet (16 views, 34 renders) as the LoRA training set and a fresh held-out test of the gates: 19 of 29 good renders falsely rejected, 1 false pass. Added a single-person gate; thresholds not loosened; labels saved as calibration set v3.
+- Read-only YouTube Analytics sign-in (PKCE, token outside the repo) and a daily `sync` command; offline test passes.
+- prototypes/gpu: LoRA dataset prep, training script (CPU smoke test passes; the LoRA loads in gen.py), Modal job inside the free credit (untested; needs the owner's account).
+- Files: CHANGELOG.md, TASKS.md, docs/research/2026-12-12-lotus-storyteller.md, prototypes/storyteller/, prototypes/studio/, prototypes/gpu/, prototypes/remotion-lab/
+
 ## 2026-12-12 · Claude · T-045
 - Lotus becomes FACTORY's multi-genre storyteller (DEC-026 to DEC-028, Proposed): a canon file locks her face, hair, eyes, coat, green accents and lantern, plus her personality, voice spec, 10 expressions and 10 gestures; universe lore (the Lantern Archive); nine genre modules, each with its own story rules, environments, camera, light, sound, pacing, delivery and visual direction; nine original stories, including a series episode.
 - Story compiler and linter (hook timing, structure, allowed gestures and moves, Lotus in the world in at least 25% of beats, recurring lore, sources for history) produce image jobs, the episode plan and analytics tags.

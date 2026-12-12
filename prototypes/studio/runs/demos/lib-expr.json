@@ -1,0 +1,24 @@
+[
+ {
+  "expression": "curious",
+  "try": 0,
+  "file": "lotus--raise--upper--curious-t0.png",
+  "sec": 143.9,
+  "pass": true,
+  "failed": [],
+  "overall_ccip": 0.057,
+  "face": 0.047,
+  "face_vs_pose": 0.004
+ },
+ {
+  "expression": "knowing",
+  "try": 0,
+  "file": "lotus--raise--upper--knowing-t0.png",
+  "sec": 149.1,
+  "pass": true,
+  "failed": [],
+  "overall_ccip": 0.06,
+  "face": 0.051,
+  "face_vs_pose": 0.006
+ }
+]

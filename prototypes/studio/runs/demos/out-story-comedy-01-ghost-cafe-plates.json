@@ -1,0 +1,233 @@
+{
+ "job": "job-plates.json",
+ "model": {
+  "file": "models/animagine-xl-4.0-opt.safetensors",
+  "config": "cagliostrolab/animagine-xl-4.0",
+  "name": "Animagine XL 4.0 Opt",
+  "license": "CreativeML Open RAIL++-M"
+ },
+ "shots": [
+  {
+   "id": "cat-cafe--wide",
+   "rounds": [
+    {
+     "aesthetic": 0.617,
+     "aesthetic_label": "good",
+     "adherence": 1.0,
+     "missing": [],
+     "heads": 0,
+     "hands": 0,
+     "sharpness": 437.8,
+     "known_characters": {},
+     "fails": [],
+     "total": 0.828,
+     "seed": 16630407,
+     "round": 0,
+     "file": "cat-cafe--wide-r0-s16630407.png",
+     "gen_s": 194.5
+    }
+   ],
+   "best": {
+    "aesthetic": 0.617,
+    "aesthetic_label": "good",
+    "adherence": 1.0,
+    "missing": [],
+    "heads": 0,
+    "hands": 0,
+    "sharpness": 437.8,
+    "known_characters": {},
+    "fails": [],
+    "total": 0.828,
+    "seed": 16630407,
+    "round": 0,
+    "file": "cat-cafe--wide-r0-s16630407.png",
+    "gen_s": 194.5
+   }
+  },
+  {
+   "id": "cafe-night--cowboy",
+   "rounds": [
+    {
+     "aesthetic": 0.408,
+     "aesthetic_label": "normal",
+     "adherence": 1.0,
+     "missing": [],
+     "heads": 0,
+     "hands": 0,
+     "sharpness": 252.6,
+     "known_characters": {},
+     "fails": [],
+     "total": 0.734,
+     "seed": 124004,
+     "round": 0,
+     "file": "cafe-night--cowboy-r0-s124004.png",
+     "gen_s": 203.1
+    }
+   ],
+   "best": {
+    "aesthetic": 0.408,
+    "aesthetic_label": "normal",
+    "adherence": 1.0,
+    "missing": [],
+    "heads": 0,
+    "hands": 0,
+    "sharpness": 252.6,
+    "known_characters": {},
+    "fails": [],
+    "total": 0.734,
+    "seed": 124004,
+    "round": 0,
+    "file": "cafe-night--cowboy-r0-s124004.png",
+    "gen_s": 203.1
+   }
+  },
+  {
+   "id": "cafe-night--wide",
+   "rounds": [
+    {
+     "aesthetic": 0.626,
+     "aesthetic_label": "good",
+     "adherence": 1.0,
+     "missing": [],
+     "heads": 0,
+     "hands": 0,
+     "sharpness": 1068.9,
+     "known_characters": {},
+     "fails": [],
+     "total": 0.832,
+     "seed": 12542141,
+     "round": 0,
+     "file": "cafe-night--wide-r0-s12542141.png",
+     "gen_s": 200.2
+    }
+   ],
+   "best": {
+    "aesthetic": 0.626,
+    "aesthetic_label": "good",
+    "adherence": 1.0,
+    "missing": [],
+    "heads": 0,
+    "hands": 0,
+    "sharpness": 1068.9,
+    "known_characters": {},
+    "fails": [],
+    "total": 0.832,
+    "seed": 12542141,
+    "round": 0,
+    "file": "cafe-night--wide-r0-s12542141.png",
+    "gen_s": 200.2
+   }
+  },
+  {
+   "id": "cat-cafe--upper",
+   "rounds": [
+    {
+     "aesthetic": 0.494,
+     "aesthetic_label": "normal",
+     "adherence": 1.0,
+     "missing": [],
+     "heads": 0,
+     "hands": 0,
+     "sharpness": 426.4,
+     "known_characters": {},
+     "fails": [],
+     "total": 0.772,
+     "seed": 14434282,
+     "round": 0,
+     "file": "cat-cafe--upper-r0-s14434282.png",
+     "gen_s": 214.1
+    }
+   ],
+   "best": {
+    "aesthetic": 0.494,
+    "aesthetic_label": "normal",
+    "adherence": 1.0,
+    "missing": [],
+    "heads": 0,
+    "hands": 0,
+    "sharpness": 426.4,
+    "known_characters": {},
+    "fails": [],
+    "total": 0.772,
+    "seed": 14434282,
+    "round": 0,
+    "file": "cat-cafe--upper-r0-s14434282.png",
+    "gen_s": 214.1
+   }
+  },
+  {
+   "id": "cafe-queue--wide",
+   "rounds": [
+    {
+     "aesthetic": 0.469,
+     "aesthetic_label": "normal",
+     "adherence": 1.0,
+     "missing": [],
+     "heads": 0,
+     "hands": 0,
+     "sharpness": 1208.0,
+     "known_characters": {},
+     "fails": [],
+     "total": 0.761,
+     "seed": 6259506,
+     "round": 0,
+     "file": "cafe-queue--wide-r0-s6259506.png",
+     "gen_s": 228.3
+    }
+   ],
+   "best": {
+    "aesthetic": 0.469,
+    "aesthetic_label": "normal",
+    "adherence": 1.0,
+    "missing": [],
+    "heads": 0,
+    "hands": 0,
+    "sharpness": 1208.0,
+    "known_characters": {},
+    "fails": [],
+    "total": 0.761,
+    "seed": 6259506,
+    "round": 0,
+    "file": "cafe-queue--wide-r0-s6259506.png",
+    "gen_s": 228.3
+   }
+  },
+  {
+   "id": "cat-cafe--cowboy",
+   "rounds": [
+    {
+     "aesthetic": 0.599,
+     "aesthetic_label": "good",
+     "adherence": 1.0,
+     "missing": [],
+     "heads": 0,
+     "hands": 0,
+     "sharpness": 537.2,
+     "known_characters": {},
+     "fails": [],
+     "total": 0.82,
+     "seed": 12972283,
+     "round": 0,
+     "file": "cat-cafe--cowboy-r0-s12972283.png",
+     "gen_s": 213.0
+    }
+   ],
+   "best": {
+    "aesthetic": 0.599,
+    "aesthetic_label": "good",
+    "adherence": 1.0,
+    "missing": [],
+    "heads": 0,
+    "hands": 0,
+    "sharpness": 537.2,
+    "known_characters": {},
+    "fails": [],
+    "total": 0.82,
+    "seed": 12972283,
+    "round": 0,
+    "file": "cat-cafe--cowboy-r0-s12972283.png",
+    "gen_s": 213.0
+   }
+  }
+ ]
+}

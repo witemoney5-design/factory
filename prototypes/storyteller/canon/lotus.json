@@ -7,7 +7,7 @@
   "identity": "1girl, solo, original, adult, black hair, medium hair, long sidelocks, hair over one eye, green streaked hair, green eyes",
   "outfit": "long white coat, green trim, green coat lining, black high collar, black pants, black boots",
   "lantern": "holding lantern, glowing lantern",
-  "negative": "1boy, child, chibi, long hair, very long hair, short hair, blonde hair, brown hair, white hair, red eyes, blue eyes, yellow eyes, both eyes visible, hat, hood, glasses, armor, dress, skirt, red coat, black coat, multiple girls"
+  "negative": "1boy, child, chibi, hair ornament, hairclip, long hair, very long hair, short hair, blonde hair, brown hair, white hair, red eyes, blue eyes, yellow eyes, both eyes visible, hat, hood, glasses, armor, dress, skirt, red coat, black coat, multiple girls"
  },
  "identity": {
   "rule": "Every gate that applies to the framing must pass on its own. A high overall similarity never overrides a failed gate.",

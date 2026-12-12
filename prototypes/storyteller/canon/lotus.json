@@ -28,6 +28,17 @@
     ]
    },
    {
+    "id": "single",
+    "frames": [
+     "full",
+     "cowboy",
+     "upper",
+     "face"
+    ],
+    "measure": "single_person",
+    "note": "head detector (score >= 0.5) must find exactly one head. Added 2026-12-12 after two-girl close-ups were caught only by chance by the face distance"
+   },
+   {
     "id": "hair_colour",
     "frames": [
      "full",

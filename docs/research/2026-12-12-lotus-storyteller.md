@@ -114,10 +114,39 @@ A 51.2 s vertical short (1080×1920, 30 fps, 13 shots, 27 MB) compiled from `sto
 
 **Not verified:** how an audience responds. No retention or engagement numbers exist and none are claimed.
 
-## 8. Next steps and owner decisions
+## 8. Second round: voice, three demos, model sheet, GPU preparation (owner: "Do all")
 
-- **T-031 Voice**: four candidate voices (Kokoro: bf_emma, af_heart, bf_isabella, af_nicole) read the same lines; the owner picks one and it is locked. The demo uses bf_emma provisionally.
-- **T-039 GPU**: needed for speed (CPU: about 3.5–9 minutes per image here) and for image-to-video.
-- **T-041 Model sheet and LoRA**: the strongest identity fix; recalibrate the gates on it.
-- **T-046 Analytics access**: approve read-only YouTube Analytics OAuth when the channel exists (no spending; nothing is published by this).
-- **Next engineering steps (no owner decision needed):** a fresh held-out image set for the loosened thresholds; a headroom rule for chest-up poses; demo episodes for the other eight genres once the voice is locked (T-026).
+**Voice locked (T-031).** The owner delegated the choice. Claude cannot listen, so it measured the four auditions against the canon spec (warm alto, soft, unhurried) and chose **Heart (af_heart)**: the warmest spectrum (energy share above 3 kHz 0.383 against 0.420–0.461), median pitch 195 Hz, and the kokoro-js package's own grade A (Emma B-, Nicole B-, Isabella C). Nicole is breathy and near-whispered (36% voiced, 18.5 s against 10.4–11.2 s for the same lines). The build now reads the voice from the canon and refuses any other. The owner can still veto this before the first public video.
+
+**A silent prompt bug (Measured).** CLIP reads 77 tokens. The pose negative prompt was 96 tokens long, so "hood, glasses, armor, dress, skirt, red coat, black coat, multiple girls" had never reached the model. The prompts are reordered (identity first), "open coat" and a headroom rule for chest-up poses are added, and `gen.py` now prints a warning naming whatever a prompt loses to the limit.
+
+**Three demos (T-026)**, all private: sci-fi *The Probe That Answered First* (54.6 s), horror *Knocks* (55.9 s) and comedy *The Ghost Café* (38.4 s), with the locked voice. One shared pose library serves all three: 10 poses, 20 renders, 9 passed. The chest-up "point" pose failed 5 rounds, so a passing chest-up pose stands in (chest-up prompts carry no gesture). Plates: 11 new, 13 renders, none rejected. Expressions: 13 of 14 passed (one by re-check, below). By eye the genres look clearly different: horror dark, rainy and lantern-lit; comedy bright and warm; sci-fi cool. Lotus stays the same character in all three.
+
+| Defect found by frame review | Fix |
+| --- | --- |
+| rain falling inside the bedroom and hallway | weather is dropped on shots whose plate prompt is an interior |
+| head cut off in chest-up shots | headroom negative ("head out of frame") for chest-up and knee-up poses |
+| Lotus seems to stand on the café counter | open: plates have no floor data (T-042 in-scene generation) |
+
+**Expression variants.** Chest-up variants failed the face gate narrowly (0.048–0.049 against 0.045) although only the face was repainted on a pose that had already passed. New rule: if the face gate is the only failure, the variant's face is compared with its verified pose (on-model variants measured 0.002–0.032 from their pose; limit 0.04). Every other gate is unchanged, so two lighter yellow-green eyes still fail the iris gate.
+
+**Fresh held-out test of the gates: the 34 model-sheet renders** (16 views, labelled by Claude by eye from thumbnails; some gate outcomes had been seen in progress logs):
+
+| | gates pass | gates reject |
+| --- | --- | --- |
+| on-model (29) | 10 | **19 false rejects** |
+| off-model (5) | **1 false pass** (hair ornament, winking eye) | 4 |
+
+The gates are far too strict (66% of good renders rejected, which roughly triples CPU time) and catch some bad renders by chance: the two-girl close-ups failed only on face distance. Causes of the false rejects: chest-up face limit 11, hair-mass heuristic 5, coat tag 3, iris 2. Change made: a new **single-person gate** (exactly one head detected); it now rejects the two-girl renders directly. Thresholds were **not** loosened on this test. These 34 labels are saved as calibration set v3 (`prototypes/studio/calib/labels-v3.json`); the next recalibration should use them, then be tested on new renders. The real fix is the character LoRA, which should make faces consistent enough for the face limit to separate.
+
+**YouTube Analytics (T-046).** `python analytics.py auth client_secret.json` runs a one-time loopback sign-in with PKCE that requests only `yt-analytics.readonly` and stores the refresh token outside the repository (mode 600). `python analytics.py sync` then ingests every linked video and prints the report; with no access or no videos it says so and claims nothing. An offline test with a simulated browser and token endpoint passes: forged state ignored, token stored, refresh works. Not tested against Google: no channel exists yet.
+
+**GPU and LoRA (T-039, T-041).** `prototypes/gpu/`: `prep_dataset.py` builds the training set from gate-passing model-sheet renders, with captions of the trigger word plus the tags that should stay controllable. `train_lora.py` trains an SDXL UNet attention LoRA, the same code on CPU or GPU. `modal_lotus.py` runs it on one L4 inside Modal's free credit: 2 h hard timeout, worst case about $1.50 of the $30 monthly credit. The Modal side is untested; it needs the owner's account. `gen.py` loads a LoRA when a job names one. LORA_SMOKE_RESULT
+
+## 9. Next steps and owner decisions
+
+- **T-031 Voice**: locked to Heart (af_heart) on the owner's "Do all"; the owner can veto it before the first public video.
+- **T-039 GPU**: the owner creates a free Modal account (stop if a card is required, and decide), runs `modal setup`, then `modal run modal_lotus.py --data <dataset>`. Nothing is spent beyond the free credit.
+- **T-041 LoRA**: train on the model sheet, render a fresh labelled set with the LoRA, recalibrate the gates on calibration set v3, then test on new renders.
+- **T-046 Analytics**: when the channel exists, the owner creates a free Google Cloud OAuth client (Desktop app) and runs `python analytics.py auth client_secret.json` once; a daily `sync` then feeds the learning loop.
+- **Engineering, no decision needed**: demo episodes for the other six genres; floor-aware staging (T-042); a vision-language second opinion for the gates (T-044).

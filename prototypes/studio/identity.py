@@ -156,6 +156,9 @@ def check(canon, img, frame="full", lantern=True):
         if g["ok"] and f.get("geometry") == "hair_mass":
             hm = hair_mass(str(img)); lim = spec["geometry"]["hair_mass"]["max"]; g["hair_mass"] = hm
             if hm is not None and hm > lim: g["ok"] = False; g["why"] = f"hair too long: mass beside shoulders {hm} > {lim}"
+        if g["ok"] and f.get("measure") == "single_person":
+            n = sum(1 for _, _, sc in detect_heads(str(img)) if sc >= 0.5); g["heads"] = n
+            if n != 1: g["ok"] = False; g["why"] = f"{n} heads found; Lotus appears alone"
         if g["ok"] and f.get("measure") == "iris_green":
             ig = iris_green(str(img)); g["iris_green"] = ig
             lim = spec["colour"]["iris_green"]["min"]

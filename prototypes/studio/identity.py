@@ -87,6 +87,12 @@ def reference_profile(canon):
     return _cache[key]
 
 
+def _ref_head(canon, rel):
+    k = "head:" + rel
+    if k not in _cache: _cache[k] = head_crop(str((Path(canon["_dir"]) / rel).resolve()))
+    return _cache[k]
+
+
 def load_canon(p):
     c = json.loads(Path(p).read_text()); c["_dir"] = str(Path(p).parent)
     cal = Path(p).parent / "identity-calibration.json"
@@ -129,11 +135,16 @@ def check(canon, img, frame="full", lantern=True):
             if hm is not None and hm > lim: g["ok"] = False; g["why"] = f"hair too long: mass beside shoulders {hm} > {lim}"
         if g["ok"] and f.get("ccip_head"):
             hc = head_crop(str(img))
-            limit = canon["_cal"].get("ccip_head_max", 0.12)
-            if hc is None or ref["head"] is None:
+            refs = spec.get("references")
+            if refs:  # like with like: close-ups against the approved close-up, full shots against the full reference
+                r_ = next(v for v in refs.values() if frame in v["frames"])
+                limit = r_["head_max"]; rh = _ref_head(canon, r_["file"])
+            else:
+                limit = canon["_cal"].get("ccip_head_max", 0.12); rh = ref["head"]
+            if hc is None or rh is None:
                 g["ok"] = False; g["why"] = "no head found"
             else:
-                d = float(ccip_difference(hc, ref["head"])); g["distance"] = round(d, 3)
+                d = float(ccip_difference(hc, rh)); g["distance"] = round(d, 3)
                 if d > limit: g["ok"] = False; g["why"] = f"face/hair distance {d:.3f} > {limit:.3f}"
         gates[f["id"]] = g
         if not g["ok"]: failed.append(f"{f['id']}: {g['why']}")

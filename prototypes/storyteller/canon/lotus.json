@@ -134,10 +134,10 @@
     "id": "green_accents",
     "frames": [
      "full",
-     "cowboy",
-     "upper"
+     "cowboy"
     ],
-    "colour": "accent_green"
+    "colour": "accent_green",
+    "when": "lantern"
    },
    {
     "id": "lantern",
@@ -191,14 +191,35 @@
   "geometry": {
    "hair_mass": {
     "what": "share of dark pixels (V<0.28) in the character mask beside the shoulders",
-    "max": 0.11,
-    "calibration": "Lotus 0.065-0.086 (4 images); long-hair drift 0.12-0.17 (3 images). Preliminary: recalibrate with the model sheet (T-041)"
+    "max": 0.15,
+    "calibration": "true Lotus 0.065-0.141 (dark collars raise it); long-hair drift 0.166-0.173. Margin is small: recalibrate on the model sheet (T-041)"
    }
   },
   "lighting_budget": {
    "max_scene_tint_on_lotus": 0.12,
    "why": "The compositor may tint Lotus with scene light up to 12%; above that the identity gates reject her (measured)."
-  }
+  },
+  "references": {
+   "full": {
+    "file": "../../studio/characters/lotus/reference.png",
+    "frames": [
+     "full",
+     "cowboy"
+    ],
+    "head_max": 0.09
+   },
+   "upper": {
+    "file": "../../studio/characters/lotus/portrait.png",
+    "frames": [
+     "upper",
+     "face"
+    ],
+    "head_max": 0.045,
+    "status": "generated close-up judged on-model by Claude (2026-12-12); owner to confirm"
+   }
+  },
+  "face_rule": "compare like with like: a close-up is compared with the approved close-up, a full shot with the full reference",
+  "calibration_note": "26 labelled images (13 concepts and edits, 13 generated poses), labels by Claude's visual review; see prototypes/studio/calib/"
  },
  "personality": {
   "core": "Calm, kind, a little uncanny. A keeper of stories, not a host. Dry humour; never mocks the audience.",

@@ -64,6 +64,15 @@ The owner's rule: a high overall similarity must not override an individual mism
 | New gates | **13 of 13** correct; each wrong image is rejected by named gates (for example the sheet: hair length 0.166 > 0.11 and face 0.114 > 0.090; the look-alike keeper: not female) |
 | Scene-light contamination (reference tinted red, blue or amber) | 12% tint passes, 35% tint fails (coat colour, green accents, coat tinted). That defines the compositor's lighting budget: scene light on Lotus is capped at 12% |
 
+**Gates v2 (after the first pose round).** The demo's first poses showed three problems: the coat tag is unreliable for chest-up framing, faces in chest-up shots were compared with a full-body reference, and the tagger missed hair clips. Changes: a coat-colour gate for chest-up frames; the face is compared with a reference of the same framing (the full reference for full and knee-up shots, the approved portrait for chest-up, limit 0.045); "hair ornament, hairclip" were added to the negative prompt.
+
+| Test (labels from Claude's visual review) | Result |
+| --- | --- |
+| 26 labelled images (the 13 above + 13 sci-fi pose candidates) | 10 true pass, 0 false pass, 14 true reject, 2 false reject (both from an older prompt) |
+| Held-out: 3 fresh full-body lantern-holding renders, all judged on-model | **3 false rejects**, 0 false passes (face 0.101 and 0.115 against 0.090; coat tag 0.31; accent share 0.0089) |
+
+After the held-out round the thresholds were loosened: full-body face 0.12, accent share 0.006, coat tag 0.2. **These values were tuned on the held-out images, so those images no longer count as a clean test;** a fresh held-out set is needed. The gates are deliberately strict: a false reject costs one more CPU render, a false pass puts an off-model Lotus in a video. Before gates v2, 1 of 15 pose candidates passed.
+
 Limits: 13 images is a small calibration set; the hair-length gate is a heuristic (a raised dark glove beside the shoulder may trigger it), and its threshold must be recalibrated on the model sheet (T-041). A vision-language judge (T-044) is the planned second opinion.
 
 ## 5. Lotus inside the worlds (CPU path)

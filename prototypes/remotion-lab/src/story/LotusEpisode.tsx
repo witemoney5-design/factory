@@ -44,13 +44,21 @@ const cam = (s: Shot, t: number) => (MOVES[s.cam] || MOVES["static-hold"])(ease(
 
 // where Lotus stands: height in px, x centre, bottom y. Alternates sides so she never blocks the subject.
 function place(s: Shot, p: Pose) {
+  // Foreground staging: generated plates have no known floor, so she is anchored to the frame edges
+  // (feet just below the bottom edge; close-up heads never show the pose image's top edge).
   const side = s.beat % 2 ? 1 : -1;
   const isUpper = p.frame === "upper" || p.frame === "face";
-  if (s.lotus === "narrate") return { h: isUpper ? H * 0.78 : H * 1.25, x: W / 2, bottom: isUpper ? H + 10 : H * 1.45, blurBg: 9 };
-  if (s.lotus === "witness") return { h: isUpper ? H * 0.42 : H * 0.42, x: W / 2 + side * 330, bottom: H * 0.86, blurBg: 0 };
-  if (isUpper) return { h: H * 0.72, x: W / 2 + side * 170, bottom: H + 10, blurBg: 2 };
+  const headTop = p.head ? p.head[1] : 0;
+  if (isUpper) {
+    const h = s.lotus === "narrate" ? H * 0.86 : H * 0.8;
+    // if the head touches the image top, push the image top 3% above the frame
+    const top = headTop < 0.01 ? -H * 0.03 : H * 0.12;
+    return { h, x: W / 2 + (s.lotus === "narrate" ? 0 : side * 150), bottom: top + h, blurBg: s.lotus === "narrate" ? 9 : 3 };
+  }
+  if (s.lotus === "witness") return { h: H * 0.62, x: W / 2 + side * 290, bottom: H * 1.03, blurBg: 1 };
+  if (s.lotus === "narrate") return { h: H * 1.25, x: W / 2, bottom: H * 1.45, blurBg: 9 };
   if (s.frame === "cowboy" || s.frame === "upper" || s.frame === "detail") return { h: H * 1.15, x: W / 2 + side * 210, bottom: H * 1.32, blurBg: 3 };
-  return { h: H * 0.6, x: W / 2 + side * 220, bottom: H * 0.92, blurBg: 0 };
+  return { h: H * 0.74, x: W / 2 + side * 230, bottom: H * 1.04, blurBg: 1 };
 }
 
 const Plate: React.FC<{ s: Shot; t: number; blur: number; g: Render["grade"] }> = ({ s, t, blur, g }) => {
@@ -189,8 +197,8 @@ const Outro: React.FC<{ t: number; n: number; line: string | null }> = ({ t, n, 
     <AbsoluteFill>
       <AbsoluteFill style={{ background: "#000", opacity: interpolate(t, [0, 0.6], [0, 0.65], { extrapolateRight: "clamp" }) }} />
       <div style={{ position: "absolute", left: W / 2 - 14 + Math.sin(t * 5) * 30 * (1 - k), top: 1500 - 560 * k, width: 28, height: 28, borderRadius: "50%", background: "#bfffd2", boxShadow: "0 0 40px 18px #5fe38f88" }} />
-      <div style={{ position: "absolute", top: 1060, width: W, textAlign: "center", fontFamily: family.Inter, fontWeight: 700, fontSize: 32, letterSpacing: 8, color: "#cfe9d6", opacity: k }}>EMBER {String(n).padStart(3, "0")}</div>
-      {line ? <div style={{ position: "absolute", top: 1120, width: W, textAlign: "center", fontFamily: family.Inter, fontWeight: 600, fontSize: 40, color: "#fff", opacity: k }}>{line}</div> : null}
+      <div style={{ position: "absolute", top: 1660, width: W, textAlign: "center", fontFamily: family.Inter, fontWeight: 700, fontSize: 32, letterSpacing: 8, color: "#cfe9d6", opacity: k, textShadow: "0 2px 8px #000" }}>EMBER {String(n).padStart(3, "0")}</div>
+      {line ? <div style={{ position: "absolute", top: 1720, width: W, textAlign: "center", fontFamily: family.Inter, fontWeight: 600, fontSize: 40, color: "#fff", opacity: k }}>{line}</div> : null}
     </AbsoluteFill>
   );
 };

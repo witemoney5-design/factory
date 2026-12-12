@@ -10,6 +10,7 @@ Types: `research` · `docs` · `prototype` · `build` · `owner-decision`. Statu
 | --- | --- | --- | --- | --- | --- | --- |
 | T-045 | Lotus multi-genre storyteller: canon and identity gates, nine genre modules, story compiler and linter, recurring lore, in-world shots, analytics learning loop (CPU first, GPU optional) | prototype | Claude | in progress | 2026-12-12 | |
 | T-038 | Image-generation studio pipeline: research models, free and paid compute, identity, image-to-video, automatic QA; prototype generate-assess-regenerate | research / prototype | Claude | in progress | 2026-12-11 | |
+| T-046 | Approve read-only YouTube Analytics access (OAuth, scope yt-analytics.readonly) once the channel exists, so the learning loop can read retention and engagement. No spending, publishes nothing | owner-decision | Owner | pending | | |
 | T-039 | Approve GPU compute: a Modal account (free $30 monthly credit; check whether a card is needed) and, later, an hourly GPU rental with a monthly cap you set | owner-decision | Owner | pending | | docs/research/2026-12-11-image-pipeline.md#2-compute-free-allowances-cheap-rental-and-oracle |
 
 ## Pending: research (open to Claude or ChatGPT)
@@ -51,7 +52,7 @@ Types: `research` · `docs` · `prototype` · `build` · `owner-decision`. Statu
 | T-016 | Decide on labelling videos that use a synthetic voice | owner-decision | Owner | pending | | |
 | T-017 | Check TikTok Creator Rewards eligibility for your country in the app | owner-decision | Owner | pending | | |
 | T-018 | Approve the start of Phase 0 | owner-decision | Owner | pending | | |
-| T-031 | Choose the narrator's permanent voice (Kokoro voice, a consenting voice actor via Chatterbox, or the owner) | owner-decision | Owner | pending | | docs/research/2026-12-11-storytelling-engine.md#4-voice |
+| T-031 | Choose Lotus's permanent voice. Four Kokoro auditions ready (bf_emma, af_heart, bf_isabella, af_nicole, same lines); a consenting voice actor via Chatterbox or the owner remain options | owner-decision | Owner | pending | | docs/research/2026-12-12-lotus-storyteller.md |
 | T-032 | Audience and intensity: horror episodes set "not made for kids"; how far scares may go (implied vs shown) | owner-decision | Owner | pending | | docs/research/2026-12-11-storytelling-engine.md#7-platform-policy |
 
 ## Blocked until Phase 0 is approved
@@ -61,7 +62,7 @@ Types: `research` · `docs` · `prototype` · `build` · `owner-decision`. Statu
 | T-020 | Phase 0 benchmarks on the Oracle Arm VM (see ROADMAP.md) | prototype | unassigned | blocked by T-011, T-018 | | |
 | T-021 | YouTube token longevity test | prototype | unassigned | blocked by T-015, T-018 | | |
 | T-022 | Haiku vs Sonnet script quality and cost comparison | prototype | unassigned | blocked by T-012, T-018 | | |
-| T-026 | Three demonstration episodes in different genres (for example horror, wholesome, science fiction) with the approved narrator, voice and brand | prototype | Claude | blocked by T-030, T-031 | | |
+| T-026 | Three demonstration episodes in different genres with Lotus, the chosen voice and brand (the sci-fi demo from T-045 uses a provisional voice) | prototype | Claude | blocked by T-031 | | |
 | T-027 | Script markup that turns a script into scene direction (style per line, word-triggered actions); superseded in part by the beat sheet (T-028) | prototype | unassigned | pending | | |
 
 ## Owner decisions recorded

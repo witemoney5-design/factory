@@ -35,6 +35,8 @@ def pipe():
         _pipe.set_progress_bar_config(disable=True)
         # memory: the 1216x832 sheet + IP-Adapter hit the 15 GB OOM limit; VAE tiling cuts the decode peak (attention slicing conflicts with IP-Adapter) (measured 2026-12-12)
         _pipe.vae.enable_tiling()
+        if job["model"].get("lora"):  # T-041: Lotus character LoRA (trained on the GPU worker); trigger word added to identity shots
+            _pipe.load_lora_weights(job["model"]["lora"]); _pipe.fuse_lora(lora_scale=job["model"].get("lora_scale", 0.8))
         if any(s.get("ip_reference") for s in job["shots"]):
             # IP-Adapter Plus (Apache 2.0): conditions generation on a reference image of the character
             _pipe.load_ip_adapter("h94/IP-Adapter", subfolder="sdxl_models", weight_name="ip-adapter-plus_sdxl_vit-h.safetensors", image_encoder_folder="models/image_encoder")
@@ -51,8 +53,14 @@ def generate(shot, seed):
         ref = shot.get("ip_reference")
         p.set_ip_adapter_scale(shot.get("ip_scale", 0.6) if ref else 0.0)
         extra["ip_adapter_image"] = Image.open(ref or job["shots"][0]["ip_reference"]).convert("RGB")
+    trigger = job["model"].get("lora_trigger", "lotus_fc") + ", " if job["model"].get("lora") and shot.get("identity") else ""
+    prompt, neg = d["quality"] + ", " + trigger + shot["prompt"], shot.get("negative", d["negative"])
+    for name, text in (("prompt", prompt), ("negative", neg)):  # CLIP reads 77 tokens; the rest is silently dropped
+        ids = p.tokenizer(text)["input_ids"]
+        if len(ids) > 77:
+            print(f"WARNING {shot['id']}: {name} is {len(ids)} tokens; ignored: {p.tokenizer.decode(ids[76:-1])}", flush=True)
     with torch.inference_mode():
-        return p(**extra, prompt=d["quality"] + ", " + shot["prompt"], negative_prompt=shot.get("negative", d["negative"]),
+        return p(**extra, prompt=prompt, negative_prompt=neg,
                       width=shot.get("width", d["width"]), height=shot.get("height", d["height"]),
                       num_inference_steps=shot.get("steps", d["steps"]), guidance_scale=d["cfg"], generator=g).images[0]
 

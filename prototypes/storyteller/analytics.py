@@ -6,7 +6,9 @@ visual style, format), stores audience numbers, and learns which choices hold at
 Data in (nothing is invented; with no data every command says so):
   link VIDEO_ID build/<story>/analytics-tags.json      after the owner publishes a video
   ingest-csv FILE                                      YouTube Studio "Table data.csv" export (Advanced mode)
-  ingest-api VIDEO_ID [START END]                      YouTube Analytics API v2, needs owner OAuth (T-046)
+  auth CLIENT_SECRET.json                              one-time read-only sign-in by the owner (yt_auth.py, T-046)
+  ingest-api VIDEO_ID [START END]                      YouTube Analytics API v2 for one video
+  sync                                                 ingest-api for every linked video, then report (for a daily schedule)
   ingest-retention VIDEO_ID FILE                       audience-retention CSV: ratio,watch_ratio
 Learning out:
   report                     per dimension: n, mean score, 90% interval, with source and dates
@@ -68,8 +70,9 @@ def ingest_api(video_id, start=None, end=None):
     """YouTube Analytics API v2 reports.query. Assumption: untested here (needs the owner's OAuth token in
     YT_ANALYTICS_TOKEN, scope yt-analytics.readonly). Metric names per Google's documentation (Reported)."""
     import os, urllib.request, urllib.parse
-    tok = os.environ.get("YT_ANALYTICS_TOKEN")
-    if not tok: sys.exit("No YouTube Analytics token. The owner must authorise read-only analytics first (task T-046).")
+    from yt_auth import access_token
+    tok = access_token()
+    if not tok: sys.exit("No YouTube Analytics access yet. The owner runs 'python analytics.py auth client_secret.json' once (task T-046).")
     start = start or "2026-01-01"; end = end or datetime.date.today().isoformat()
     def q(**p):
         url = "https://youtubeanalytics.googleapis.com/v2/reports?" + urllib.parse.urlencode({"ids": "channel==MINE", "startDate": start, "endDate": end, "filters": f"video=={video_id}", **p})
@@ -165,6 +168,17 @@ if __name__ == "__main__":
         c.execute("insert or replace into videos values(?,?,?,?)", (a[1], tags["story_id"], json.dumps(tags), datetime.datetime.utcnow().isoformat(timespec="seconds"))); c.commit(); print("linked", a[1], tags["story_id"])
     elif cmd == "ingest-csv": ingest_csv(a[1])
     elif cmd == "ingest-api": ingest_api(*a[1:])
+    elif cmd == "auth":
+        from yt_auth import login; login(a[1], open_browser="--no-browser" not in a)
+    elif cmd == "sync":
+        from yt_auth import access_token
+        if not access_token(): print("Analytics not connected yet (T-046): nothing to sync, nothing claimed."); sys.exit()
+        ids = [r[0] for r in db().execute("select video_id from videos")]
+        if not ids: print("No published videos are linked yet."); sys.exit()
+        for v in ids:
+            try: ingest_api(v)
+            except Exception as e: print("failed", v, e)
+        report()
     elif cmd == "ingest-retention":
         c = db()
         for r in csv.reader(open(a[2])):

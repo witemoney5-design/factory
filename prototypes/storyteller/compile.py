@@ -83,9 +83,9 @@ def lotus_prompt(expr, gesture, frame, lantern_colour):
     parts = [{"full": "full body", "cowboy": "cowboy shot", "upper": "upper body", "face": "portrait"}[frame],
              "white background",
              CANON["gestures"][gesture] if body else "",
-             "glowing lantern, green light" if lantern else "",  # canon lantern; mood colour is added as glow in compositing
+             "glowing green lantern" if lantern else "",  # canon lantern; mood colour is added as glow in compositing
              CANON["expressions"]["calm"], p["identity"].replace("solo, original, adult, ", "").replace("long sidelocks, ", ""),
-             "long white coat, green trim, black high collar" + (", black pants, black boots" if frame == "full" else "")]
+             "open long white coat, green trim, black high collar" + (", black pants, black boots" if frame == "full" else ", black pants" if frame == "cowboy" else "")]
     return ", ".join(x for x in parts if x), lantern
 
 
@@ -122,12 +122,14 @@ def compile_story(path, out_root):
                                "reference": "characters/lotus/reference.png", "heads": 1, "pass": 0.7,
                                "require": ["1girl", "black hair", "green eyes", "white background"], "must": ["1girl"],
                                "identity": {"frame": fr, "lantern": has_lantern},
+                               **({"negative": "head out of frame, " + CANON["prompt"]["negative"] + ", worst quality, low quality, bad anatomy"} if fr in ("upper", "cowboy") else {}),
                                "width": 832 if fr != "face" else 1024, "height": 1216 if fr != "face" else 1024}
         for k in range(n):
             shots.append({"beat": i, "act": b["act"], "part": k, "of": n, "plate": pid, "frame": b["frame"],
                           "cam": b.get("cam") or "static-hold", "lotus": b["lotus"], "pose": pose,
                           "lantern": lantern, "moth": bool(b.get("moth")) and k == 0})
-    job_defaults = {"quality": "masterpiece, high score, great score, absurdres", "negative": neg_base + ", " + CANON["prompt"]["negative"],
+    # CLIP reads 77 tokens: identity negatives first, then a short quality tail (gen.py warns if anything is cut)
+    job_defaults = {"quality": "masterpiece, high score, great score, absurdres", "negative": CANON["prompt"]["negative"] + ", worst quality, low quality, bad anatomy, watermark",
                     "width": 832, "height": 1216, "steps": 26, "cfg": 5, "candidates": 1, "max_rounds": 3, "pass": 0.7}
     model = {"file": "models/animagine-xl-4.0-opt.safetensors", "config": "cagliostrolab/animagine-xl-4.0", "name": "Animagine XL 4.0 Opt", "license": "CreativeML Open RAIL++-M"}
     json.dump({"model": model, "defaults": {**job_defaults, "negative": neg_base}, "shots": list(plates.values())}, open(out / "job-plates.json", "w"), indent=1)

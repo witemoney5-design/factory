@@ -7,7 +7,7 @@
   "identity": "1girl, solo, original, adult, black hair, medium hair, long sidelocks, hair over one eye, green streaked hair, green eyes",
   "outfit": "long white coat, green trim, green coat lining, black high collar, black pants, black boots",
   "lantern": "holding lantern, glowing lantern",
-  "negative": "1boy, child, chibi, hair ornament, hairclip, long hair, very long hair, short hair, blonde hair, brown hair, white hair, red eyes, blue eyes, yellow eyes, both eyes visible, hat, hood, glasses, armor, dress, skirt, red coat, black coat, multiple girls"
+  "negative": "1boy, multiple girls, child, chibi, long hair, very long hair, short hair, hood, hat, dress, skirt, hair ornament, hairclip, red coat, black coat, blonde hair, brown hair, white hair, red eyes, blue eyes, both eyes visible"
  },
  "identity": {
   "rule": "Every gate that applies to the framing must pass on its own. A high overall similarity never overrides a failed gate.",
@@ -254,8 +254,11 @@
   ]
  },
  "voice": {
-  "status": "pending owner choice (T-031); once chosen it is locked for every video",
-  "spec": "warm alto, soft, unhurried; base speed 0.92; pitch never shifted per genre; genre changes pace and pauses only"
+  "status": "locked 2026-12-12 (T-031). Chosen by Claude after the owner said 'Do all'; the owner can veto it before the first public video. Never rotate after that.",
+  "engine": "kokoro-js 1.2.1 (Apache-2.0), model onnx-community/Kokoro-82M-v1.0-ONNX, dtype fp32, CPU",
+  "id": "af_heart",
+  "spec": "warm alto, soft, unhurried; pitch never shifted per genre; the genre sets only pace (delivery.speed, the absolute Kokoro speed) and pauses",
+  "why": "Measured on the same audition lines: warmest spectrum of the four (energy share above 3 kHz 0.383 against 0.420-0.461), median pitch 195 Hz; the package's own metadata grades it A (Emma B-, Nicole B-, Isabella C). Nicole is breathy and near-whispered (36% voiced, 18.5 s against 10.4-11.2 s)."
  },
  "lantern_moods": {
   "amber": "safety, warmth, home",

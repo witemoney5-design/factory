@@ -121,7 +121,9 @@
      "labcoat",
      "long coat"
     ],
-    "colour": "coat_white"
+    "colour": "coat_white",
+    "min": 0.2,
+    "calibration": "wrong designs 0.00; true Lotus 0.26-0.77 (glow behind her lowers the tag)"
    },
    {
     "id": "coat_colour",

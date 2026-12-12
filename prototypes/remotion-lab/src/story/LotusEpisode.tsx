@@ -8,7 +8,7 @@ import { noise2D } from "@remotion/noise";
 import { family } from "../styles/fonts";
 
 type Pose = { src: string; frame: string; w: number; h: number; lantern: [number, number] | null; head: number[] | null; touches_bottom: boolean };
-type Shot = { start: number; end: number; plate: string | null; cam: string; frame: string; lotus: string; pose: Pose | null; lantern: string; act: string; beat: number; part: number };
+type Shot = { start: number; end: number; plate: string | null; cam: string; frame: string; lotus: string; pose: Pose | null; lantern: string; act: string; beat: number; part: number; indoor?: boolean };
 type Render = { id: string; title: string; genre: string; series: { title: string; episode: number } | null; fps: number; total: number;
   grade: { sat: number; contrast: number; tint: string; tint_amt: number; vignette: number; grain: number; bloom: number };
   atmosphere: string[]; transitions: string[]; shots: Shot[]; captions: { start: number; end: number; text: string }[];
@@ -113,6 +113,7 @@ const PRESET: Record<string, { n: number; col: string; size: [number, number]; v
   "floating-particles": { n: 50, col: "#e9f2ff", size: [1.5, 3.5], vy: -12, vx: 6, glow: true }, smoke: { n: 14, col: "#9aa3ad", size: [60, 140], vy: -25, vx: 10 },
   sand: { n: 90, col: "#e2c48a", size: [1, 2.4], vy: 10, vx: 260, streak: true },
 };
+const WEATHER = new Set(["rain", "snow", "sand", "falling-ash", "falling-petals"]);
 const Atmosphere: React.FC<{ kinds: string[]; t: number }> = ({ kinds, t }) => (
   <AbsoluteFill style={{ pointerEvents: "none" }}>
     {kinds.map((k) => {
@@ -148,7 +149,7 @@ const ShotView: React.FC<{ s: Shot; d: Render }> = ({ s, d }) => {
   return (
     <AbsoluteFill style={{ overflow: "hidden" }}>
       <Plate s={s} t={t} blur={L?.blurBg ?? 0} g={d.grade} />
-      <Atmosphere kinds={d.atmosphere} t={t + s.start} />
+      <Atmosphere kinds={s.indoor ? d.atmosphere.filter((k) => !WEATHER.has(k)) : d.atmosphere} t={t + s.start} />
       {L ? <Lotus s={s} t={t} g={d.grade} /> : null}
     </AbsoluteFill>
   );

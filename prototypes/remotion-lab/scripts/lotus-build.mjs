@@ -67,6 +67,10 @@ for (const [i, b] of ep.beats.entries()) {
 const outroAt = cursor, total = cursor + 2.4;
 
 // 3. timeline: shots split each beat evenly; captions in short chunks timed by characters
+// interiors get no weather (rain, snow, sand, falling ash or petals): judged from the plate's own prompt
+let platePrompts = {};
+try { for (const x of JSON.parse(fs.readFileSync(`${SB}/build/${id}/job-plates.json`, "utf8")).shots) platePrompts[x.id] = x.prompt; } catch {}
+const INDOOR = /\b(indoors|interior|room|bedroom|hallway|corridor|cafe|café|kitchen|library|office|workshop|workbench|laboratory|stairwell|attic|basement|shop|classroom)\b/i;
 const shots = ep.shots.map((s) => {
   const b = beats[s.beat], span = (b.end - b.start) / s.of;
   const plateFile = `${assets}/plates/${s.plate}.png`;
@@ -74,7 +78,7 @@ const shots = ep.shots.map((s) => {
   if (fs.existsSync(plateFile) && manifestOk(mPlates, s.plate)) { fs.copyFileSync(plateFile, `${dir}/plates/${s.plate}.png`); plate = `lotus/${id}/plates/${s.plate}.png`; }
   else log.push(`${s.plate}: plate missing or rejected, dark fallback`);
   return { start: +(b.start + span * s.part).toFixed(3), end: +(b.start + span * (s.part + 1)).toFixed(3), plate, cam: s.cam, frame: s.frame,
-    lotus: s.lotus, pose: s.pose ? cut(s.pose) : null, lantern: MOOD[s.lantern] || MOOD.green, act: s.act, beat: s.beat, part: s.part };
+    lotus: s.lotus, pose: s.pose ? cut(s.pose) : null, lantern: MOOD[s.lantern] || MOOD.green, act: s.act, beat: s.beat, part: s.part, indoor: INDOOR.test(platePrompts[s.plate] || "") };
 });
 const captions = ep.beats.flatMap((b, i) => {
   const chunks = b.line.match(/[^,.;:!?]+[,.;:!?]*/g).flatMap((c) => { const w = c.trim().split(/\s+/); const out = []; for (let k = 0; k < w.length; k += 5) out.push(w.slice(k, k + 5).join(" ")); return out; });

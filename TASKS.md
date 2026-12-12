@@ -8,7 +8,6 @@ Types: `research` · `docs` · `prototype` · `build` · `owner-decision`. Statu
 
 | ID | Task | Type | Owner | Status | Claimed | Link |
 | --- | --- | --- | --- | --- | --- | --- |
-| T-045 | Lotus multi-genre storyteller: canon and identity gates, nine genre modules, story compiler and linter, recurring lore, in-world shots, analytics learning loop (CPU first, GPU optional) | prototype | Claude | in progress | 2026-12-12 | |
 | T-038 | Image-generation studio pipeline: research models, free and paid compute, identity, image-to-video, automatic QA; prototype generate-assess-regenerate | research / prototype | Claude | in progress | 2026-12-11 | |
 | T-046 | Approve read-only YouTube Analytics access (OAuth, scope yt-analytics.readonly) once the channel exists, so the learning loop can read retention and engagement. No spending, publishes nothing | owner-decision | Owner | pending | | |
 | T-039 | Approve GPU compute: a Modal account (free $30 monthly credit; check whether a card is needed) and, later, an hourly GPU rental with a monthly cap you set | owner-decision | Owner | pending | | docs/research/2026-12-11-image-pipeline.md#2-compute-free-allowances-cheap-rental-and-oracle |
@@ -81,6 +80,7 @@ Types: `research` · `docs` · `prototype` · `build` · `owner-decision`. Statu
 ## Done
 
 | ID | Task | Type | Owner | Status | Claimed | Link |
+| T-045 | Lotus multi-genre storyteller: canon and identity gates, nine genre modules, story compiler and linter, recurring lore, in-world shots, analytics learning loop (CPU first, GPU optional) | prototype | Claude | done | 2026-12-12 | [note](docs/research/2026-12-12-lotus-storyteller.md) |
 | --- | --- | --- | --- | --- | --- | --- |
 | T-000 | Feasibility research report | research | Claude | done | 2026-12-10 | docs/research/2026-12-10-research-report.md |
 | T-001 | Video production styles research and test renders | research | Claude | done | 2026-12-10 | docs/research/2026-12-10-video-styles.md |

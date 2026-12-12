@@ -2,6 +2,14 @@
 
 Every change to this repository, newest first. Format and rules: [AGENTS.md](AGENTS.md#4-formats).
 
+## 2026-12-12 · Claude · T-045
+- Lotus becomes FACTORY's multi-genre storyteller (DEC-026 to DEC-028, Proposed): a canon file locks her face, hair, eyes, coat, green accents and lantern, plus her personality, voice spec, 10 expressions and 10 gestures; universe lore (the Lantern Archive); nine genre modules, each with its own story rules, environments, camera, light, sound, pacing, delivery and visual direction; nine original stories, including a series episode.
+- Story compiler and linter (hook timing, structure, allowed gestures and moves, Lotus in the world in at least 25% of beats, recurring lore, sources for history) produce image jobs, the episode plan and analytics tags.
+- Identity checks: every gate must pass, and a high overall score can no longer rescue a mismatch. Measured gates: hair length, coat and accent colour, tint contamination, framing-matched face, iris colour. Rejected renders are regenerated. Expressions are inpainted on the face only and re-checked.
+- Remotion `LotusEpisode`: Lotus is composited inside the generated worlds, with camera moves, capped scene light, lantern glow, atmosphere, captions and transitions. A private 51 s sci-fi demo was rendered; nothing is published.
+- `analytics.py`: SQLite store, YouTube Studio CSV import, YouTube Analytics API reader (untested; needs OAuth, T-046), Bayesian estimates and Thompson-sampling plans that keep exploring genres. Synthetic test only; no audience data.
+- Files: CREATIVE-DIRECTION.md, ARCHITECTURE.md, TASKS.md, docs/research/2026-12-12-lotus-storyteller.md, docs/research/assets/lotus-*.jpg, prototypes/storyteller/, prototypes/studio/, prototypes/remotion-lab/
+
 ## 2026-12-12 · Claude · T-038, T-030
 - Owner decision: the narrator is **Lotus** (concept C, Lantern Keeper take 1). CREATIVE-DIRECTION.md, her character bible and reference image added; T-030 done.
 - Image-generation studio prototype (DEC-022): local SDXL anime model with a generate, assess and regenerate loop (aesthetic, tag adherence, must-have tags, known-character originality check, CCIP identity), environments, IP-Adapter identity tests and a 12 s Remotion composite of generated plates. Results and limits measured in section 7 of the image-pipeline note; run manifests in prototypes/studio/runs/.

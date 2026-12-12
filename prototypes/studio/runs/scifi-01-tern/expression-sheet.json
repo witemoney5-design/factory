@@ -1,0 +1,82 @@
+[
+ {
+  "expression": "curious",
+  "try": 0,
+  "file": "reference--curious-t0.png",
+  "sec": 151.4,
+  "pass": true,
+  "failed": [],
+  "overall_ccip": 0.005,
+  "face": 0.005
+ },
+ {
+  "expression": "awed",
+  "try": 0,
+  "file": "reference--awed-t0.png",
+  "sec": 152.7,
+  "pass": true,
+  "failed": [],
+  "overall_ccip": 0.006,
+  "face": 0.005
+ },
+ {
+  "expression": "concerned",
+  "try": 0,
+  "file": "reference--concerned-t0.png",
+  "sec": 144.9,
+  "pass": true,
+  "failed": [],
+  "overall_ccip": 0.002,
+  "face": 0.004
+ },
+ {
+  "expression": "knowing",
+  "try": 0,
+  "file": "reference--knowing-t0.png",
+  "sec": 148.7,
+  "pass": true,
+  "failed": [],
+  "overall_ccip": 0.01,
+  "face": 0.002
+ },
+ {
+  "expression": "afraid",
+  "try": 0,
+  "file": "reference--afraid-t0.png",
+  "sec": 143.9,
+  "pass": true,
+  "failed": [],
+  "overall_ccip": 0.002,
+  "face": 0.004
+ },
+ {
+  "expression": "sad",
+  "try": 0,
+  "file": "reference--sad-t0.png",
+  "sec": 145.0,
+  "pass": true,
+  "failed": [],
+  "overall_ccip": 0.002,
+  "face": 0.004
+ },
+ {
+  "expression": "laughing",
+  "try": 0,
+  "file": "reference--laughing-t0.png",
+  "sec": 147.3,
+  "pass": true,
+  "failed": [],
+  "overall_ccip": 0.004,
+  "face": 0.003
+ },
+ {
+  "expression": "determined",
+  "try": 0,
+  "file": "reference--determined-t0.png",
+  "sec": 140.1,
+  "pass": true,
+  "failed": [],
+  "overall_ccip": 0.002,
+  "face": 0.002
+ }
+]

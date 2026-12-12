@@ -1,0 +1,368 @@
+{
+ "job": "job-poses.json",
+ "model": {
+  "file": "models/animagine-xl-4.0-opt.safetensors",
+  "config": "cagliostrolab/animagine-xl-4.0",
+  "name": "Animagine XL 4.0 Opt",
+  "license": "CreativeML Open RAIL++-M"
+ },
+ "shots": [
+  {
+   "id": "lotus--listen--full",
+   "rounds": [
+    {
+     "aesthetic": 0.908,
+     "aesthetic_label": "best",
+     "adherence": 1.0,
+     "missing": [],
+     "heads": 1,
+     "hands": 2,
+     "sharpness": 259.1,
+     "known_characters": {},
+     "identity_distance": 0.067,
+     "fails": [],
+     "total": 0.959,
+     "identity": {
+      "pass": true,
+      "failed": [],
+      "overall_ccip": 0.067
+     },
+     "seed": 14473823,
+     "round": 0,
+     "file": "lotus--listen--full-r0-s14473823.png",
+     "gen_s": null
+    }
+   ],
+   "best": {
+    "aesthetic": 0.908,
+    "aesthetic_label": "best",
+    "adherence": 1.0,
+    "missing": [],
+    "heads": 1,
+    "hands": 2,
+    "sharpness": 259.1,
+    "known_characters": {},
+    "identity_distance": 0.067,
+    "fails": [],
+    "total": 0.959,
+    "identity": {
+     "pass": true,
+     "failed": [],
+     "overall_ccip": 0.067
+    },
+    "seed": 14473823,
+    "round": 0,
+    "file": "lotus--listen--full-r0-s14473823.png",
+    "gen_s": null
+   }
+  },
+  {
+   "id": "lotus--point--upper",
+   "rounds": [
+    {
+     "aesthetic": 0.886,
+     "aesthetic_label": "best",
+     "adherence": 1.0,
+     "missing": [],
+     "heads": 1,
+     "hands": 0,
+     "sharpness": 432.7,
+     "known_characters": {},
+     "identity_distance": 0.068,
+     "fails": [
+      "identity: face: face/hair distance 0.076 > 0.045"
+     ],
+     "total": 0.0,
+     "identity": {
+      "pass": false,
+      "failed": [
+       "face: face/hair distance 0.076 > 0.045"
+      ],
+      "overall_ccip": 0.068
+     },
+     "seed": 7371105,
+     "round": 0,
+     "file": "lotus--point--upper-r0-s7371105.png",
+     "gen_s": null
+    },
+    {
+     "aesthetic": 0.927,
+     "aesthetic_label": "best",
+     "adherence": 1.0,
+     "missing": [],
+     "heads": 1,
+     "hands": 0,
+     "sharpness": 435.3,
+     "known_characters": {},
+     "identity_distance": 0.078,
+     "fails": [
+      "identity: face: face/hair distance 0.055 > 0.045"
+     ],
+     "total": 0.0,
+     "identity": {
+      "pass": false,
+      "failed": [
+       "face: face/hair distance 0.055 > 0.045"
+      ],
+      "overall_ccip": 0.078
+     },
+     "seed": 7371205,
+     "round": 1,
+     "file": "lotus--point--upper-r1-s7371205.png",
+     "gen_s": null
+    },
+    {
+     "aesthetic": 0.862,
+     "aesthetic_label": "best",
+     "adherence": 1.0,
+     "missing": [],
+     "heads": 1,
+     "hands": 0,
+     "sharpness": 544.1,
+     "known_characters": {},
+     "identity_distance": 0.075,
+     "fails": [],
+     "total": 0.938,
+     "identity": {
+      "pass": true,
+      "failed": [],
+      "overall_ccip": 0.075
+     },
+     "seed": 7371305,
+     "round": 2,
+     "file": "lotus--point--upper-r2-s7371305.png",
+     "gen_s": null
+    }
+   ],
+   "best": {
+    "aesthetic": 0.862,
+    "aesthetic_label": "best",
+    "adherence": 1.0,
+    "missing": [],
+    "heads": 1,
+    "hands": 0,
+    "sharpness": 544.1,
+    "known_characters": {},
+    "identity_distance": 0.075,
+    "fails": [],
+    "total": 0.938,
+    "identity": {
+     "pass": true,
+     "failed": [],
+     "overall_ccip": 0.075
+    },
+    "seed": 7371305,
+    "round": 2,
+    "file": "lotus--point--upper-r2-s7371305.png",
+    "gen_s": null
+   }
+  },
+  {
+   "id": "lotus--raise--upper",
+   "rounds": [
+    {
+     "aesthetic": 0.889,
+     "aesthetic_label": "best",
+     "adherence": 1.0,
+     "missing": [],
+     "heads": 1,
+     "hands": 1,
+     "sharpness": 557.3,
+     "known_characters": {},
+     "identity_distance": 0.076,
+     "fails": [],
+     "total": 0.95,
+     "identity": {
+      "pass": true,
+      "failed": [],
+      "overall_ccip": 0.076
+     },
+     "seed": 1136705,
+     "round": 0,
+     "file": "lotus--raise--upper-r0-s1136705.png",
+     "gen_s": null
+    }
+   ],
+   "best": {
+    "aesthetic": 0.889,
+    "aesthetic_label": "best",
+    "adherence": 1.0,
+    "missing": [],
+    "heads": 1,
+    "hands": 1,
+    "sharpness": 557.3,
+    "known_characters": {},
+    "identity_distance": 0.076,
+    "fails": [],
+    "total": 0.95,
+    "identity": {
+     "pass": true,
+     "failed": [],
+     "overall_ccip": 0.076
+    },
+    "seed": 1136705,
+    "round": 0,
+    "file": "lotus--raise--upper-r0-s1136705.png",
+    "gen_s": null
+   }
+  },
+  {
+   "id": "lotus--hold--full",
+   "rounds": [
+    {
+     "aesthetic": 0.887,
+     "aesthetic_label": "best",
+     "adherence": 0.75,
+     "missing": [
+      "white background"
+     ],
+     "heads": 1,
+     "hands": 2,
+     "sharpness": 492.0,
+     "known_characters": {},
+     "identity_distance": 0.049,
+     "fails": [],
+     "total": 0.862,
+     "identity": {
+      "pass": true,
+      "failed": [],
+      "overall_ccip": 0.049
+     },
+     "seed": 9521096,
+     "round": 0,
+     "file": "lotus--hold--full-r0-s9521096.png",
+     "gen_s": null
+    }
+   ],
+   "best": {
+    "aesthetic": 0.887,
+    "aesthetic_label": "best",
+    "adherence": 0.75,
+    "missing": [
+     "white background"
+    ],
+    "heads": 1,
+    "hands": 2,
+    "sharpness": 492.0,
+    "known_characters": {},
+    "identity_distance": 0.049,
+    "fails": [],
+    "total": 0.862,
+    "identity": {
+     "pass": true,
+     "failed": [],
+     "overall_ccip": 0.049
+    },
+    "seed": 9521096,
+    "round": 0,
+    "file": "lotus--hold--full-r0-s9521096.png",
+    "gen_s": null
+   }
+  },
+  {
+   "id": "lotus--offer--upper",
+   "rounds": [
+    {
+     "aesthetic": 0.918,
+     "aesthetic_label": "best",
+     "adherence": 1.0,
+     "missing": [],
+     "heads": 1,
+     "hands": 0,
+     "sharpness": 401.9,
+     "known_characters": {},
+     "identity_distance": 0.086,
+     "fails": [
+      "identity: face: face/hair distance 0.049 > 0.045"
+     ],
+     "total": 0.0,
+     "identity": {
+      "pass": false,
+      "failed": [
+       "face: face/hair distance 0.049 > 0.045"
+      ],
+      "overall_ccip": 0.086
+     },
+     "seed": 5110970,
+     "round": 0,
+     "file": "lotus--offer--upper-r0-s5110970.png",
+     "gen_s": null
+    },
+    {
+     "aesthetic": 0.929,
+     "aesthetic_label": "best",
+     "adherence": 1.0,
+     "missing": [],
+     "heads": 1,
+     "hands": 0,
+     "sharpness": 481.9,
+     "known_characters": {},
+     "identity_distance": 0.097,
+     "fails": [
+      "identity: iris_colour: eye colour drifted: green share in iris 0.005 < 0.2"
+     ],
+     "total": 0.0,
+     "identity": {
+      "pass": false,
+      "failed": [
+       "iris_colour: eye colour drifted: green share in iris 0.005 < 0.2"
+      ],
+      "overall_ccip": 0.097
+     },
+     "seed": 5111070,
+     "round": 1,
+     "file": "lotus--offer--upper-r1-s5111070.png",
+     "gen_s": null
+    },
+    {
+     "aesthetic": 0.846,
+     "aesthetic_label": "great",
+     "adherence": 0.75,
+     "missing": [
+      "white background"
+     ],
+     "heads": 1,
+     "hands": 0,
+     "sharpness": 491.9,
+     "known_characters": {},
+     "identity_distance": 0.079,
+     "fails": [],
+     "total": 0.843,
+     "identity": {
+      "pass": true,
+      "failed": [],
+      "overall_ccip": 0.079
+     },
+     "seed": 5111170,
+     "round": 2,
+     "file": "lotus--offer--upper-r2-s5111170.png",
+     "gen_s": null
+    }
+   ],
+   "best": {
+    "aesthetic": 0.846,
+    "aesthetic_label": "great",
+    "adherence": 0.75,
+    "missing": [
+     "white background"
+    ],
+    "heads": 1,
+    "hands": 0,
+    "sharpness": 491.9,
+    "known_characters": {},
+    "identity_distance": 0.079,
+    "fails": [],
+    "total": 0.843,
+    "identity": {
+     "pass": true,
+     "failed": [],
+     "overall_ccip": 0.079
+    },
+    "seed": 5111170,
+    "round": 2,
+    "file": "lotus--offer--upper-r2-s5111170.png",
+    "gen_s": null
+   }
+  }
+ ]
+}

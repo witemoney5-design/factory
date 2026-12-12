@@ -50,9 +50,10 @@ function place(s: Shot, p: Pose) {
   const isUpper = p.frame === "upper" || p.frame === "face";
   const headTop = p.head ? p.head[1] : 0;
   if (isUpper) {
-    const h = s.lotus === "narrate" ? H * 0.86 : H * 0.8;
     // if the head touches the image top, push the image top 3% above the frame
     const top = headTop < 0.01 ? -H * 0.03 : H * 0.12;
+    // the pose image is cut at the waist: its bottom edge must sit below the frame (camera moves included)
+    const h = Math.max(s.lotus === "narrate" ? H * 0.86 : H * 0.8, H * 1.08 - top);
     return { h, x: W / 2 + (s.lotus === "narrate" ? 0 : side * 150), bottom: top + h, blurBg: s.lotus === "narrate" ? 9 : 3 };
   }
   if (s.lotus === "witness") return { h: H * 0.62, x: W / 2 + side * 290, bottom: H * 1.03, blurBg: 1 };
@@ -80,7 +81,8 @@ const Lotus: React.FC<{ s: Shot; t: number; g: Render["grade"] }> = ({ s, t, g }
   const h = L.h * (0.96 + 0.04 * z), w = (h * p.w) / p.h;
   const breathe = 1 + 0.007 * Math.sin((t * 2 * Math.PI) / 3.8);
   const sway = 0.35 * Math.sin((t * 2 * Math.PI) / 5.3);
-  const enter = interpolate(t, [0, 0.35], [0, 1], { extrapolateRight: "clamp" });
+  // fade in only when a beat starts; a beat split into several shots keeps her on screen (no flicker at the cut)
+  const enter = s.part > 0 ? 1 : interpolate(t, [0, 0.35], [0, 1], { extrapolateRight: "clamp" });
   const walk = s.pose?.src.includes("--walk--") ? interpolate(t, [0, s.end - s.start], [-30, 30]) : 0;
   const left = L.x - w / 2 + cx * 1.18 + walk, top = L.bottom - h + cy * 1.18 + (1 - enter) * 24;
   const flame = 0.8 + 0.2 * noise2D("fl" + s.beat, t * 7, 0);

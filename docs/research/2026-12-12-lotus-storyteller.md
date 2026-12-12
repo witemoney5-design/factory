@@ -94,7 +94,25 @@ Test (synthetic, Measured): 24 fake videos with a planted effect (mystery +0.20 
 
 ## 7. Demo: *The Probe That Answered First* (science fiction)
 
-RESULTS_PENDING
+A 51.2 s vertical short (1080×1920, 30 fps, 13 shots, 27 MB) compiled from `stories/scifi-01-tern.json` and rendered end to end on this CPU-only host. It is private and has not been published.
+
+| Stage | Measured |
+| --- | --- |
+| Background plates | 6 generated, all passed QA on the first pass (scores 0.76–0.88; about 195–225 s each). The workbench plate was regenerated once after the genre style forced a "space station" into a home workshop; the style was fixed in the genre module |
+| Lotus body poses | 5 needed. Final picks: listen/full 0.959, point/upper 0.938, raise/upper 0.95, hold/full 0.862, offer/upper 0.843. Before gates v2, 1 of 15 candidates passed; the "offer" pose was replaced after the iris gate rejected its teal-grey eye |
+| Expressions (face-only inpaint) | 4 in the episode (curious ×2, awed, knowing), each passed on the first try, about 131–142 s each. On the rejected point pose, two attempts correctly failed (face 0.121 and 0.132) |
+| Expression sheet on the reference | 8 of 8 passed on the first try (curious, awed, concerned, knowing, afraid, sad, laughing, determined; 140–153 s each). By eye, awed, laughing, concerned and sad read clearly; curious and determined are subtle |
+| Voice | Kokoro bf_emma (provisional, T-031), local, free |
+| Sound | genre bed and effects synthesised with FFmpeg; the bed ducks into silence before the twist |
+| Fallbacks in the final build | one: the "offer" shot uses the body pose's calm face, which is its intended expression |
+
+![Expression sheet](assets/lotus-expressions.jpg)
+
+![Frames from the demo, one per shot](assets/lotus-scifi-demo-frames.jpg)
+
+**Defects found by reviewing frames, and fixes.** First render: in the witness shot Lotus floated, chest-up poses showed the image's flat top edge, she was doll-sized on the workbench, and the ember text crossed her neck. Second render: chest-up poses ended in a hard edge above the bottom of the frame, and she faded out and back in when one beat was split into two shots. All of these are fixed in `LotusEpisode.tsx`: she is anchored to the frame edges, the cut edges sit outside the frame, and she fades in only when a beat starts. **Still open:** in the chest-up "point" shots the head is cropped and the frame centres on her torso (the source pose is cropped tight at the head), and in the witness shot her feet do not meet a real floor in the plate, because plates have no floor data. Proper fixes are a composition rule in the pose prompt (headroom) and in-scene generation on GPU (T-042).
+
+**Not verified:** how an audience responds. No retention or engagement numbers exist and none are claimed.
 
 ## 8. Next steps and owner decisions
 
@@ -102,3 +120,4 @@ RESULTS_PENDING
 - **T-039 GPU**: needed for speed (CPU: about 3.5–9 minutes per image here) and for image-to-video.
 - **T-041 Model sheet and LoRA**: the strongest identity fix; recalibrate the gates on it.
 - **T-046 Analytics access**: approve read-only YouTube Analytics OAuth when the channel exists (no spending; nothing is published by this).
+- **Next engineering steps (no owner decision needed):** a fresh held-out image set for the loosened thresholds; a headroom rule for chest-up poses; demo episodes for the other eight genres once the voice is locked (T-026).

@@ -79,6 +79,29 @@ def colour_stats(img):
             "bright_sat": round(float(sb.mean()) if bright.any() else 0, 3), "bright_cast_deg": None if cast is None else round(cast, 1)}
 
 
+def iris_green(img):
+    """Share of green among the coloured pixels inside detected eye boxes (best visible eye).
+    None when no eye is found (her right eye is under her hair, small faces may have none)."""
+    from imgutils.detect import detect_eyes
+    im = Image.open(img).convert("RGB") if isinstance(img, (str, Path)) else img.convert("RGB")
+    heads = detect_heads(im)
+    if not heads: return None
+    (hx0, hy0, hx1, hy1), _, _ = heads[0]
+    im = im.crop((hx0, hy0, hx1, hy1)).resize((512, max(1, int(512 * (hy1 - hy0) / max(1, hx1 - hx0)))))  # eyes are too small to find in a full-body frame
+    best = None
+    for (x0, y0, x1, y1), _, score in detect_eyes(im):
+        if score < 0.35: continue
+        a = np.asarray(im.crop((x0, y0, x1, y1))).astype(np.float32) / 255
+        px = a.reshape(-1, 3)
+        hsv = np.array([colorsys.rgb_to_hsv(*q) for q in px])
+        col = (hsv[:, 1] > 0.25) & (hsv[:, 2] > 0.2)
+        if col.sum() < 12: continue
+        h = hsv[col, 0] * 360
+        g = float(((h >= 75) & (h <= 175)).mean())
+        best = g if best is None else max(best, g)
+    return None if best is None else round(best, 3)
+
+
 def reference_profile(canon):
     key = canon["reference"]
     if key not in _cache:
@@ -133,6 +156,10 @@ def check(canon, img, frame="full", lantern=True):
         if g["ok"] and f.get("geometry") == "hair_mass":
             hm = hair_mass(str(img)); lim = spec["geometry"]["hair_mass"]["max"]; g["hair_mass"] = hm
             if hm is not None and hm > lim: g["ok"] = False; g["why"] = f"hair too long: mass beside shoulders {hm} > {lim}"
+        if g["ok"] and f.get("measure") == "iris_green":
+            ig = iris_green(str(img)); g["iris_green"] = ig
+            lim = spec["colour"]["iris_green"]["min"]
+            if ig is not None and ig < lim: g["ok"] = False; g["why"] = f"eye colour drifted: green share in iris {ig} < {lim}"
         if g["ok"] and f.get("ccip_head"):
             hc = head_crop(str(img))
             refs = spec.get("references")

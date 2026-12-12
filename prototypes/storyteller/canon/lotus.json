@@ -110,6 +110,17 @@
     ]
    },
    {
+    "id": "iris_colour",
+    "frames": [
+     "full",
+     "cowboy",
+     "upper",
+     "face"
+    ],
+    "measure": "iris_green",
+    "note": "measured, all framings: share of green among coloured pixels in the visible eye (eyes found on the upscaled head crop). The 'eyes' tag gate does not run on full-body frames. Calibration 2026-12-12: true Lotus and on-model renders 0.335-0.99; the one teal-eyed render 0.005"
+   },
+   {
     "id": "coat",
     "frames": [
      "full",
@@ -186,6 +197,9 @@
    "coat_neutral": {
     "what": "near-white pixels must stay neutral: mean saturation of bright pixels (V>0.62) and their hue cast",
     "max_sat": 0.3
+   },
+   "iris_green": {
+    "min": 0.2
    }
   },
   "ccip_full_max": 0.178,

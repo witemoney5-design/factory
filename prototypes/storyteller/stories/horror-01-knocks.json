@@ -1,0 +1,93 @@
+{
+ "id": "horror-01-knocks",
+ "genre": "horror",
+ "structure": "cold-open-twist",
+ "hook_type": "time-stamp",
+ "ending_type": "twist",
+ "title": "Three Slow Knocks",
+ "logline": "A man who lives in a corner flat hears knocking from a wall with nothing behind it.",
+ "locations": {
+  "corner-bedroom": "small bedroom, night, bed against wall, bare wall, phone glowing on nightstand",
+  "hall-measure": "apartment hallway, night, tape measure on floor, single ceiling lamp"
+ },
+ "lore": [
+  "moth",
+  "ember"
+ ],
+ "beats": [
+  {
+   "act": "hook",
+   "line": "At 2:40, something knocks on Ren's wall. Every night. Three slow knocks.",
+   "loc": "corner-bedroom",
+   "frame": "wide",
+   "lotus": "absent",
+   "cam": "slow-push",
+   "sfx": [
+    "knock"
+   ]
+  },
+  {
+   "act": "setup",
+   "line": "Ren lives in the corner flat. On the other side of that wall there is nothing. Just the outside of the building, four floors up.",
+   "loc": "corner-bedroom",
+   "frame": "detail",
+   "lotus": "witness",
+   "expr": "concerned",
+   "gesture": "listen",
+   "cam": "static-hold",
+   "moth": true
+  },
+  {
+   "act": "clue",
+   "line": "On the fourth night, he knocked back. Once. The knocking stopped. Then, right beside his ear, something knocked once too.",
+   "loc": "corner-bedroom",
+   "frame": "upper",
+   "lotus": "in_world",
+   "expr": "afraid",
+   "gesture": "shield",
+   "cam": "creep-track",
+   "sfx": [
+    "knock",
+    "heartbeat"
+   ]
+  },
+  {
+   "act": "escalation",
+   "line": "So he measured. The hallway. Then his flat. The numbers didn't match. Between his bedroom and the outside wall there was a gap, about as wide as a person.",
+   "loc": "hall-measure",
+   "frame": "cowboy",
+   "lotus": "in_world",
+   "expr": "concerned",
+   "gesture": "raise",
+   "cam": "slow-push",
+   "lantern": "red"
+  },
+  {
+   "act": "twist",
+   "line": "He opened the wall that weekend. Inside: a chair, a torch, and a notebook in his own handwriting. Every page said the same thing. Two forty. Knock three times. Remind him not to open the door.",
+   "loc": "corner-bedroom",
+   "frame": "detail",
+   "lotus": "witness",
+   "expr": "knowing",
+   "gesture": "hush",
+   "cam": "static-hold",
+   "sfx": [
+    "sting"
+   ]
+  },
+  {
+   "act": "button",
+   "line": "That night at 2:40, the knocking came from his front door.",
+   "loc": "apartment-hallway",
+   "frame": "wide",
+   "lotus": "in_world",
+   "expr": "afraid",
+   "gesture": "hush",
+   "cam": "dutch-drift",
+   "sfx": [
+    "knock"
+   ]
+  }
+ ],
+ "format": "short"
+}

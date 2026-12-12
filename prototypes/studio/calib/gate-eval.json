@@ -1,0 +1,130 @@
+{
+ "characters/lotus/reference.png": {
+  "label": true,
+  "frame": "full",
+  "pass": true,
+  "failed": [],
+  "overall_ccip": 0.0
+ },
+ "out/lotus/lotus-portrait.png": {
+  "label": true,
+  "frame": "upper",
+  "pass": true,
+  "failed": [],
+  "overall_ccip": 0.064
+ },
+ "calib/aug-small-jpeg.jpg": {
+  "label": true,
+  "frame": "full",
+  "pass": true,
+  "failed": [],
+  "overall_ccip": 0.001
+ },
+ "calib/aug-darker.png": {
+  "label": true,
+  "frame": "full",
+  "pass": true,
+  "failed": [],
+  "overall_ccip": 0.0
+ },
+ "calib/aug-cowboy-crop.png": {
+  "label": true,
+  "frame": "cowboy",
+  "pass": true,
+  "failed": [],
+  "overall_ccip": 0.008
+ },
+ "out/lotus/lotus-hallway.png": {
+  "label": false,
+  "frame": "cowboy",
+  "pass": false,
+  "failed": [
+   "hair_length: hair too long: mass beside shoulders 0.1725 > 0.11",
+   "face: face/hair distance 0.106 > 0.090"
+  ],
+  "overall_ccip": 0.074
+ },
+ "out/lotus/lotus-sheet.png": {
+  "label": false,
+  "frame": "full",
+  "pass": false,
+  "failed": [
+   "hair_length: hair too long: mass beside shoulders 0.1663 > 0.11",
+   "face: face/hair distance 0.114 > 0.090"
+  ],
+  "overall_ccip": 0.098
+ },
+ "out/narrator/keeper-r0-s10477115.png": {
+  "label": false,
+  "frame": "full",
+  "pass": false,
+  "failed": [
+   "female: none of ['1girl'] (best 1girl 0.06 < 0.35)",
+   "hair_length: hair too long: mass beside shoulders 0.1218 > 0.11"
+  ],
+  "overall_ccip": 0.076
+ },
+ "out/narrator/keeper-r1-s10477214.png": {
+  "label": false,
+  "frame": "full",
+  "pass": false,
+  "failed": [
+   "female: none of ['1girl'] (best 1girl 0.05 < 0.35)"
+  ],
+  "overall_ccip": 0.039
+ },
+ "out/narrator/archivist-r0-s3317430.png": {
+  "label": false,
+  "frame": "full",
+  "pass": false,
+  "failed": [
+   "hair_over_eye: none of ['hair over one eye'] (best hair over one eye 0.00 < 0.25)",
+   "coat: none of ['white coat', 'coat', 'labcoat', 'long coat'] (best white coat 0.00 < 0.35)",
+   "green_accents: accent_green 0.0 < 0.015",
+   "lantern: none of ['lantern'] (best lantern 0.00 < 0.3)",
+   "face: face/hair distance 0.159 > 0.090"
+  ],
+  "overall_ccip": 0.101
+ },
+ "out/narrator/archivist-r0-s3317431.png": {
+  "label": false,
+  "frame": "full",
+  "pass": false,
+  "failed": [
+   "hair_over_eye: none of ['hair over one eye'] (best hair over one eye 0.00 < 0.25)",
+   "coat: none of ['white coat', 'coat', 'labcoat', 'long coat'] (best white coat 0.00 < 0.35)",
+   "green_accents: accent_green 0.0101 < 0.015",
+   "face: face/hair distance 0.111 > 0.090"
+  ],
+  "overall_ccip": 0.104
+ },
+ "out/narrator/host-r0-s8838428.png": {
+  "label": false,
+  "frame": "full",
+  "pass": false,
+  "failed": [
+   "female: none of ['1girl'] (best 1girl 0.00 < 0.35)",
+   "hair_length: hair too long: mass beside shoulders 0.1757 > 0.11",
+   "hair_over_eye: none of ['hair over one eye'] (best hair over one eye 0.00 < 0.25)",
+   "coat: none of ['white coat', 'coat', 'labcoat', 'long coat'] (best white coat 0.00 < 0.35)",
+   "lantern: none of ['lantern'] (best lantern 0.00 < 0.3)",
+   "face: face/hair distance 0.154 > 0.090"
+  ],
+  "overall_ccip": 0.172
+ },
+ "out/narrator/host-r0-s8838429.png": {
+  "label": false,
+  "frame": "full",
+  "pass": false,
+  "failed": [
+   "hair_length: hair too long: mass beside shoulders 0.674 > 0.11",
+   "hair_over_eye: none of ['hair over one eye'] (best hair over one eye 0.00 < 0.25)",
+   "coat: none of ['white coat', 'coat', 'labcoat', 'long coat'] (best white coat 0.00 < 0.35)",
+   "green_accents: accent_green 0.013 < 0.015",
+   "lantern: none of ['lantern'] (best lantern 0.00 < 0.3)",
+   "face: face/hair distance 0.137 > 0.090",
+   "no_contamination: coat tinted by scene (sat 0.311 > 0.3, cast 187.4 deg)"
+  ],
+  "overall_ccip": 0.092
+ }
+}

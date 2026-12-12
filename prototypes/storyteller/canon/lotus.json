@@ -1,0 +1,260 @@
+{
+ "name": "Lotus",
+ "status": "canonical (owner approved concept C, 2026-12-12). Do not change appearance, voice or personality between videos.",
+ "reference": "../../studio/characters/lotus/reference.png",
+ "reference_sha256": "b44fdbad8a08c2bb9621678f956337e73a88455603f4fd22a8d8b9a7d6cb6f37",
+ "prompt": {
+  "identity": "1girl, solo, original, adult, black hair, medium hair, long sidelocks, hair over one eye, green streaked hair, green eyes",
+  "outfit": "long white coat, green trim, green coat lining, black high collar, black pants, black boots",
+  "lantern": "holding lantern, glowing lantern",
+  "negative": "1boy, child, chibi, long hair, very long hair, short hair, blonde hair, brown hair, white hair, red eyes, blue eyes, yellow eyes, both eyes visible, hat, hood, glasses, armor, dress, skirt, red coat, black coat, multiple girls"
+ },
+ "identity": {
+  "rule": "Every gate that applies to the framing must pass on its own. A high overall similarity never overrides a failed gate.",
+  "features": [
+   {
+    "id": "female",
+    "frames": [
+     "full",
+     "cowboy",
+     "upper",
+     "face"
+    ],
+    "tags_any": [
+     "1girl"
+    ],
+    "tags_none": [
+     "1boy"
+    ]
+   },
+   {
+    "id": "hair_colour",
+    "frames": [
+     "full",
+     "cowboy",
+     "upper",
+     "face"
+    ],
+    "tags_any": [
+     "black hair"
+    ],
+    "tags_none": [
+     "blonde hair",
+     "brown hair",
+     "white hair",
+     "red hair",
+     "blue hair",
+     "pink hair",
+     "grey hair"
+    ]
+   },
+   {
+    "id": "hair_length",
+    "frames": [
+     "full",
+     "cowboy"
+    ],
+    "geometry": "hair_mass",
+    "tags_none": [
+     "very long hair",
+     "absurdly long hair"
+    ],
+    "note": "medium hair with long sidelocks. The tagger calls the reference itself 'long hair' (0.85), so length is measured geometrically: dark hair mass beside the shoulders, 0.6-1.6 head heights below the head"
+   },
+   {
+    "id": "hair_over_eye",
+    "frames": [
+     "full",
+     "cowboy",
+     "upper",
+     "face"
+    ],
+    "tags_any": [
+     "hair over one eye"
+    ],
+    "min": 0.25
+   },
+   {
+    "id": "green_streak",
+    "frames": [
+     "cowboy",
+     "upper",
+     "face"
+    ],
+    "tags_any": [
+     "streaked hair",
+     "multicolored hair",
+     "green hair",
+     "two-tone hair",
+     "colored inner hair"
+    ],
+    "min": 0.2
+   },
+   {
+    "id": "eyes",
+    "frames": [
+     "cowboy",
+     "upper",
+     "face"
+    ],
+    "tags_any": [
+     "green eyes"
+    ],
+    "tags_none": [
+     "red eyes",
+     "blue eyes",
+     "yellow eyes",
+     "brown eyes",
+     "purple eyes",
+     "heterochromia"
+    ]
+   },
+   {
+    "id": "coat",
+    "frames": [
+     "full",
+     "cowboy"
+    ],
+    "tags_any": [
+     "white coat",
+     "coat",
+     "labcoat",
+     "long coat"
+    ],
+    "colour": "coat_white"
+   },
+   {
+    "id": "coat_colour",
+    "frames": [
+     "upper"
+    ],
+    "colour": "coat_white"
+   },
+   {
+    "id": "green_accents",
+    "frames": [
+     "full",
+     "cowboy",
+     "upper"
+    ],
+    "colour": "accent_green"
+   },
+   {
+    "id": "lantern",
+    "frames": [
+     "full",
+     "cowboy"
+    ],
+    "when": "lantern",
+    "tags_any": [
+     "lantern"
+    ],
+    "min": 0.3
+   },
+   {
+    "id": "face",
+    "frames": [
+     "full",
+     "cowboy",
+     "upper",
+     "face"
+    ],
+    "ccip_head": true
+   },
+   {
+    "id": "no_contamination",
+    "frames": [
+     "full",
+     "cowboy",
+     "upper"
+    ],
+    "colour": "coat_neutral"
+   }
+  ],
+  "colour": {
+   "coat_white": {
+    "what": "share of character pixels that are near-white (S<0.22, V>0.62)",
+    "min": 0.1
+   },
+   "accent_green": {
+    "what": "share of character pixels with green hue (95-165 deg, S>0.35, V>0.25)",
+    "min": 0.009,
+    "calibration": "reference 0.048, portrait 0.037; 12% red/amber scene tint 0.012-0.013 (must pass); 35% tint 0.000-0.008 (must fail)"
+   },
+   "coat_neutral": {
+    "what": "near-white pixels must stay neutral: mean saturation of bright pixels (V>0.62) and their hue cast",
+    "max_sat": 0.3
+   }
+  },
+  "ccip_full_max": 0.178,
+  "ccip_head_max": "calibrated: see identity-calibration.json",
+  "geometry": {
+   "hair_mass": {
+    "what": "share of dark pixels (V<0.28) in the character mask beside the shoulders",
+    "max": 0.11,
+    "calibration": "Lotus 0.065-0.086 (4 images); long-hair drift 0.12-0.17 (3 images). Preliminary: recalibrate with the model sheet (T-041)"
+   }
+  },
+  "lighting_budget": {
+   "max_scene_tint_on_lotus": 0.12,
+   "why": "The compositor may tint Lotus with scene light up to 12%; above that the identity gates reject her (measured)."
+  }
+ },
+ "personality": {
+  "core": "Calm, kind, a little uncanny. A keeper of stories, not a host. Dry humour; never mocks the audience.",
+  "speech": "Second person, present tense at peak moments. Short sentences. Never shouts; lowers her voice for big moments.",
+  "signature_lines": {
+   "open": null,
+   "close": "Keep a light on.",
+   "ember": "Another one for the lantern."
+  },
+  "never": [
+   "break character to sell",
+   "explain the twist after it lands",
+   "laugh at a victim",
+   "claim a story is true unless it is history and sourced"
+  ]
+ },
+ "voice": {
+  "status": "pending owner choice (T-031); once chosen it is locked for every video",
+  "spec": "warm alto, soft, unhurried; base speed 0.92; pitch never shifted per genre; genre changes pace and pauses only"
+ },
+ "lantern_moods": {
+  "amber": "safety, warmth, home",
+  "green": "mystery, truth near",
+  "red": "danger",
+  "blue": "sorrow, memory",
+  "violet": "wonder, the impossible",
+  "white": "revelation"
+ },
+ "expressions": {
+  "calm": "light smile, closed mouth",
+  "curious": "head tilt, raised eyebrow, slight smile",
+  "concerned": "worried, furrowed brow, closed mouth",
+  "afraid": "wide eyes, scared, parted lips",
+  "sad": "sad, downcast eyes, closed mouth",
+  "amused": "smile, closed eyes, happy",
+  "laughing": "laughing, open mouth, happy",
+  "determined": "serious, determined, closed mouth",
+  "awed": "surprised, open mouth, wide eyes, sparkle",
+  "knowing": "smirk, half-closed eyes"
+ },
+ "gestures": {
+  "hold": "holding lantern at side",
+  "raise": "raising lantern to eye level",
+  "offer": "lantern held out toward viewer",
+  "shield": "lantern pulled close to chest",
+  "point": "pointing with free hand",
+  "hush": "index finger to lips",
+  "walk": "walking forward, coat moving",
+  "turn": "looking back over shoulder",
+  "kneel": "kneeling, lantern on the ground",
+  "listen": "hand cupped to ear, eyes closed"
+ },
+ "presence_modes": {
+  "in_world": "Lotus stands inside the story's place, lit by it, reacting to events (character layer composited or generated in-scene)",
+  "witness": "Lotus at the edge of frame or in the background, watching; the story happens without her",
+  "narrate": "close-up of Lotus speaking to the viewer (Stillhouse or the story's world blurred behind her)",
+  "absent": "the world alone; only her voice"
+ }
+}

@@ -52,9 +52,17 @@ def generate(shot, seed):
         p.set_ip_adapter_scale(shot.get("ip_scale", 0.6) if ref else 0.0)
         extra["ip_adapter_image"] = Image.open(ref or job["shots"][0]["ip_reference"]).convert("RGB")
     with torch.inference_mode():
-        return p(**extra, prompt=d["quality"] + ", " + shot["prompt"], negative_prompt=d["negative"],
+        return p(**extra, prompt=d["quality"] + ", " + shot["prompt"], negative_prompt=shot.get("negative", d["negative"]),
                       width=shot.get("width", d["width"]), height=shot.get("height", d["height"]),
                       num_inference_steps=shot.get("steps", d["steps"]), guidance_scale=d["cfg"], generator=g).images[0]
+
+_canon_obj = None
+def _canon():
+    global _canon_obj
+    if _canon_obj is None:
+        import identity
+        _canon_obj = identity.load_canon(job["canon"])
+    return _canon_obj
 
 manifest = {"job": JOB.name, "model": job["model"], "shots": []}
 for shot in job["shots"]:
@@ -73,14 +81,25 @@ for shot in job["shots"]:
                 gen_s = time.time() - t
             ref = shot.get("reference")
             score = assess(path, shot.get("require", []), ref, heads=shot.get("heads", 1), must=shot.get("must", ()))
+            if shot.get("identity") and job.get("canon"):
+                # strict identity gates: any failed canon feature rejects the render, whatever its total
+                import identity
+                idr = identity.check(_canon(), path, shot["identity"].get("frame", "full"), shot["identity"].get("lantern", True))
+                score["identity"] = {k: idr[k] for k in ("pass", "failed", "overall_ccip")}
+                if not idr["pass"]:
+                    score["fails"] = score["fails"] + ["identity: " + f for f in idr["failed"]]
+                    score["total"] = 0.0
             score.update(seed=seed, round=rnd, file=path.name, gen_s=gen_s and round(gen_s, 1))
             rec["rounds"].append(score)
             print(json.dumps(score), flush=True)
             if best is None or score["total"] > best["total"]:
                 best = score
-        if best["total"] >= job["defaults"]["pass"]:
+        bar = shot.get("pass", job["defaults"]["pass"])
+        if best["total"] >= bar:
             break
-        print(f"{shot['id']}: best {best['total']:.2f} below bar {job['defaults']['pass']}, regenerating", flush=True)
+        print(f"{shot['id']}: best {best['total']:.2f} below bar {bar}, regenerating", flush=True)
+    if best["total"] < shot.get("pass", job["defaults"]["pass"]):
+        best = dict(best, rejected=True)  # nothing passed: keep the record, flag for a person, do not use downstream
     rec["best"] = best
     Image.open(OUT / best["file"]).save(OUT / f"{shot['id']}.png")
     manifest["shots"].append(rec)

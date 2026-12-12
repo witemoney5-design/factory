@@ -1,0 +1,16 @@
+{
+  "universe": "The Lantern Archive",
+  "premise": "Every story that has ever been told leaves an ember. Lotus keeps them. She walks into stories while they are happening, so that someone remembers them, and carries one ember home in her lantern each time.",
+  "places": {
+    "stillhouse": { "what": "Her home between stories: a narrow lighthouse-like tower full of shelves of glass jars, each holding an ember. Rain outside, always night.", "prompt": "lighthouse interior, spiral staircase, shelves of glass jars with small glowing embers, wooden floor, rain on window, night, warm candlelight" },
+    "threshold":  { "what": "A door that opens onto whatever story is next. Seen only in series episodes.", "prompt": "old wooden door standing alone, light spilling from the gap, dark void, mist" }
+  },
+  "recurring": {
+    "ember":   { "rule": "Each video ends with an ember drifting into her lantern. The ember count increases by one per published video (shown small, bottom corner).", "line": "Another one for the lantern." },
+    "moth":    { "rule": "A pale moth appears once in every video, never pointed out. Viewers who spot it are the community's in-joke.", "visual": "small pale white moth" },
+    "the_hush":{ "rule": "Something that erases stories nobody remembers. Never seen whole; appears as missing words, blank pages, sudden silence, a frame where the colour drains. Main threat of the episodic series; in standalones only a hint once every few videos." },
+    "her_eye": { "rule": "Her right eye is always covered by her hair. Long-running mystery: it is said to see how every story ends. It is never shown. Canon visual must not change." },
+    "lantern": { "rule": "The flame changes colour with the story's mood (canon lantern_moods). Only the flame and its glow change; the lantern body and her coat do not." }
+  },
+  "continuity_state": { "ember_count": 0, "open_threads": [], "series": {} }
+}

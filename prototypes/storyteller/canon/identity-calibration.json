@@ -1,0 +1,226 @@
+{
+ "ccip_head_max": 0.0902,
+ "separable": false,
+ "positives_max": 0.0722,
+ "negatives_min": 0.0398,
+ "reference_tags": {
+  "green eyes": 0.965,
+  "solo": 0.935,
+  "hair over one eye": 0.924,
+  "black hair": 0.895,
+  "pants": 0.891,
+  "long hair": 0.851,
+  "black pants": 0.845,
+  "lantern": 0.839,
+  "multicolored hair": 0.8,
+  "holding": 0.797,
+  "white coat": 0.771,
+  "smile": 0.77,
+  "looking at viewer": 0.77,
+  "holding lantern": 0.766,
+  "full body": 0.761,
+  "1girl": 0.742,
+  "black footwear": 0.734,
+  "mountain": 0.733,
+  "boots": 0.719,
+  "green hair": 0.686,
+  "coat": 0.683,
+  "wide sleeves": 0.641,
+  "long sleeves": 0.634,
+  "standing": 0.609,
+  "closed mouth": 0.598,
+  "shirt": 0.568,
+  "sky": 0.556,
+  "colored inner hair": 0.54,
+  "outdoors": 0.5,
+  "aurora": 0.495,
+  "open clothes": 0.493,
+  "night": 0.487,
+  "white jacket": 0.46,
+  "low ponytail": 0.385,
+  "white shirt": 0.34,
+  "night sky": 0.334,
+  "green theme": 0.311,
+  "ponytail": 0.307,
+  "fingerless gloves": 0.297,
+  "hair over shoulder": 0.257
+ },
+ "reference_colour": {
+  "pixels": 286887,
+  "coat_white": 0.3743,
+  "accent_green": 0.0481,
+  "bright_sat": 0.113,
+  "bright_cast_deg": 173.5
+ },
+ "rows": [
+  {
+   "image": "characters/lotus/reference.png",
+   "same": true,
+   "head_ccip": 0.0,
+   "full_ccip": 0.0,
+   "colour": {
+    "pixels": 286887,
+    "coat_white": 0.3743,
+    "accent_green": 0.0481,
+    "bright_sat": 0.113,
+    "bright_cast_deg": 173.5
+   }
+  },
+  {
+   "image": "out/lotus/lotus-portrait.png",
+   "same": true,
+   "head_ccip": 0.0722,
+   "full_ccip": 0.0639,
+   "colour": {
+    "pixels": 654071,
+    "coat_white": 0.356,
+    "accent_green": 0.037,
+    "bright_sat": 0.136,
+    "bright_cast_deg": 75.7
+   }
+  },
+  {
+   "image": "calib/aug-small-jpeg.jpg",
+   "same": true,
+   "head_ccip": 0.0099,
+   "full_ccip": 0.0005,
+   "colour": {
+    "pixels": 140059,
+    "coat_white": 0.3718,
+    "accent_green": 0.035,
+    "bright_sat": 0.104,
+    "bright_cast_deg": 180.4
+   }
+  },
+  {
+   "image": "calib/aug-darker.png",
+   "same": true,
+   "head_ccip": 0.0004,
+   "full_ccip": 0.0004,
+   "colour": {
+    "pixels": 287575,
+    "coat_white": 0.1151,
+    "accent_green": 0.0408,
+    "bright_sat": 0.078,
+    "bright_cast_deg": 74.0
+   }
+  },
+  {
+   "image": "calib/aug-cowboy-crop.png",
+   "same": true,
+   "head_ccip": 0.0003,
+   "full_ccip": 0.0083,
+   "colour": {
+    "pixels": 207254,
+    "coat_white": 0.4623,
+    "accent_green": 0.0891,
+    "bright_sat": 0.12,
+    "bright_cast_deg": 153.0
+   }
+  },
+  {
+   "image": "out/lotus/lotus-hallway.png",
+   "same": false,
+   "head_ccip": 0.1063,
+   "full_ccip": 0.0741,
+   "colour": {
+    "pixels": 543930,
+    "coat_white": 0.2291,
+    "accent_green": 0.0367,
+    "bright_sat": 0.146,
+    "bright_cast_deg": 79.4
+   }
+  },
+  {
+   "image": "out/lotus/lotus-sheet.png",
+   "same": false,
+   "head_ccip": 0.1142,
+   "full_ccip": 0.0983,
+   "colour": {
+    "pixels": 386483,
+    "coat_white": 0.3787,
+    "accent_green": 0.0304,
+    "bright_sat": 0.1,
+    "bright_cast_deg": 42.9
+   }
+  },
+  {
+   "image": "out/narrator/keeper-r0-s10477115.png",
+   "same": false,
+   "head_ccip": 0.0838,
+   "full_ccip": 0.0759,
+   "colour": {
+    "pixels": 394696,
+    "coat_white": 0.1048,
+    "accent_green": 0.1205,
+    "bright_sat": 0.276,
+    "bright_cast_deg": 138.6
+   }
+  },
+  {
+   "image": "out/narrator/keeper-r1-s10477214.png",
+   "same": false,
+   "head_ccip": 0.0398,
+   "full_ccip": 0.0394,
+   "colour": {
+    "pixels": 450888,
+    "coat_white": 0.4162,
+    "accent_green": 0.0276,
+    "bright_sat": 0.273,
+    "bright_cast_deg": 89.7
+   }
+  },
+  {
+   "image": "out/narrator/archivist-r0-s3317430.png",
+   "same": false,
+   "head_ccip": 0.1586,
+   "full_ccip": 0.1014,
+   "colour": {
+    "pixels": 270682,
+    "coat_white": 0.2212,
+    "accent_green": 0.0,
+    "bright_sat": 0.178,
+    "bright_cast_deg": 34.3
+   }
+  },
+  {
+   "image": "out/narrator/archivist-r0-s3317431.png",
+   "same": false,
+   "head_ccip": 0.1113,
+   "full_ccip": 0.1041,
+   "colour": {
+    "pixels": 254719,
+    "coat_white": 0.3006,
+    "accent_green": 0.0101,
+    "bright_sat": 0.213,
+    "bright_cast_deg": 26.5
+   }
+  },
+  {
+   "image": "out/narrator/host-r0-s8838428.png",
+   "same": false,
+   "head_ccip": 0.1536,
+   "full_ccip": 0.1723,
+   "colour": {
+    "pixels": 286999,
+    "coat_white": 0.166,
+    "accent_green": 0.0226,
+    "bright_sat": 0.242,
+    "bright_cast_deg": 223.8
+   }
+  },
+  {
+   "image": "out/narrator/host-r0-s8838429.png",
+   "same": false,
+   "head_ccip": 0.1367,
+   "full_ccip": 0.0919,
+   "colour": {
+    "pixels": 612137,
+    "coat_white": 0.1452,
+    "accent_green": 0.013,
+    "bright_sat": 0.311,
+    "bright_cast_deg": 187.4
+   }
+  }
+ ]
+}

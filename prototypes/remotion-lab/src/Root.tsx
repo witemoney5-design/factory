@@ -14,6 +14,8 @@ import { Audiogram } from "./styles/Audiogram";
 import { MascotSheet } from "./mascots/Sheet";
 import { MascotEpisode } from "./mascots/Episode";
 import { ConceptSheet, ConceptLineup } from "./narrator/Concepts";
+import { PlateDemo } from "./story/PlateDemo";
+import { LotusEpisode, calcLotus } from "./story/LotusEpisode";
 import { Episode, episodeMetadata } from "./story/Episode";
 import { CastScreenTest, CastSheet, castMetadata } from "./cast/Comps";
 const v = { fps: 30, width: 1080, height: 1920 };
@@ -47,5 +49,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="Narrator-archivist" component={ConceptSheet} defaultProps={{ id: "archivist" as const, n: 2 }} durationInFrames={1} fps={30} width={1600} height={1000} />
     <Composition id="Narrator-host" component={ConceptSheet} defaultProps={{ id: "host" as const, n: 3 }} durationInFrames={1} fps={30} width={1600} height={1000} />
     <Composition id="Narrator-lineup" component={ConceptLineup} durationInFrames={1} fps={30} width={1600} height={1000} />
+      <Composition id="PlateDemo" component={PlateDemo} durationInFrames={360} {...v} />
+      <Composition id="LotusEpisode" component={LotusEpisode} durationInFrames={300} {...v} defaultProps={{ id: "scifi-01-tern" }} calculateMetadata={calcLotus} />
   </>
 );

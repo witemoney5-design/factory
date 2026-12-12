@@ -1,0 +1,91 @@
+{
+ "id": "scifi-01-tern",
+ "genre": "scifi",
+ "structure": "mystery-box",
+ "hook_type": "signal",
+ "ending_type": "reveal",
+ "title": "The Probe That Answered First",
+ "logline": "A silent space probe sends one last message, addressed to someone who was not born when it launched.",
+ "locations": {
+  "tracking-room": "radio telescope control room, night, screens with waveforms, coffee cup, big window with dish outside",
+  "dish-night": "giant radio telescope dish at night, stars, milky way",
+  "home-workbench": "cluttered home workbench, homemade radio transmitter, soldering iron, warm lamp, night window"
+ },
+ "lore": [
+  "moth",
+  "ember"
+ ],
+ "beats": [
+  {
+   "act": "hook",
+   "line": "A probe silent for forty-one years just called home. Its message was eleven words long.",
+   "loc": "dish-night",
+   "frame": "extreme-wide",
+   "lotus": "absent",
+   "cam": "rise",
+   "sfx": [
+    "signal"
+   ]
+  },
+  {
+   "act": "question",
+   "line": "The engineers who built it had retired. The person on duty was a night technician named Imani. The message was addressed to her.",
+   "loc": "tracking-room",
+   "frame": "cowboy",
+   "lotus": "witness",
+   "expr": "curious",
+   "gesture": "listen",
+   "cam": "slow-push",
+   "lantern": "violet"
+  },
+  {
+   "act": "investigation",
+   "line": "Tern launched before Imani was born. It had no way to know her name. She checked the signal's travel time. Nine years.",
+   "loc": "tracking-room",
+   "frame": "detail",
+   "lotus": "in_world",
+   "expr": "curious",
+   "gesture": "point",
+   "cam": "parallax-glide",
+   "sfx": [
+    "beep"
+   ]
+  },
+  {
+   "act": "investigation",
+   "line": "She decoded it again. Hello, Imani. Thank you for the song. Coordinates follow. Keep listening. The coordinates pointed at her house.",
+   "loc": "station-corridor",
+   "frame": "upper",
+   "lotus": "in_world",
+   "expr": "awed",
+   "gesture": "raise",
+   "cam": "orbit-drift",
+   "moth": true
+  },
+  {
+   "act": "reveal",
+   "line": "On her kitchen table sat the transmitter she had been building since she was twelve. The one she would finish in nine years, and aim at Tern. The probe hadn't guessed. It had answered first.",
+   "loc": "home-workbench",
+   "frame": "wide",
+   "lotus": "witness",
+   "expr": "knowing",
+   "gesture": "hold",
+   "cam": "slow-push",
+   "lantern": "white",
+   "sfx": [
+    "sting"
+   ]
+  },
+  {
+   "act": "implication",
+   "line": "Somewhere out there, a reply to a song she hasn't sent yet is already on its way. All she has to do is remember to send it.",
+   "loc": "observation-deck",
+   "frame": "extreme-wide",
+   "lotus": "narrate",
+   "expr": "calm",
+   "gesture": "offer",
+   "cam": "static-hold"
+  }
+ ],
+ "format": "short"
+}

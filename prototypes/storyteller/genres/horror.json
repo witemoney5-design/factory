@@ -1,0 +1,148 @@
+{
+ "id": "horror",
+ "name": "Horror and paranormal",
+ "promise": "dread that builds, one image that stays with you after",
+ "structures": [
+  "cold-open-twist",
+  "slow-burn",
+  "series-episode"
+ ],
+ "hooks": [
+  "impossible-fact",
+  "wrong-detail",
+  "time-stamp"
+ ],
+ "endings": [
+  "twist",
+  "open-question",
+  "cliffhanger"
+ ],
+ "pacing": {
+  "wpm": 138,
+  "shot_s": [
+   2.2,
+   5.5
+  ],
+  "duration_s": [
+   35,
+   75
+  ],
+  "hook_max_s": 4.0,
+  "pause_before_twist_s": 1.2
+ },
+ "camera": {
+  "frames": {
+   "wide": 0.25,
+   "cowboy": 0.25,
+   "upper": 0.2,
+   "detail": 0.3
+  },
+  "moves": [
+   "slow-push",
+   "creep-track",
+   "static-hold",
+   "dutch-drift",
+   "snap-zoom"
+  ],
+  "angles": [
+   "low",
+   "eye",
+   "high-corner"
+  ],
+  "transitions": [
+   "cut",
+   "dip-black",
+   "flash-cut"
+  ]
+ },
+ "light": {
+  "key": "single practical source, deep shadows",
+  "grade": {
+   "sat": 0.72,
+   "contrast": 1.18,
+   "tint": "#2b3a4a",
+   "tint_amt": 0.18,
+   "vignette": 0.55,
+   "grain": 0.1,
+   "bloom": 0.25
+  },
+  "lantern": "green",
+  "lantern_allowed": [
+   "green",
+   "red",
+   "amber"
+  ]
+ },
+ "atmosphere": [
+  "rain",
+  "dust",
+  "flicker"
+ ],
+ "sound": {
+  "bed": [
+   "drone",
+   "rain"
+  ],
+  "sfx": [
+   "knock",
+   "creak",
+   "static",
+   "heartbeat",
+   "sting",
+   "buzz",
+   "thunder"
+  ],
+  "silence_before_twist": true
+ },
+ "lotus": {
+  "presence": {
+   "in_world": 0.35,
+   "witness": 0.3,
+   "narrate": 0.25,
+   "absent": 0.1
+  },
+  "expressions": [
+   "calm",
+   "concerned",
+   "afraid",
+   "knowing"
+  ],
+  "gestures": [
+   "raise",
+   "shield",
+   "hush",
+   "turn",
+   "listen",
+   "hold"
+  ],
+  "delivery": {
+   "speed": 0.88,
+   "pause_mult": 1.4
+  },
+  "reacts": "she sees the danger a moment before the viewer; afraid but never panicked; hushes at the peak"
+ },
+ "visual": {
+  "style": "anime background, dark, night, cinematic lighting, muted colors, volumetric light",
+  "palette": [
+   "#0e1116",
+   "#1d2733",
+   "#3a4b5c",
+   "#c9d4c5"
+  ],
+  "negative": "bright, cheerful, daytime, gore, blood"
+ },
+ "environments": {
+  "apartment-hallway": "apartment hallway, night, single ceiling lamp, closed doors, worn carpet",
+  "night-kitchen": "small kitchen, night, window, rain, two mugs on table, dim lamp",
+  "abandoned-school": "abandoned school corridor, broken windows, moonlight, lockers",
+  "forest-road": "forest road, night, fog, single streetlight, tall pines",
+  "old-house-stairs": "old wooden staircase, dark upstairs, moonlight through window"
+ },
+ "rules": [
+  "Hook is a concrete wrong detail, not a mood.",
+  "Never show the threat fully; show its effect.",
+  "One clue per scene; the twist must re-read an earlier clue.",
+  "Silence (0.8-1.5 s) right before the twist.",
+  "No gore. Fear comes from implication."
+ ]
+}

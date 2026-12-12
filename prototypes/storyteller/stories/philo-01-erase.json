@@ -1,0 +1,83 @@
+{
+ "id": "philo-01-erase",
+ "genre": "philosophical",
+ "structure": "what-if",
+ "hook_type": "what-if-question",
+ "ending_type": "question",
+ "title": "One Memory",
+ "logline": "If everyone could erase one memory, and forget they had, what would people choose?",
+ "locations": {
+  "memory-jars": "endless dark space with floating glass jars, each holding a tiny glowing scene, soft light",
+  "empty-bench": "single park bench under a tree, autumn, soft fog, nobody"
+ },
+ "lore": [
+  "moth",
+  "ember"
+ ],
+ "beats": [
+  {
+   "act": "hook",
+   "line": "Imagine everyone gets to erase one memory. Just one. And you'll never know which one you chose.",
+   "loc": "memory-jars",
+   "frame": "extreme-wide",
+   "lotus": "narrate",
+   "expr": "curious",
+   "gesture": "offer",
+   "cam": "slow-push",
+   "lantern": "white"
+  },
+  {
+   "act": "rules",
+   "line": "The rules are simple. You pick it. It's gone completely. And the choice disappears with it.",
+   "loc": "white-room-door",
+   "frame": "wide",
+   "lotus": "in_world",
+   "expr": "calm",
+   "gesture": "raise",
+   "cam": "static-hold"
+  },
+  {
+   "act": "consequence",
+   "line": "At first, people erase the obvious things. Accidents. Breakups. One sentence said at a funeral.",
+   "loc": "infinite-library",
+   "frame": "wide",
+   "lotus": "witness",
+   "expr": "sad",
+   "gesture": "walk",
+   "cam": "drift",
+   "moth": true
+  },
+  {
+   "act": "consequence",
+   "line": "But the most erased memory in the world turns out to be a happy one. The best day of someone's life, erased, so they can live it for the first time again.",
+   "loc": "endless-mirror-lake",
+   "frame": "extreme-wide",
+   "lotus": "in_world",
+   "expr": "awed",
+   "gesture": "hold",
+   "cam": "rise",
+   "lantern": "violet"
+  },
+  {
+   "act": "insight",
+   "line": "Which means somewhere in your life there might be a gap shaped exactly like your happiest moment. And you walk past it every day.",
+   "loc": "empty-bench",
+   "frame": "wide",
+   "lotus": "witness",
+   "expr": "knowing",
+   "gesture": "listen",
+   "cam": "slow-push"
+  },
+  {
+   "act": "question",
+   "line": "So. Is there a day you'd erase, just to feel it new? Or did you already?",
+   "loc": "memory-jars",
+   "frame": "upper",
+   "lotus": "narrate",
+   "expr": "knowing",
+   "gesture": "offer",
+   "cam": "static-hold"
+  }
+ ],
+ "format": "short"
+}

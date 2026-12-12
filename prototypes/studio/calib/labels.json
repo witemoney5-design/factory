@@ -1,0 +1,15 @@
+{
+ "characters/lotus/reference.png": true,
+ "out/lotus/lotus-portrait.png": true,
+ "calib/aug-small-jpeg.jpg": true,
+ "calib/aug-darker.png": true,
+ "calib/aug-cowboy-crop.png": true,
+ "out/lotus/lotus-hallway.png": false,
+ "out/lotus/lotus-sheet.png": false,
+ "out/narrator/keeper-r0-s10477115.png": false,
+ "out/narrator/keeper-r1-s10477214.png": false,
+ "out/narrator/archivist-r0-s3317430.png": false,
+ "out/narrator/archivist-r0-s3317431.png": false,
+ "out/narrator/host-r0-s8838428.png": false,
+ "out/narrator/host-r0-s8838429.png": false
+}

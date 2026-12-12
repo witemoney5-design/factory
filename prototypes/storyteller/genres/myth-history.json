@@ -1,0 +1,145 @@
+{
+ "id": "myth-history",
+ "name": "History and mythology",
+ "promise": "something real or ancient, told so vividly it feels like you were there",
+ "structures": [
+  "myth-retelling",
+  "mystery-box"
+ ],
+ "hooks": [
+  "startling-fact",
+  "date-place",
+  "question"
+ ],
+ "endings": [
+  "echo",
+  "reveal"
+ ],
+ "pacing": {
+  "wpm": 148,
+  "shot_s": [
+   2.5,
+   6.0
+  ],
+  "duration_s": [
+   45,
+   90
+  ],
+  "hook_max_s": 4.0,
+  "pause_before_twist_s": 0.8
+ },
+ "camera": {
+  "frames": {
+   "extreme-wide": 0.3,
+   "wide": 0.3,
+   "cowboy": 0.15,
+   "upper": 0.1,
+   "detail": 0.15
+  },
+  "moves": [
+   "crane-down",
+   "slow-push",
+   "parallax-glide",
+   "pan-reveal",
+   "static-hold",
+   "rack-detail"
+  ],
+  "angles": [
+   "eye",
+   "high",
+   "low"
+  ],
+  "transitions": [
+   "dissolve",
+   "cut",
+   "map-wipe"
+  ]
+ },
+ "light": {
+  "key": "natural light of the period: sun, oil lamps, torches",
+  "grade": {
+   "sat": 0.82,
+   "contrast": 1.08,
+   "tint": "#5a4a2a",
+   "tint_amt": 0.16,
+   "vignette": 0.4,
+   "grain": 0.08,
+   "bloom": 0.3
+  },
+  "lantern": "amber",
+  "lantern_allowed": [
+   "amber",
+   "white",
+   "blue"
+  ]
+ },
+ "atmosphere": [
+  "dust",
+  "smoke",
+  "sand"
+ ],
+ "sound": {
+  "bed": [
+   "wind",
+   "drum-pad"
+  ],
+  "sfx": [
+   "drum",
+   "bell",
+   "crowd-murmur",
+   "sting"
+  ],
+  "silence_before_twist": false
+ },
+ "lotus": {
+  "presence": {
+   "in_world": 0.35,
+   "witness": 0.4,
+   "narrate": 0.2,
+   "absent": 0.05
+  },
+  "expressions": [
+   "calm",
+   "curious",
+   "awed",
+   "sad",
+   "determined"
+  ],
+  "gestures": [
+   "walk",
+   "raise",
+   "point",
+   "kneel",
+   "hold",
+   "offer"
+  ],
+  "delivery": {
+   "speed": 0.94,
+   "pause_mult": 1.15
+  },
+  "reacts": "a time traveller who keeps her distance; awed by people, not kings"
+ },
+ "visual": {
+  "style": "anime background, historical, ancient city, detailed architecture, cinematic lighting, epic scale",
+  "palette": [
+   "#1a150c",
+   "#5a4a2a",
+   "#c9a46a",
+   "#f3e7c9"
+  ],
+  "negative": "modern, phone, car, sci-fi, anachronism"
+ },
+ "environments": {
+  "ancient-harbour": "ancient harbour city, wooden ships, stone lighthouse, morning haze",
+  "desert-library": "ancient library with scrolls, sunlight through high windows, dust",
+  "steppe-camp": "nomad camp on wide steppe, yurts, horses, vast sky, dusk",
+  "temple-steps": "great temple steps, crowds, banners, midday sun",
+  "medieval-scriptorium": "medieval scriptorium, monks' desks, candles, manuscripts"
+ },
+ "rules": [
+  "History: facts are sourced in the story file (sources list); uncertain claims are framed as uncertain.",
+  "Myths are retold as myths ('they say'), with the culture credited.",
+  "No living people. No made-up quotes attributed to real people.",
+  "End by connecting the past to something the viewer knows today."
+ ]
+}

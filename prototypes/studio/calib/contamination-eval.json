@@ -1,0 +1,38 @@
+{
+ "calib/tint-red-12.png": {
+  "pass": true,
+  "failed": []
+ },
+ "calib/tint-red-35.png": {
+  "pass": false,
+  "failed": [
+   "coat: coat_white 0.0 < 0.1",
+   "green_accents: accent_green 0.0 < 0.009",
+   "no_contamination: coat tinted by scene (sat 0.327 > 0.3, cast 358.9 deg)"
+  ]
+ },
+ "calib/tint-blue-12.png": {
+  "pass": true,
+  "failed": []
+ },
+ "calib/tint-blue-35.png": {
+  "pass": false,
+  "failed": [
+   "coat: coat_white 0.0003 < 0.1",
+   "green_accents: accent_green 0.0083 < 0.009",
+   "no_contamination: coat tinted by scene (sat 0.411 > 0.3, cast 224.1 deg)"
+  ]
+ },
+ "calib/tint-amber-12.png": {
+  "pass": true,
+  "failed": []
+ },
+ "calib/tint-amber-35.png": {
+  "pass": false,
+  "failed": [
+   "coat: coat_white 0.0 < 0.1",
+   "green_accents: accent_green 0.0001 < 0.009",
+   "no_contamination: coat tinted by scene (sat 0.354 > 0.3, cast 33.3 deg)"
+  ]
+ }
+}

@@ -1,0 +1,110 @@
+{
+ "id": "series-embers-01",
+ "genre": "series",
+ "structure": "series-episode",
+ "hook_type": "impossible-fact",
+ "ending_type": "cliffhanger",
+ "title": "Embers, Episode 1: The Town With No Names",
+ "series": {
+  "id": "embers",
+  "title": "Embers",
+  "episode": 1,
+  "home_genre": "horror",
+  "threads_open": [
+   "the Hush is erasing Halloway",
+   "Tamsin's fading name",
+   "Lotus cannot remember her own name"
+  ],
+  "threads_closed": []
+ },
+ "logline": "A town is forgetting its own names. Lotus walks in to remember them, and loses something of her own.",
+ "locations": {
+  "halloway-street": "small town main street, overcast, shop signs completely blank, empty pavement",
+  "blank-graves": "village graveyard, gravestones with no writing, mist, grey sky",
+  "tamsin-steps": "front steps of a small house, girl's hand with writing on it, dusk"
+ },
+ "lore": [
+  "moth",
+  "ember",
+  "the_hush",
+  "her_eye"
+ ],
+ "beats": [
+  {
+   "act": "hook",
+   "line": "Halloway's street signs went blank on a Tuesday. By Thursday, so had the gravestones.",
+   "loc": "blank-graves",
+   "frame": "wide",
+   "lotus": "absent",
+   "cam": "slow-push",
+   "sfx": [
+    "bell"
+   ]
+  },
+  {
+   "act": "setup",
+   "line": "Lotus came through the door on Friday. The townspeople were polite and confused. Nobody could tell her their names.",
+   "loc": "halloway-street",
+   "frame": "wide",
+   "lotus": "in_world",
+   "expr": "concerned",
+   "gesture": "walk",
+   "cam": "parallax-glide",
+   "lantern": "green",
+   "moth": true
+  },
+  {
+   "act": "development",
+   "line": "Only one girl still knew hers. Tamsin had written it on her hand in pen, and every morning she wrote it again.",
+   "loc": "tamsin-steps",
+   "frame": "detail",
+   "lotus": "in_world",
+   "expr": "calm",
+   "gesture": "kneel",
+   "cam": "static-hold"
+  },
+  {
+   "act": "development",
+   "line": "Back at the Stillhouse, the jars on the lowest shelf were going dark, one by one. Every one of them was a story from Halloway.",
+   "loc": "stillhouse",
+   "frame": "cowboy",
+   "lotus": "in_world",
+   "expr": "afraid",
+   "gesture": "raise",
+   "cam": "rise",
+   "lantern": "red",
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "act": "turn",
+   "line": "Lotus knew what this was. The Hush. It eats stories that nobody tells any more. And Halloway had stopped telling its own.",
+   "loc": "erased-library",
+   "frame": "upper",
+   "lotus": "narrate",
+   "expr": "determined",
+   "gesture": "shield",
+   "cam": "slow-push"
+  },
+  {
+   "act": "cliffhanger",
+   "line": "So she wrote Tamsin's name on her own palm, to keep it safe. When she raised the lantern to read it back, the ink was gone. And for the first time in a thousand stories, Lotus could not remember her own name.",
+   "loc": "threshold",
+   "frame": "upper",
+   "lotus": "in_world",
+   "expr": "afraid",
+   "gesture": "raise",
+   "cam": "snap-zoom",
+   "lantern": "white",
+   "sfx": [
+    "sting"
+   ]
+  }
+ ],
+ "next_episodes": [
+  "Ep 2, The Girl Who Wrote Things Down: Tamsin teaches Lotus to keep her name; they find the first person the Hush took.",
+  "Ep 3, What the Eye Sees: Lotus lifts her hair for the first time (seen from behind only) to see how Halloway's story ends."
+ ],
+ "format": "series"
+}

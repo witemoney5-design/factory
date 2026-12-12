@@ -1,0 +1,86 @@
+{
+ "id": "mystery-01-seat14",
+ "genre": "mystery",
+ "structure": "mystery-box",
+ "hook_type": "question",
+ "ending_type": "reveal",
+ "title": "Seat Fourteen",
+ "logline": "A passenger vanishes from a moving train; every clue to how is on screen.",
+ "locations": {
+  "night-platform": "train platform at night, heavy rain, wet umbrellas, station clock",
+  "carriage-seat14": "night train carriage, seat with a hat and a dry coat, red suitcase on seat, dark window reflection"
+ },
+ "lore": [
+  "moth",
+  "ember"
+ ],
+ "beats": [
+  {
+   "act": "hook",
+   "line": "A woman vanished from a moving train. She boarded with a red suitcase and sat in seat fourteen. At the next stop the suitcase was still there. She wasn't. The train never stopped in between.",
+   "loc": "carriage-seat14",
+   "frame": "wide",
+   "lotus": "absent",
+   "cam": "slow-push"
+  },
+  {
+   "act": "question",
+   "line": "One man watched seat fourteen the whole way. He swears he saw her reading by the window.",
+   "loc": "train-carriage",
+   "frame": "cowboy",
+   "lotus": "witness",
+   "expr": "curious",
+   "gesture": "turn",
+   "cam": "static-hold"
+  },
+  {
+   "act": "investigation",
+   "line": "It rained hard at the first station. Every umbrella by the door is wet. Her coat, folded on the seat, is completely dry. In the window, her reflection never turns a page.",
+   "loc": "carriage-seat14",
+   "frame": "detail",
+   "lotus": "in_world",
+   "expr": "knowing",
+   "gesture": "point",
+   "cam": "rack-detail",
+   "sfx": [
+    "tick"
+   ],
+   "moth": true
+  },
+  {
+   "act": "investigation",
+   "line": "The conductor remembers her. He punched her ticket before the train even left. She asked him which side the exit was on.",
+   "loc": "night-platform",
+   "frame": "upper",
+   "lotus": "witness",
+   "expr": "curious",
+   "gesture": "listen",
+   "cam": "pan-reveal"
+  },
+  {
+   "act": "reveal",
+   "line": "She stepped off before the doors closed. The hat and the dry coat on the seat did the rest. The suitcase was never left behind. It was sent.",
+   "loc": "carriage-seat14",
+   "frame": "detail",
+   "lotus": "in_world",
+   "expr": "knowing",
+   "gesture": "raise",
+   "cam": "snap-zoom",
+   "lantern": "white",
+   "sfx": [
+    "sting"
+   ]
+  },
+  {
+   "act": "implication",
+   "line": "Which leaves one question. Who rides a whole journey watching a suitcase that isn't his? At the next stop, the man who never looked away picks it up, and gets off.",
+   "loc": "train-carriage",
+   "frame": "wide",
+   "lotus": "narrate",
+   "expr": "knowing",
+   "gesture": "hush",
+   "cam": "slow-push"
+  }
+ ],
+ "format": "short"
+}

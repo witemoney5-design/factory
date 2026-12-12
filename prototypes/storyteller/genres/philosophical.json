@@ -1,0 +1,141 @@
+{
+ "id": "philosophical",
+ "name": "Philosophical and hypothetical scenarios",
+ "promise": "a question you keep thinking about after the video ends",
+ "structures": [
+  "what-if",
+  "emotional-arc"
+ ],
+ "hooks": [
+  "what-if-question",
+  "paradox",
+  "startling-fact"
+ ],
+ "endings": [
+  "question",
+  "bittersweet"
+ ],
+ "pacing": {
+  "wpm": 145,
+  "shot_s": [
+   3.0,
+   7.0
+  ],
+  "duration_s": [
+   35,
+   75
+  ],
+  "hook_max_s": 4.0,
+  "pause_before_twist_s": 1.2
+ },
+ "camera": {
+  "frames": {
+   "extreme-wide": 0.3,
+   "wide": 0.25,
+   "upper": 0.3,
+   "detail": 0.15
+  },
+  "moves": [
+   "slow-push",
+   "rise",
+   "static-hold",
+   "drift"
+  ],
+  "angles": [
+   "eye",
+   "top-down",
+   "low"
+  ],
+  "transitions": [
+   "dissolve",
+   "match-cut",
+   "fade-white"
+  ]
+ },
+ "light": {
+  "key": "minimal, surreal, single strong source, vast negative space",
+  "grade": {
+   "sat": 0.7,
+   "contrast": 1.05,
+   "tint": "#2a3a4a",
+   "tint_amt": 0.12,
+   "vignette": 0.3,
+   "grain": 0.04,
+   "bloom": 0.5
+  },
+  "lantern": "white",
+  "lantern_allowed": [
+   "white",
+   "violet",
+   "blue",
+   "green"
+  ]
+ },
+ "atmosphere": [
+  "mist",
+  "floating-particles",
+  "stars"
+ ],
+ "sound": {
+  "bed": [
+   "air-pad"
+  ],
+  "sfx": [
+   "chime",
+   "tick",
+   "breath"
+  ],
+  "silence_before_twist": true
+ },
+ "lotus": {
+  "presence": {
+   "in_world": 0.3,
+   "witness": 0.2,
+   "narrate": 0.45,
+   "absent": 0.05
+  },
+  "expressions": [
+   "calm",
+   "curious",
+   "knowing",
+   "awed",
+   "sad"
+  ],
+  "gestures": [
+   "offer",
+   "raise",
+   "listen",
+   "point",
+   "hold",
+   "walk"
+  ],
+  "delivery": {
+   "speed": 0.92,
+   "pause_mult": 1.4
+  },
+  "reacts": "thinks out loud with the viewer; gives no final answer; leaves the lantern lit"
+ },
+ "visual": {
+  "style": "anime background, surreal, minimalist, vast landscape, dreamlike, cinematic lighting",
+  "palette": [
+   "#0f141a",
+   "#2a3a4a",
+   "#9ab0c4",
+   "#f4f7fa"
+  ],
+  "negative": "cluttered, gore, horror monster"
+ },
+ "environments": {
+  "endless-mirror-lake": "endless shallow lake reflecting sky, horizon line, lone tree, dawn",
+  "infinite-library": "infinite library, endless shelves in all directions, staircases, soft light",
+  "white-room-door": "empty white room with one door, soft shadows, minimal",
+  "clock-desert": "desert of sand with giant stopped clocks, dusk",
+  "city-of-copies": "quiet city where every window shows the same room, twilight"
+ },
+ "rules": [
+  "Pose one clear question in the hook; never answer it definitively.",
+  "Lay down the scenario's rules before consequences.",
+  "At least one consequence must surprise.",
+  "Final line hands the question to the viewer (comment prompt)."
+ ]
+}

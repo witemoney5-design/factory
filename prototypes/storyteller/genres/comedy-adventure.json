@@ -1,0 +1,144 @@
+{
+ "id": "comedy-adventure",
+ "name": "Comedy and adventure",
+ "promise": "fun, momentum and a good button at the end",
+ "structures": [
+  "comic-escalation",
+  "quest"
+ ],
+ "hooks": [
+  "absurd-premise",
+  "bad-plan",
+  "countdown"
+ ],
+ "endings": [
+  "punchline",
+  "resolution"
+ ],
+ "pacing": {
+  "wpm": 168,
+  "shot_s": [
+   1.5,
+   4.0
+  ],
+  "duration_s": [
+   30,
+   65
+  ],
+  "hook_max_s": 3.0,
+  "pause_before_twist_s": 0.5
+ },
+ "camera": {
+  "frames": {
+   "wide": 0.3,
+   "cowboy": 0.3,
+   "upper": 0.2,
+   "detail": 0.2
+  },
+  "moves": [
+   "snap-zoom",
+   "whip-pan",
+   "slow-push",
+   "static-hold",
+   "shake"
+  ],
+  "angles": [
+   "eye",
+   "low",
+   "dutch"
+  ],
+  "transitions": [
+   "whip",
+   "cut",
+   "iris"
+  ]
+ },
+ "light": {
+  "key": "bright, high-key, saturated",
+  "grade": {
+   "sat": 1.08,
+   "contrast": 1.05,
+   "tint": "#ffd28a",
+   "tint_amt": 0.06,
+   "vignette": 0.15,
+   "grain": 0.02,
+   "bloom": 0.3
+  },
+  "lantern": "amber",
+  "lantern_allowed": [
+   "amber",
+   "green",
+   "violet"
+  ]
+ },
+ "atmosphere": [
+  "confetti",
+  "dust-puffs",
+  "sparkles"
+ ],
+ "sound": {
+  "bed": [
+   "pluck-loop"
+  ],
+  "sfx": [
+   "boing",
+   "whoosh",
+   "pop",
+   "drum-roll",
+   "crash"
+  ],
+  "silence_before_twist": true
+ },
+ "lotus": {
+  "presence": {
+   "in_world": 0.5,
+   "witness": 0.2,
+   "narrate": 0.25,
+   "absent": 0.05
+  },
+  "expressions": [
+   "amused",
+   "laughing",
+   "knowing",
+   "awed",
+   "concerned"
+  ],
+  "gestures": [
+   "point",
+   "walk",
+   "raise",
+   "turn",
+   "hush",
+   "hold",
+   "listen"
+  ],
+  "delivery": {
+   "speed": 1.0,
+   "pause_mult": 0.9
+  },
+  "reacts": "dry and deadpan; the comedy is her calm amid chaos"
+ },
+ "visual": {
+  "style": "anime background, colorful, bright, daytime, lively, detailed",
+  "palette": [
+   "#2a2240",
+   "#ff8a5c",
+   "#ffd28a",
+   "#7ad3c0"
+  ],
+  "negative": "dark, horror, gore, gloomy"
+ },
+ "environments": {
+  "cat-cafe": "busy cat cafe, many cats, sunny, plants, wooden tables",
+  "floating-market": "market on boats on a canal, colorful awnings, sunny",
+  "sky-island": "small floating island with a windmill, clouds, blue sky",
+  "wizard-workshop": "messy workshop with potions and gadgets, smoke puffs, warm light",
+  "pirate-deck": "cartoonish pirate ship deck, sunny sea, seagulls"
+ },
+ "rules": [
+  "The premise is absurd but the logic inside it is strict.",
+  "Escalate three times; each complication is caused by the last fix.",
+  "Never punch down; the joke is on the situation or on Lotus.",
+  "End on a visual button (one last beat after the punchline)."
+ ]
+}

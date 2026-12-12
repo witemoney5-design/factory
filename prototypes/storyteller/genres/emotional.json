@@ -1,0 +1,137 @@
+{
+ "id": "emotional",
+ "name": "Emotional storytelling",
+ "promise": "a small human moment that lands in the chest",
+ "structures": [
+  "emotional-arc",
+  "slow-burn"
+ ],
+ "hooks": [
+  "small-moment",
+  "last-time",
+  "question"
+ ],
+ "endings": [
+  "bittersweet",
+  "resolution"
+ ],
+ "pacing": {
+  "wpm": 128,
+  "shot_s": [
+   3.0,
+   7.0
+  ],
+  "duration_s": [
+   35,
+   75
+  ],
+  "hook_max_s": 4.5,
+  "pause_before_twist_s": 1.5
+ },
+ "camera": {
+  "frames": {
+   "wide": 0.2,
+   "cowboy": 0.2,
+   "upper": 0.3,
+   "detail": 0.3
+  },
+  "moves": [
+   "slow-push",
+   "static-hold",
+   "drift",
+   "rise"
+  ],
+  "angles": [
+   "eye",
+   "low-soft"
+  ],
+  "transitions": [
+   "dissolve",
+   "cut",
+   "fade-white"
+  ]
+ },
+ "light": {
+  "key": "soft window light, golden hour, warm practicals",
+  "grade": {
+   "sat": 0.9,
+   "contrast": 1.0,
+   "tint": "#5a4030",
+   "tint_amt": 0.12,
+   "vignette": 0.3,
+   "grain": 0.05,
+   "bloom": 0.45
+  },
+  "lantern": "amber",
+  "lantern_allowed": [
+   "amber",
+   "blue",
+   "white"
+  ]
+ },
+ "atmosphere": [
+  "dust-motes",
+  "light-leaks",
+  "falling-petals"
+ ],
+ "sound": {
+  "bed": [
+   "piano-pad",
+   "room-tone"
+  ],
+  "sfx": [
+   "chime",
+   "rain-soft",
+   "heartbeat"
+  ],
+  "silence_before_twist": true
+ },
+ "lotus": {
+  "presence": {
+   "in_world": 0.3,
+   "witness": 0.4,
+   "narrate": 0.25,
+   "absent": 0.05
+  },
+  "expressions": [
+   "calm",
+   "sad",
+   "amused",
+   "awed"
+  ],
+  "gestures": [
+   "hold",
+   "offer",
+   "kneel",
+   "shield"
+  ],
+  "delivery": {
+   "speed": 0.86,
+   "pause_mult": 1.5
+  },
+  "reacts": "stays at a respectful distance; witness, not participant; lets silence work"
+ },
+ "visual": {
+  "style": "anime background, warm, soft lighting, golden hour, detailed, nostalgic, beautiful sky",
+  "palette": [
+   "#2a1e18",
+   "#5a4030",
+   "#e0a96d",
+   "#fff1dc"
+  ],
+  "negative": "horror, dark, monster, gore, neon"
+ },
+ "environments": {
+  "hospital-window": "hospital room, large window, sunset, empty bed, flowers on table",
+  "bus-stop-rain": "rural bus stop, light rain, evening, puddles, warm street lamp",
+  "childhood-kitchen": "small family kitchen, morning light, old fridge with drawings, steam from pot",
+  "seaside-town": "small seaside town, stone steps to the sea, golden hour, cats",
+  "train-platform": "small train platform, dusk, cherry blossoms, empty bench"
+ },
+ "rules": [
+  "One person, one want, one loss.",
+  "Specific objects carry the emotion (a mug, a voicemail, a coat).",
+  "No villain needed; the antagonist is time or distance.",
+  "The final line is quieter than the first."
+ ]
+}

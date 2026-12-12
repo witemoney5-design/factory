@@ -1,0 +1,92 @@
+{
+ "id": "fantasy-01-bell",
+ "genre": "dark-fantasy",
+ "structure": "cold-open-twist",
+ "hook_type": "forbidden-rule",
+ "ending_type": "bittersweet",
+ "title": "The Bell of Asheveil",
+ "logline": "A girl rings a forbidden bell to bring back her drowned brother, and pays the price the town forgot.",
+ "locations": {
+  "drowned-cathedral": "half-sunken gothic cathedral in a lake, moonlight, bell tower above water, mist",
+  "lakeshore-village": "small medieval village by a dark lake, lanterns, night, fog"
+ },
+ "lore": [
+  "moth",
+  "ember",
+  "the_hush"
+ ],
+ "beats": [
+  {
+   "act": "hook",
+   "line": "In the town of Asheveil there is one law. Never ring the bell in the drowned cathedral. Tonight, a girl named Wren is going to ring it.",
+   "loc": "drowned-cathedral",
+   "frame": "extreme-wide",
+   "lotus": "absent",
+   "cam": "crane-down",
+   "sfx": [
+    "bell"
+   ]
+  },
+  {
+   "act": "setup",
+   "line": "The old ones say the bell gives back whatever the lake has taken. Last spring, the lake took her brother.",
+   "loc": "lakeshore-village",
+   "frame": "wide",
+   "lotus": "witness",
+   "expr": "sad",
+   "gesture": "hold",
+   "cam": "parallax-glide",
+   "lantern": "blue"
+  },
+  {
+   "act": "clue",
+   "line": "They never say what the bell takes in return. Only that, the last time it rang, nobody could remember who had rung it.",
+   "loc": "ruined-cathedral",
+   "frame": "cowboy",
+   "lotus": "in_world",
+   "expr": "concerned",
+   "gesture": "raise",
+   "cam": "slow-push",
+   "moth": true
+  },
+  {
+   "act": "escalation",
+   "line": "Wren climbs the tower. The water below goes perfectly still. She pulls the rope.",
+   "loc": "drowned-cathedral",
+   "frame": "upper",
+   "lotus": "in_world",
+   "expr": "determined",
+   "gesture": "shield",
+   "cam": "rise",
+   "sfx": [
+    "bell",
+    "thunder"
+   ]
+  },
+  {
+   "act": "twist",
+   "line": "By morning, her brother walks out of the lake, alive. Her mother runs to him, holds him, then looks up at Wren and asks, kindly: who are you, dear?",
+   "loc": "lakeshore-village",
+   "frame": "cowboy",
+   "lotus": "witness",
+   "expr": "sad",
+   "gesture": "kneel",
+   "cam": "static-hold",
+   "sfx": [
+    "sting"
+   ]
+  },
+  {
+   "act": "button",
+   "line": "Everyone in Asheveil forgot Wren that day. Almost everyone.",
+   "loc": "lakeshore-village",
+   "frame": "upper",
+   "lotus": "narrate",
+   "expr": "sad",
+   "gesture": "offer",
+   "cam": "slow-push",
+   "lantern": "blue"
+  }
+ ],
+ "format": "short"
+}

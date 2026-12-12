@@ -1,0 +1,11 @@
+{
+  "cold-open-twist":  { "acts": ["hook", "setup", "clue", "escalation", "twist", "button"], "ending": "twist" },
+  "mystery-box":      { "acts": ["hook", "question", "investigation", "investigation", "reveal", "implication"], "ending": "reveal" },
+  "slow-burn":        { "acts": ["hook", "normal", "wrongness", "wrongness", "peak", "aftermath"], "ending": "open-question" },
+  "emotional-arc":    { "acts": ["hook", "memory", "want", "turn", "release", "resonance"], "ending": "bittersweet" },
+  "myth-retelling":   { "acts": ["hook", "world", "choice", "cost", "legacy", "echo"], "ending": "echo" },
+  "what-if":          { "acts": ["hook", "rules", "consequence", "consequence", "insight", "question"], "ending": "question" },
+  "comic-escalation": { "acts": ["hook", "plan", "complication", "complication", "catastrophe", "button"], "ending": "punchline" },
+  "quest":            { "acts": ["hook", "call", "threshold", "trial", "reward", "return"], "ending": "resolution" },
+  "series-episode":   { "acts": ["hook", "recap?", "setup", "development", "development", "turn", "cliffhanger"], "ending": "cliffhanger" }
+}

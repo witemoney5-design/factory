@@ -1,0 +1,85 @@
+{
+ "id": "emotional-01-sunday",
+ "genre": "emotional",
+ "structure": "emotional-arc",
+ "hook_type": "small-moment",
+ "ending_type": "bittersweet",
+ "title": "Sundays at Six",
+ "logline": "A mother calls her late son's number every week; one Sunday, someone answers.",
+ "locations": {
+  "old-kitchen-phone": "old family kitchen, evening sun, landline phone on wall, two cups, warm light",
+  "small-apartment-night": "small city apartment at night, young man on floor by window, phone glowing"
+ },
+ "lore": [
+  "moth",
+  "ember"
+ ],
+ "beats": [
+  {
+   "act": "hook",
+   "line": "Every Sunday at six, Mrs. Ota calls her son. He hasn't answered in eleven years.",
+   "loc": "old-kitchen-phone",
+   "frame": "wide",
+   "lotus": "absent",
+   "cam": "slow-push",
+   "lantern": "amber"
+  },
+  {
+   "act": "memory",
+   "line": "She doesn't need him to. His voicemail still says, Hi, it's Kenji, I'll call you back. She tells him about the weather, the cat, the neighbour's terrible singing.",
+   "loc": "childhood-kitchen",
+   "frame": "cowboy",
+   "lotus": "in_world",
+   "expr": "calm",
+   "gesture": "hold",
+   "cam": "static-hold",
+   "moth": true
+  },
+  {
+   "act": "want",
+   "line": "Eleven years of Sundays. All she wants is to hear that greeting one more time each week.",
+   "loc": "old-kitchen-phone",
+   "frame": "upper",
+   "lotus": "witness",
+   "expr": "sad",
+   "gesture": "shield",
+   "cam": "drift"
+  },
+  {
+   "act": "turn",
+   "line": "Then a letter comes. The old number is being shut down. After this Sunday, the greeting will be gone.",
+   "loc": "hospital-window",
+   "frame": "wide",
+   "lotus": "in_world",
+   "expr": "sad",
+   "gesture": "kneel",
+   "cam": "slow-push",
+   "lantern": "blue"
+  },
+  {
+   "act": "release",
+   "line": "On the last Sunday, someone picks up. A young man, nervous. The number was given to him last year. He's been listening to her messages every week. He asks if it would be all right if he kept listening.",
+   "loc": "small-apartment-night",
+   "frame": "cowboy",
+   "lotus": "witness",
+   "expr": "awed",
+   "gesture": "offer",
+   "cam": "static-hold",
+   "sfx": [
+    "chime"
+   ]
+  },
+  {
+   "act": "resonance",
+   "line": "She still calls every Sunday at six. Now somebody answers.",
+   "loc": "old-kitchen-phone",
+   "frame": "wide",
+   "lotus": "narrate",
+   "expr": "calm",
+   "gesture": "hold",
+   "cam": "rise",
+   "lantern": "amber"
+  }
+ ],
+ "format": "short"
+}

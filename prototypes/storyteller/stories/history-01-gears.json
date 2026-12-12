@@ -1,0 +1,98 @@
+{
+ "id": "history-01-gears",
+ "genre": "myth-history",
+ "structure": "mystery-box",
+ "hook_type": "startling-fact",
+ "ending_type": "reveal",
+ "title": "The Gears in the Shipwreck",
+ "logline": "Sponge divers raise a lump of bronze that turns out to be a two-thousand-year-old computer.",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+  "Freeth et al., 'Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism', Nature 444 (2006)",
+  "https://www.nature.com/articles/s41598-021-84310-w"
+ ],
+ "facts_checked": [
+  "found by sponge divers in a shipwreck off Antikythera, 1900-1901",
+  "a gear wheel noticed in the corroded lumps in 1902",
+  "built roughly 2,000+ years ago (2nd to 1st century BC, dates debated)",
+  "about 30 surviving bronze gears",
+  "predicted eclipses, showed the Moon's phase, tracked a four-year games cycle",
+  "comparable complexity not seen again until medieval astronomical clocks (14th century)"
+ ],
+ "locations": {
+  "sponge-divers-boat": "small greek sailing boat on blue sea, divers, island cliffs, 1900s",
+  "museum-drawer": "old museum storeroom, wooden drawers, corroded bronze lumps on cloth, window light",
+  "bronze-gears": "ancient bronze gears close up, corroded, tiny teeth, warm light"
+ },
+ "lore": [
+  "moth",
+  "ember"
+ ],
+ "beats": [
+  {
+   "act": "hook",
+   "line": "In 1901, divers raised a lump of ancient bronze. A year later, someone noticed it had gears.",
+   "loc": "sponge-divers-boat",
+   "frame": "extreme-wide",
+   "lotus": "absent",
+   "cam": "crane-down"
+  },
+  {
+   "act": "question",
+   "line": "Gears don't belong in a ship that sank more than two thousand years ago. So what was it?",
+   "loc": "museum-drawer",
+   "frame": "cowboy",
+   "lotus": "witness",
+   "expr": "curious",
+   "gesture": "raise",
+   "cam": "slow-push",
+   "lantern": "amber"
+  },
+  {
+   "act": "investigation",
+   "line": "For decades it was too fragile to open. About thirty bronze gears survive, some with teeth smaller than a grain of rice.",
+   "loc": "bronze-gears",
+   "frame": "detail",
+   "lotus": "in_world",
+   "expr": "awed",
+   "gesture": "kneel",
+   "cam": "rack-detail",
+   "moth": true
+  },
+  {
+   "act": "investigation",
+   "line": "In 2005, researchers scanned it with X-rays and found inscriptions inside. They read like a user manual.",
+   "loc": "desert-library",
+   "frame": "wide",
+   "lotus": "in_world",
+   "expr": "curious",
+   "gesture": "point",
+   "cam": "parallax-glide"
+  },
+  {
+   "act": "reveal",
+   "line": "It was a hand-cranked model of the sky. Turn the handle and it showed the Moon's phase, predicted eclipses, and counted down to the next games.",
+   "loc": "ancient-harbour",
+   "frame": "extreme-wide",
+   "lotus": "witness",
+   "expr": "awed",
+   "gesture": "raise",
+   "cam": "slow-push",
+   "lantern": "white",
+   "sfx": [
+    "bell"
+   ]
+  },
+  {
+   "act": "implication",
+   "line": "Nothing this complex shows up again for more than a thousand years. Someone, somewhere, built a computer and then the knowledge sank with it.",
+   "loc": "bronze-gears",
+   "frame": "upper",
+   "lotus": "narrate",
+   "expr": "calm",
+   "gesture": "offer",
+   "cam": "static-hold"
+  }
+ ],
+ "format": "short"
+}

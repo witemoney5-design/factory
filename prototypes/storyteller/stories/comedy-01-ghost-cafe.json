@@ -1,0 +1,94 @@
+{
+ "id": "comedy-01-ghost-cafe",
+ "genre": "comedy-adventure",
+ "structure": "comic-escalation",
+ "hook_type": "absurd-premise",
+ "ending_type": "punchline",
+ "title": "The Least Scary Ghost",
+ "logline": "A ghost has haunted a cat cafe for sixty years without scaring a single cat.",
+ "locations": {
+  "cafe-night": "cat cafe at night, chairs on tables, cats sleeping everywhere, moonlight, cozy",
+  "cafe-queue": "cat cafe, sunny, long queue of customers out the door, phones up, cats on shelves"
+ },
+ "lore": [
+  "moth",
+  "ember"
+ ],
+ "beats": [
+  {
+   "act": "hook",
+   "line": "This ghost has never scared a single cat. He has haunted the same cat café for sixty years.",
+   "loc": "cat-cafe",
+   "frame": "wide",
+   "lotus": "in_world",
+   "expr": "amused",
+   "gesture": "point",
+   "cam": "snap-zoom",
+   "lantern": "amber"
+  },
+  {
+   "act": "plan",
+   "line": "Tonight, he has a plan. Chains. He rattles them. Four cats fall asleep on them.",
+   "loc": "cafe-night",
+   "frame": "cowboy",
+   "lotus": "witness",
+   "expr": "knowing",
+   "gesture": "hush",
+   "cam": "static-hold",
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "act": "complication",
+   "line": "Plan two: the cold spot. It is August. The cats line up to lie in it.",
+   "loc": "cafe-night",
+   "frame": "wide",
+   "lotus": "in_world",
+   "expr": "amused",
+   "gesture": "hold",
+   "cam": "whip-pan",
+   "sfx": [
+    "pop"
+   ],
+   "moth": true
+  },
+  {
+   "act": "complication",
+   "line": "Plan three: the moan. A long, terrible moan. And one cat moans back. In tune.",
+   "loc": "cat-cafe",
+   "frame": "upper",
+   "lotus": "witness",
+   "expr": "laughing",
+   "gesture": "listen",
+   "cam": "snap-zoom",
+   "sfx": [
+    "boing"
+   ]
+  },
+  {
+   "act": "catastrophe",
+   "line": "By Friday, the singing-cat duet has eleven million views. The queue goes round the block. The owner is thrilled. The ghost is horrified.",
+   "loc": "cafe-queue",
+   "frame": "wide",
+   "lotus": "in_world",
+   "expr": "laughing",
+   "gesture": "walk",
+   "cam": "shake",
+   "sfx": [
+    "crash"
+   ]
+  },
+  {
+   "act": "button",
+   "line": "He's still there. Still not scary. But according to the sign, he is now employee of the month.",
+   "loc": "cat-cafe",
+   "frame": "cowboy",
+   "lotus": "narrate",
+   "expr": "knowing",
+   "gesture": "point",
+   "cam": "slow-push"
+  }
+ ],
+ "format": "short"
+}

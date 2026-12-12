@@ -1,0 +1,146 @@
+{
+ "id": "series",
+ "name": "Original episodic series",
+ "promise": "characters and a mystery you come back for",
+ "structures": [
+  "series-episode"
+ ],
+ "hooks": [
+  "cold-open",
+  "time-stamp",
+  "impossible-fact"
+ ],
+ "endings": [
+  "cliffhanger",
+  "resolution"
+ ],
+ "pacing": {
+  "wpm": 145,
+  "shot_s": [
+   2.2,
+   5.5
+  ],
+  "duration_s": [
+   50,
+   90
+  ],
+  "hook_max_s": 4.0,
+  "pause_before_twist_s": 1.0
+ },
+ "camera": {
+  "frames": {
+   "wide": 0.25,
+   "cowboy": 0.3,
+   "upper": 0.25,
+   "detail": 0.2
+  },
+  "moves": [
+   "slow-push",
+   "parallax-glide",
+   "static-hold",
+   "rise",
+   "snap-zoom"
+  ],
+  "angles": [
+   "eye",
+   "low",
+   "over-shoulder"
+  ],
+  "transitions": [
+   "cut",
+   "dip-black",
+   "dissolve"
+  ]
+ },
+ "light": {
+  "key": "inherits from the series' home genre",
+  "grade": {
+   "sat": 0.82,
+   "contrast": 1.12,
+   "tint": "#24323a",
+   "tint_amt": 0.14,
+   "vignette": 0.4,
+   "grain": 0.06,
+   "bloom": 0.3
+  },
+  "lantern": "green",
+  "lantern_allowed": [
+   "green",
+   "red",
+   "violet",
+   "amber",
+   "blue",
+   "white"
+  ]
+ },
+ "atmosphere": [
+  "rain",
+  "mist",
+  "embers"
+ ],
+ "sound": {
+  "bed": [
+   "drone",
+   "pad"
+  ],
+  "sfx": [
+   "sting",
+   "heartbeat",
+   "whisper",
+   "bell"
+  ],
+  "silence_before_twist": true
+ },
+ "lotus": {
+  "presence": {
+   "in_world": 0.45,
+   "witness": 0.25,
+   "narrate": 0.25,
+   "absent": 0.05
+  },
+  "expressions": [
+   "calm",
+   "curious",
+   "concerned",
+   "determined",
+   "afraid",
+   "knowing"
+  ],
+  "gestures": [
+   "raise",
+   "walk",
+   "turn",
+   "shield",
+   "offer",
+   "hold",
+   "kneel"
+  ],
+  "delivery": {
+   "speed": 0.92,
+   "pause_mult": 1.2
+  },
+  "reacts": "personally involved: the series is about her and the Hush"
+ },
+ "visual": {
+  "style": "anime background, cinematic lighting, detailed, atmospheric",
+  "palette": [
+   "#10161a",
+   "#24323a",
+   "#5fbf7f",
+   "#e9efe9"
+  ],
+  "negative": "gore"
+ },
+ "environments": {
+  "stillhouse": "lighthouse interior, spiral staircase, shelves of glass jars with small glowing embers, wooden floor, rain on window, night, warm candlelight",
+  "threshold": "old wooden door standing alone, light spilling from the gap, dark void, mist",
+  "blank-town": "small town street where signs and posters are blank, overcast, empty",
+  "erased-library": "library where many shelves are empty and books have blank pages, dusty light"
+ },
+ "rules": [
+  "Each episode works alone: the hook needs no recap.",
+  "Each episode advances one open thread and resolves one smaller question.",
+  "End on a cliffhanger that changes what the viewer wants.",
+  "Continuity state (ember count, open threads) is updated by the compiler."
+ ]
+}

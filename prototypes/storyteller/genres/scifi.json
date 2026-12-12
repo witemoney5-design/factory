@@ -1,0 +1,150 @@
+{
+ "id": "scifi",
+ "name": "Science fiction",
+ "promise": "awe and a cold idea: what technology or the universe does to people",
+ "structures": [
+  "mystery-box",
+  "what-if",
+  "cold-open-twist",
+  "series-episode"
+ ],
+ "hooks": [
+  "impossible-fact",
+  "signal",
+  "countdown"
+ ],
+ "endings": [
+  "reveal",
+  "twist",
+  "question",
+  "cliffhanger"
+ ],
+ "pacing": {
+  "wpm": 150,
+  "shot_s": [
+   2.5,
+   6.0
+  ],
+  "duration_s": [
+   40,
+   80
+  ],
+  "hook_max_s": 4.0,
+  "pause_before_twist_s": 0.9
+ },
+ "camera": {
+  "frames": {
+   "extreme-wide": 0.25,
+   "wide": 0.25,
+   "cowboy": 0.2,
+   "upper": 0.2,
+   "detail": 0.1
+  },
+  "moves": [
+   "slow-push",
+   "orbit-drift",
+   "rise",
+   "parallax-glide",
+   "static-hold"
+  ],
+  "angles": [
+   "eye",
+   "low",
+   "top-down"
+  ],
+  "transitions": [
+   "cut",
+   "match-cut",
+   "glitch"
+  ]
+ },
+ "light": {
+  "key": "cool practical panels, hard rim light, starlight",
+  "grade": {
+   "sat": 0.85,
+   "contrast": 1.1,
+   "tint": "#1b3550",
+   "tint_amt": 0.16,
+   "vignette": 0.35,
+   "grain": 0.04,
+   "bloom": 0.35
+  },
+  "lantern": "violet",
+  "lantern_allowed": [
+   "violet",
+   "white",
+   "green",
+   "red"
+  ]
+ },
+ "atmosphere": [
+  "dust-motes",
+  "hologram-flicker",
+  "starfield"
+ ],
+ "sound": {
+  "bed": [
+   "hum",
+   "pad"
+  ],
+  "sfx": [
+   "beep",
+   "airlock",
+   "signal",
+   "sting",
+   "heartbeat"
+  ],
+  "silence_before_twist": false
+ },
+ "lotus": {
+  "presence": {
+   "in_world": 0.4,
+   "witness": 0.25,
+   "narrate": 0.25,
+   "absent": 0.1
+  },
+  "expressions": [
+   "calm",
+   "curious",
+   "awed",
+   "concerned",
+   "knowing"
+  ],
+  "gestures": [
+   "raise",
+   "point",
+   "walk",
+   "listen",
+   "offer",
+   "hold"
+  ],
+  "delivery": {
+   "speed": 0.95,
+   "pause_mult": 1.1
+  },
+  "reacts": "quiet wonder; studies machines the way she studies ghosts"
+ },
+ "visual": {
+  "style": "anime background, science fiction, space station, detailed, cinematic lighting, volumetric light, cool tones",
+  "palette": [
+   "#0a0f1e",
+   "#1b3550",
+   "#4fb3d9",
+   "#e8f1ff"
+  ],
+  "negative": "medieval, fantasy, horror, gore"
+ },
+ "environments": {
+  "station-corridor": "space station corridor, curved white panels, blue floor lights, large window with planet",
+  "observation-deck": "observation deck, huge window, earth below, stars, empty chairs",
+  "derelict-bridge": "derelict spaceship bridge, broken consoles, emergency red light, floating debris",
+  "mars-outpost": "small outpost on mars, red dust, domes, dusk, two moons",
+  "server-hall": "huge server hall, rows of glowing racks, cold mist, blue light"
+ },
+ "rules": [
+  "One clear idea per story, stated in plain words by the midpoint.",
+  "The science may be speculative but must be internally consistent.",
+  "Scale shots (extreme wide) before human-scale shots.",
+  "End on what the idea means for a person, not on the gadget."
+ ]
+}

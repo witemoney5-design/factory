@@ -1,0 +1,152 @@
+{
+ "id": "dark-fantasy",
+ "name": "Dark fantasy",
+ "promise": "beautiful, dangerous worlds where every gift has a price",
+ "structures": [
+  "quest",
+  "myth-retelling",
+  "cold-open-twist",
+  "series-episode"
+ ],
+ "hooks": [
+  "forbidden-rule",
+  "omen",
+  "impossible-fact"
+ ],
+ "endings": [
+  "resolution",
+  "twist",
+  "bittersweet",
+  "cliffhanger"
+ ],
+ "pacing": {
+  "wpm": 140,
+  "shot_s": [
+   2.5,
+   6.5
+  ],
+  "duration_s": [
+   40,
+   85
+  ],
+  "hook_max_s": 4.5,
+  "pause_before_twist_s": 1.0
+ },
+ "camera": {
+  "frames": {
+   "extreme-wide": 0.25,
+   "wide": 0.25,
+   "cowboy": 0.25,
+   "upper": 0.15,
+   "detail": 0.1
+  },
+  "moves": [
+   "crane-down",
+   "slow-push",
+   "parallax-glide",
+   "rise",
+   "static-hold"
+  ],
+  "angles": [
+   "low",
+   "eye",
+   "high"
+  ],
+  "transitions": [
+   "cut",
+   "dissolve",
+   "dip-black"
+  ]
+ },
+ "light": {
+  "key": "moonlight and firelight, god rays, deep blacks",
+  "grade": {
+   "sat": 0.8,
+   "contrast": 1.15,
+   "tint": "#3a2a4a",
+   "tint_amt": 0.15,
+   "vignette": 0.45,
+   "grain": 0.06,
+   "bloom": 0.4
+  },
+  "lantern": "green",
+  "lantern_allowed": [
+   "green",
+   "red",
+   "violet",
+   "amber",
+   "blue"
+  ]
+ },
+ "atmosphere": [
+  "embers",
+  "fog",
+  "falling-ash"
+ ],
+ "sound": {
+  "bed": [
+   "choir-pad",
+   "wind"
+  ],
+  "sfx": [
+   "bell",
+   "sting",
+   "whisper",
+   "thunder",
+   "heartbeat"
+  ],
+  "silence_before_twist": true
+ },
+ "lotus": {
+  "presence": {
+   "in_world": 0.4,
+   "witness": 0.3,
+   "narrate": 0.2,
+   "absent": 0.1
+  },
+  "expressions": [
+   "calm",
+   "determined",
+   "concerned",
+   "knowing",
+   "sad"
+  ],
+  "gestures": [
+   "raise",
+   "walk",
+   "kneel",
+   "offer",
+   "turn",
+   "hold",
+   "shield"
+  ],
+  "delivery": {
+   "speed": 0.9,
+   "pause_mult": 1.3
+  },
+  "reacts": "solemn; respects the old rules of the world; her lantern is the only safe light"
+ },
+ "visual": {
+  "style": "anime background, dark fantasy, ancient ruins, gothic, detailed, cinematic lighting, god rays",
+  "palette": [
+   "#120e18",
+   "#3a2a4a",
+   "#7a5c3a",
+   "#d9c9a3"
+  ],
+  "negative": "modern, city, car, phone, sci-fi"
+ },
+ "environments": {
+  "ruined-cathedral": "ruined gothic cathedral, broken stained glass, moonlight, overgrown",
+  "thorn-forest": "dark forest of black thorn trees, mist, faint lights between trees",
+  "mountain-shrine": "mountain shrine, stone steps, snow, torii-like stone gate, dusk",
+  "sunken-throne": "flooded throne room, still water, candles, crumbling pillars",
+  "witch-market": "night market in a medieval town, lanterns, crooked houses, fog"
+ },
+ "rules": [
+  "State the world's one magical rule early; the ending must obey it.",
+  "Every gift costs something visible.",
+  "Names and places are original; no borrowed mythologies presented as ours.",
+  "Let one image be beautiful before it becomes frightening."
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "id": "mystery",
+ "name": "Mystery and suspense",
+ "promise": "a fair puzzle the viewer could solve, and the click when it resolves",
+ "structures": [
+  "mystery-box",
+  "cold-open-twist",
+  "series-episode"
+ ],
+ "hooks": [
+  "question",
+  "wrong-detail",
+  "time-stamp"
+ ],
+ "endings": [
+  "reveal",
+  "twist",
+  "cliffhanger"
+ ],
+ "pacing": {
+  "wpm": 155,
+  "shot_s": [
+   2.0,
+   4.5
+  ],
+  "duration_s": [
+   40,
+   80
+  ],
+  "hook_max_s": 3.5,
+  "pause_before_twist_s": 0.8
+ },
+ "camera": {
+  "frames": {
+   "wide": 0.2,
+   "cowboy": 0.2,
+   "upper": 0.2,
+   "detail": 0.4
+  },
+  "moves": [
+   "slow-push",
+   "rack-detail",
+   "static-hold",
+   "pan-reveal",
+   "snap-zoom"
+  ],
+  "angles": [
+   "eye",
+   "high",
+   "over-shoulder"
+  ],
+  "transitions": [
+   "cut",
+   "match-cut",
+   "whip"
+  ]
+ },
+ "light": {
+  "key": "hard window light, venetian shadows, one lamp",
+  "grade": {
+   "sat": 0.78,
+   "contrast": 1.15,
+   "tint": "#3a3324",
+   "tint_amt": 0.14,
+   "vignette": 0.45,
+   "grain": 0.07,
+   "bloom": 0.2
+  },
+  "lantern": "green",
+  "lantern_allowed": [
+   "green",
+   "white",
+   "amber"
+  ]
+ },
+ "atmosphere": [
+  "dust-motes",
+  "rain-window"
+ ],
+ "sound": {
+  "bed": [
+   "clock",
+   "pad"
+  ],
+  "sfx": [
+   "tick",
+   "paper",
+   "click",
+   "sting",
+   "knock"
+  ],
+  "silence_before_twist": false
+ },
+ "lotus": {
+  "presence": {
+   "in_world": 0.35,
+   "witness": 0.35,
+   "narrate": 0.25,
+   "absent": 0.05
+  },
+  "expressions": [
+   "curious",
+   "knowing",
+   "calm",
+   "concerned"
+  ],
+  "gestures": [
+   "point",
+   "raise",
+   "hush",
+   "turn",
+   "hold",
+   "listen"
+  ],
+  "delivery": {
+   "speed": 0.96,
+   "pause_mult": 1.1
+  },
+  "reacts": "notices the clue before she names it; a knowing look at the camera"
+ },
+ "visual": {
+  "style": "anime background, detailed interior, cinematic lighting, film noir, dramatic shadows",
+  "palette": [
+   "#14120e",
+   "#3a3324",
+   "#8a7a52",
+   "#efe6cf"
+  ],
+  "negative": "fantasy, sci-fi, monster, gore"
+ },
+ "environments": {
+  "study-room": "old study room, desk with papers, green desk lamp, bookshelves, rain on window",
+  "train-carriage": "night train carriage, empty seats, window reflections, dim lights",
+  "rooftop": "city rooftop at night, water tower, neon glow below, wet floor",
+  "pawn-shop": "cluttered antique shop, clocks on walls, glass counter, dusty",
+  "hotel-corridor": "old hotel corridor, patterned carpet, brass numbers on doors"
+ },
+ "rules": [
+  "Every clue needed for the solution is on screen before the reveal (fair play).",
+  "Detail shots show clues; the narration never points at them directly.",
+  "The reveal re-reads at least two earlier clues.",
+  "No supernatural solution in this genre."
+ ]
+}

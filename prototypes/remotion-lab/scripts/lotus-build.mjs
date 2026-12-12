@@ -17,7 +17,9 @@ const dir = `public/lotus/${id}`, lib = "public/lotus/sfx";
 for (const d of [dir, `${dir}/plates`, `${dir}/cut`, lib]) fs.mkdirSync(d, { recursive: true });
 const ff = (...a) => execFileSync("ffmpeg", ["-y", "-loglevel", "error", ...a]);
 const py = (...a) => execFileSync(`${STUDIO}/.venv/bin/python`, a, { cwd: STUDIO, stdio: ["ignore", "pipe", "ignore"] }).toString();
-const VOICE = voiceArg || "bf_emma"; // PROVISIONAL until the owner picks Lotus's voice (T-031); never rotate once chosen
+// T-031: Lotus's voice is locked in canon/lotus.json and never rotates between videos. An override is for tests only.
+const VOICE = ep.voice?.id || "af_heart";
+if (voiceArg && voiceArg !== VOICE) throw new Error(`voice ${voiceArg} differs from the locked canon voice ${VOICE}`);
 const MOOD = { amber: "#ffb45a", green: "#5fe38f", red: "#ff4a3d", blue: "#6aa8ff", violet: "#b58cff", white: "#f4f7ff" };
 const log = [];
 const manifestOk = (m, idd) => { const s = m?.shots?.find((x) => x.id === idd); return s && !s.best?.rejected; };
@@ -104,7 +106,7 @@ const f = [`[0]aresample=48000,volume=1.0[n]`,
 ff(...inputs, "-filter_complex", f.join(";"), "-map", "[out]", "-ar", "48000", "-ac", "2", `${dir}/mix.wav`);
 
 const render = { id, title: ep.title, genre: ep.genre, series: ep.series, fps: 30, total: +total.toFixed(3), grade: ep.grade, atmosphere: ep.atmosphere,
-  transitions: ep.transitions, voice: { name: VOICE, provisional: true }, shots, captions, outro: { at: +outroAt.toFixed(3), ember: lore.continuity_state.ember_count + 1, line: ep.outro.line },
+  transitions: ep.transitions, voice: { name: VOICE, locked: true }, shots, captions, outro: { at: +outroAt.toFixed(3), ember: lore.continuity_state.ember_count + 1, line: ep.outro.line },
   audio: `lotus/${id}/mix.wav`, log };
 fs.writeFileSync(`${dir}/render.json`, JSON.stringify(render, null, 1));
 console.log(id, "duration", total.toFixed(1), "s; shots", shots.length, "; notes:", log.length ? "\n  " + log.join("\n  ") : "none");

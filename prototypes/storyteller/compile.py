@@ -83,7 +83,7 @@ def lotus_prompt(expr, gesture, frame, lantern_colour):
     parts = [{"full": "full body", "cowboy": "cowboy shot", "upper": "upper body", "face": "portrait"}[frame],
              "white background",
              CANON["gestures"][gesture] if body else "",
-             f"glowing lantern, {lantern_colour} light" if lantern else "",
+             "glowing lantern, green light" if lantern else "",  # canon lantern; mood colour is added as glow in compositing
              CANON["expressions"]["calm"], p["identity"].replace("solo, original, adult, ", "").replace("long sidelocks, ", ""),
              "long white coat, green trim, black high collar" + (", black pants, black boots" if frame == "full" else "")]
     return ", ".join(x for x in parts if x), lantern

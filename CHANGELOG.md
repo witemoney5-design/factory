@@ -2,6 +2,11 @@
 
 Every change to this repository, newest first. Format and rules: [AGENTS.md](AGENTS.md#4-formats).
 
+## 2026-12-12 · Claude · T-038, T-030
+- Owner decision: the narrator is **Lotus** (concept C, Lantern Keeper take 1). CREATIVE-DIRECTION.md, her character bible and reference image added; T-030 done.
+- Image-generation studio prototype (DEC-022): local SDXL anime model with a generate, assess and regenerate loop (aesthetic, tag adherence, must-have tags, known-character originality check, CCIP identity), environments, IP-Adapter identity tests and a 12 s Remotion composite of generated plates. Results and limits measured in section 7 of the image-pipeline note; run manifests in prototypes/studio/runs/.
+- Files: CREATIVE-DIRECTION.md, TASKS.md, docs/research/2026-12-11-image-pipeline.md, docs/research/assets/, prototypes/studio/
+
 ## 2026-12-11 · Claude · T-030 (concepts)
 - Owner decision: the HOSHI reference is a style guide only. Drew three original narrator concepts (sheets, expressions, silhouettes, line-up) for the owner to choose from; shared privately.
 - Files: prototypes/remotion-lab/src/narrator/, prototypes/remotion-lab/scripts/narrator-stills.mjs, docs/research/assets/narrator-*.jpg, docs/research/2026-12-11-storytelling-engine.md, CREATIVE-DIRECTION.md, TASKS.md

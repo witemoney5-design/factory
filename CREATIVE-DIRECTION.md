@@ -18,18 +18,19 @@ Original short animated stories that feel like **miniature animated movies, not 
 
 Every episode names the one feeling it is built for (fear, curiosity, happiness, sadness or surprise) in its beat sheet, and every creative choice (lighting, sound, pacing, colour) serves that feeling.
 
-## The narrator
+## The narrator: Lotus
+
+![Lotus, master reference](docs/research/assets/lotus-reference.jpg)
+
+**Owner decision (2026-12-11/12): the narrator is Lotus**, from concept C (the Lantern Keeper, first generated take). This image is her master reference ([character bible](prototypes/studio/characters/lotus/bible.json)).
 
 - **One permanent animated narrator** with the same voice, appearance and personality in every episode. Never rotated (owner rule).
-- **Style target**: the owner's reference sheet "HOSHI ホシ" (shared in chat, not stored here because its source and rights are unknown): anime cel shading, clean line art, flat colours with one or two hard shadow shapes, a palette of black, dark and light greens, white, skin and greys, a model sheet with expressions, action poses, turnaround, details and palette.
-- **The design must be original.** The reference closely resembles an existing, well-known anime character (spiky black hair with green tips, jacket with shorts and tall laced boots; see the research note). We take the *style* and *palette*, not the character: a new silhouette, hairstyle, costume and signature prop, checked against existing characters before it is locked. Working name: **Hoshi** (to be confirmed; T-031).
-- **Personality (proposal)**: a calm, curious storyteller who has "collected" strange stories; warm with the audience, never cruel; reacts to the story (leans in, flinches, smiles) but never spoils it.
-- **Signature (proposal)**: a lantern whose light colour follows the story's mood (warm amber for safety, green for mystery, red for danger). It ties the narrator to the lighting engine and is easy to recognise in a thumbnail. Shown as a placeholder silhouette in the pilot.
-- **Role in an episode**: opens and closes the story (cold open hook or framing line, final line and "next episode" hook), and appears at chosen moments; the story world itself carries most of the screen time.
-
-**Owner decision (2026-12-11):** the reference is a style guide only; the narrator is designed from scratch. Three original concepts are drawn for the owner to choose from (T-030): [Lantern Keeper](docs/research/assets/narrator-keeper.jpg), [Night Archivist](docs/research/assets/narrator-archivist.jpg), [After-Hours Host](docs/research/assets/narrator-host.jpg) ([line-up](docs/research/assets/narrator-lineup.jpg)).
-
-The design is **not final** until the owner approves it (T-030). Nothing is published before that.
+- **Look**: a young woman with black hair falling over one eye, green streaks, green eyes and a light smile. She wears a long white coat with green lining and trim, a black high collar, dark trousers and black boots, and carries a glowing green lantern. Anime cel style in the black / green / white palette of the owner's style reference (the "HOSHI" sheet, used for style only, not stored here).
+- **Personality**: calm, kind, a little uncanny. A keeper of strange stories; speaks softly, never rushes a scare, smiles at the dark. Warm with the audience, never cruel; reacts to the story but never spoils it.
+- **Signature**: her lantern's light follows the story's mood: amber for safety, green for mystery, red for danger. It ties her to the lighting engine and reads in a thumbnail.
+- **Role in an episode**: opens and closes the story (hook or framing line, final line and "next episode" hook) and appears at chosen moments; the story world carries most of the screen time.
+- **Identity lock**: the reference image hash, model, seed and prompt tags are recorded; every new image of her is checked automatically and by the owner. Her voice is still to be chosen (T-031).
+- **Earlier concepts**: the code-drawn v2 sheets (rejected by the owner) and the other generated v3 concepts ([line-up](docs/research/assets/narrator-v3-lineup.jpg)) are kept as research.
 
 ## How the art is made
 

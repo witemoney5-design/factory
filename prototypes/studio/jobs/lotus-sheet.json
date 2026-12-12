@@ -1,0 +1,36 @@
+{
+ "model": {
+  "file": "models/animagine-xl-4.0-opt.safetensors",
+  "config": "cagliostrolab/animagine-xl-4.0",
+  "name": "Animagine XL 4.0 Opt",
+  "license": "CreativeML Open RAIL++-M"
+ },
+ "defaults": {
+  "quality": "masterpiece, high score, great score, absurdres",
+  "negative": "lowres, bad anatomy, bad hands, text, error, cropped, worst quality, low quality, low score, bad score, average score, signature, watermark, username, blurry, 1boy, child, chibi, red eyes, blonde hair",
+  "width": 832,
+  "height": 1216,
+  "steps": 26,
+  "cfg": 5,
+  "candidates": 1,
+  "max_rounds": 2,
+  "pass": 0.7
+ },
+ "shots": [
+  {
+   "id": "lotus-sheet",
+   "ip_reference": "characters/lotus/reference.png",
+   "ip_scale": 0.5,
+   "width": 1216,
+   "height": 832,
+   "heads": 3,
+   "prompt": "reference sheet, multiple views, from front, from side, from behind, 1girl, original, black hair, hair over one eye, green streaked hair, green eyes, long white coat, green trim, black boots, full body, simple background, white background",
+   "require": [
+    "reference sheet",
+    "multiple views",
+    "black hair",
+    "white coat"
+   ]
+  }
+ ]
+}

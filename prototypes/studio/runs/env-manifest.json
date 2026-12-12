@@ -1,0 +1,89 @@
+{
+ "job": "environments.json",
+ "model": {
+  "file": "models/animagine-xl-4.0-opt.safetensors",
+  "config": "cagliostrolab/animagine-xl-4.0",
+  "name": "Animagine XL 4.0 Opt",
+  "license": "CreativeML Open RAIL++-M"
+ },
+ "shots": [
+  {
+   "id": "env-hallway",
+   "rounds": [
+    {
+     "aesthetic": 0.277,
+     "aesthetic_label": "normal",
+     "adherence": 1.0,
+     "missing": [],
+     "heads": 0,
+     "hands": 0,
+     "sharpness": 385.4,
+     "known_characters": {},
+     "fails": [],
+     "total": 0.675,
+     "seed": 5323767,
+     "round": 0,
+     "file": "env-hallway-r0-s5323767.png",
+     "gen_s": 215.1
+    }
+   ],
+   "best": {
+    "aesthetic": 0.277,
+    "aesthetic_label": "normal",
+    "adherence": 1.0,
+    "missing": [],
+    "heads": 0,
+    "hands": 0,
+    "sharpness": 385.4,
+    "known_characters": {},
+    "fails": [],
+    "total": 0.675,
+    "seed": 5323767,
+    "round": 0,
+    "file": "env-hallway-r0-s5323767.png",
+    "gen_s": 215.1
+   }
+  },
+  {
+   "id": "env-kitchen",
+   "rounds": [
+    {
+     "aesthetic": 0.45,
+     "aesthetic_label": "normal",
+     "adherence": 0.8,
+     "missing": [
+      "kitchen"
+     ],
+     "heads": 0,
+     "hands": 0,
+     "sharpness": 355.7,
+     "known_characters": {},
+     "fails": [],
+     "total": 0.682,
+     "seed": 13047132,
+     "round": 0,
+     "file": "env-kitchen-r0-s13047132.png",
+     "gen_s": 212.7
+    }
+   ],
+   "best": {
+    "aesthetic": 0.45,
+    "aesthetic_label": "normal",
+    "adherence": 0.8,
+    "missing": [
+     "kitchen"
+    ],
+    "heads": 0,
+    "hands": 0,
+    "sharpness": 355.7,
+    "known_characters": {},
+    "fails": [],
+    "total": 0.682,
+    "seed": 13047132,
+    "round": 0,
+    "file": "env-kitchen-r0-s13047132.png",
+    "gen_s": 212.7
+   }
+  }
+ ]
+}

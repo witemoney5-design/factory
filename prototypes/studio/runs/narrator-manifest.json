@@ -1,0 +1,184 @@
+{
+ "job": "narrator-concepts.json",
+ "model": {
+  "file": "models/animagine-xl-4.0-opt.safetensors",
+  "config": "cagliostrolab/animagine-xl-4.0",
+  "name": "Animagine XL 4.0 Opt",
+  "license": "CreativeML Open RAIL++-M"
+ },
+ "shots": [
+  {
+   "id": "keeper",
+   "rounds": [
+    {
+     "aesthetic": 0.711,
+     "aesthetic_label": "good",
+     "adherence": 0.833,
+     "missing": [
+      "1boy"
+     ],
+     "heads": 1,
+     "hands": 2,
+     "sharpness": 457.1,
+     "known_characters": {},
+     "fails": [],
+     "total": 0.812,
+     "seed": 10477114,
+     "round": 0,
+     "file": "keeper-r0-s10477114.png",
+     "gen_s": null
+    },
+    {
+     "aesthetic": 0.485,
+     "aesthetic_label": "normal",
+     "adherence": 1.0,
+     "missing": [],
+     "heads": 2,
+     "hands": 2,
+     "sharpness": 455.2,
+     "known_characters": {},
+     "fails": [],
+     "total": 0.668,
+     "seed": 10477115,
+     "round": 0,
+     "file": "keeper-r0-s10477115.png",
+     "gen_s": 211.0
+    }
+   ],
+   "best": {
+    "aesthetic": 0.711,
+    "aesthetic_label": "good",
+    "adherence": 0.833,
+    "missing": [
+     "1boy"
+    ],
+    "heads": 1,
+    "hands": 2,
+    "sharpness": 457.1,
+    "known_characters": {},
+    "fails": [],
+    "total": 0.812,
+    "seed": 10477114,
+    "round": 0,
+    "file": "keeper-r0-s10477114.png",
+    "gen_s": null
+   }
+  },
+  {
+   "id": "archivist",
+   "rounds": [
+    {
+     "aesthetic": 0.86,
+     "aesthetic_label": "best",
+     "adherence": 0.833,
+     "missing": [
+      "1boy"
+     ],
+     "heads": 1,
+     "hands": 2,
+     "sharpness": 323.3,
+     "known_characters": {},
+     "fails": [],
+     "total": 0.879,
+     "seed": 3317430,
+     "round": 0,
+     "file": "archivist-r0-s3317430.png",
+     "gen_s": 202.2
+    },
+    {
+     "aesthetic": 0.819,
+     "aesthetic_label": "great",
+     "adherence": 0.833,
+     "missing": [
+      "1boy"
+     ],
+     "heads": 1,
+     "hands": 2,
+     "sharpness": 382.7,
+     "known_characters": {},
+     "fails": [],
+     "total": 0.86,
+     "seed": 3317431,
+     "round": 0,
+     "file": "archivist-r0-s3317431.png",
+     "gen_s": 199.8
+    }
+   ],
+   "best": {
+    "aesthetic": 0.86,
+    "aesthetic_label": "best",
+    "adherence": 0.833,
+    "missing": [
+     "1boy"
+    ],
+    "heads": 1,
+    "hands": 2,
+    "sharpness": 323.3,
+    "known_characters": {},
+    "fails": [],
+    "total": 0.879,
+    "seed": 3317430,
+    "round": 0,
+    "file": "archivist-r0-s3317430.png",
+    "gen_s": 202.2
+   }
+  },
+  {
+   "id": "host",
+   "rounds": [
+    {
+     "aesthetic": 0.272,
+     "aesthetic_label": "normal",
+     "adherence": 1.0,
+     "missing": [],
+     "heads": 1,
+     "hands": 3,
+     "sharpness": 603.9,
+     "known_characters": {},
+     "fails": [],
+     "total": 0.672,
+     "seed": 8838428,
+     "round": 0,
+     "file": "host-r0-s8838428.png",
+     "gen_s": 199.5
+    },
+    {
+     "aesthetic": 0.893,
+     "aesthetic_label": "best",
+     "adherence": 0.8,
+     "missing": [
+      "1boy"
+     ],
+     "heads": 1,
+     "hands": 2,
+     "sharpness": 686.9,
+     "known_characters": {},
+     "fails": [],
+     "total": 0.882,
+     "seed": 8838429,
+     "round": 0,
+     "file": "host-r0-s8838429.png",
+     "gen_s": 202.5
+    }
+   ],
+   "best": {
+    "aesthetic": 0.893,
+    "aesthetic_label": "best",
+    "adherence": 0.8,
+    "missing": [
+     "1boy"
+    ],
+    "heads": 1,
+    "hands": 2,
+    "sharpness": 686.9,
+    "known_characters": {},
+    "fails": [],
+    "total": 0.882,
+    "seed": 8838429,
+    "round": 0,
+    "file": "host-r0-s8838429.png",
+    "gen_s": 202.5
+   }
+  }
+ ]
+}

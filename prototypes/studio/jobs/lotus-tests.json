@@ -1,0 +1,19 @@
+{
+  "model": { "file": "models/animagine-xl-4.0-opt.safetensors", "config": "cagliostrolab/animagine-xl-4.0", "name": "Animagine XL 4.0 Opt", "license": "CreativeML Open RAIL++-M" },
+  "defaults": {
+    "quality": "masterpiece, high score, great score, absurdres",
+    "negative": "lowres, bad anatomy, bad hands, text, error, cropped, worst quality, low quality, low score, bad score, average score, signature, watermark, username, blurry, 1boy, child, chibi, red eyes, blonde hair",
+    "width": 832, "height": 1216, "steps": 26, "cfg": 5, "candidates": 1, "max_rounds": 2, "pass": 0.7
+  },
+  "shots": [
+    { "id": "lotus-hallway", "ip_reference": "characters/lotus/reference.png", "ip_scale": 0.6, "reference": "characters/lotus/reference.png",
+      "prompt": "1girl, solo, original, black hair, hair over one eye, green streaked hair, green eyes, long white coat, green trim, holding lantern, glowing lantern, green light, cowboy shot, apartment hallway, night, dark, looking at viewer, light smile, cinematic lighting",
+      "require": ["1girl", "black hair", "green eyes", "white coat", "lantern"], "must": ["1girl"] },
+    { "id": "lotus-portrait", "ip_reference": "characters/lotus/reference.png", "ip_scale": 0.6, "reference": "characters/lotus/reference.png",
+      "prompt": "1girl, solo, original, black hair, hair over one eye, green streaked hair, green eyes, white coat, black high collar, upper body, portrait, light smile, looking at viewer, green light on face, dark background, rim lighting",
+      "require": ["1girl", "black hair", "green eyes", "upper body"], "must": ["1girl"] },
+    { "id": "lotus-sheet", "ip_reference": "characters/lotus/reference.png", "ip_scale": 0.5, "width": 1216, "height": 832, "heads": 3,
+      "prompt": "reference sheet, multiple views, from front, from side, from behind, 1girl, original, black hair, hair over one eye, green streaked hair, green eyes, long white coat, green trim, black boots, full body, simple background, white background",
+      "require": ["reference sheet", "multiple views", "black hair", "white coat"] }
+  ]
+}

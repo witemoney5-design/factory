@@ -33,14 +33,26 @@ def pipe():
         _pipe = StableDiffusionXLPipeline.from_single_file(job["model"]["file"], config=job["model"]["config"], torch_dtype=DTYPE)
         _pipe.scheduler = EulerAncestralDiscreteScheduler.from_config(_pipe.scheduler.config)
         _pipe.set_progress_bar_config(disable=True)
+        # memory: the 1216x832 sheet + IP-Adapter hit the 15 GB OOM limit; VAE tiling cuts the decode peak (attention slicing conflicts with IP-Adapter) (measured 2026-12-12)
+        _pipe.vae.enable_tiling()
+        if any(s.get("ip_reference") for s in job["shots"]):
+            # IP-Adapter Plus (Apache 2.0): conditions generation on a reference image of the character
+            _pipe.load_ip_adapter("h94/IP-Adapter", subfolder="sdxl_models", weight_name="ip-adapter-plus_sdxl_vit-h.safetensors", image_encoder_folder="models/image_encoder")
+            _pipe.image_encoder.to(DTYPE)
         print(f"model loaded in {time.time() - t:.1f}s", flush=True)
     return _pipe
 
 def generate(shot, seed):
     d = job["defaults"]
     g = torch.Generator("cpu").manual_seed(seed)
+    extra = {}
+    p = pipe()
+    if job["shots"] and any(s.get("ip_reference") for s in job["shots"]):
+        ref = shot.get("ip_reference")
+        p.set_ip_adapter_scale(shot.get("ip_scale", 0.6) if ref else 0.0)
+        extra["ip_adapter_image"] = Image.open(ref or job["shots"][0]["ip_reference"]).convert("RGB")
     with torch.inference_mode():
-        return pipe()(prompt=d["quality"] + ", " + shot["prompt"], negative_prompt=d["negative"],
+        return p(**extra, prompt=d["quality"] + ", " + shot["prompt"], negative_prompt=d["negative"],
                       width=shot.get("width", d["width"]), height=shot.get("height", d["height"]),
                       num_inference_steps=shot.get("steps", d["steps"]), guidance_scale=d["cfg"], generator=g).images[0]
 
@@ -60,7 +72,7 @@ for shot in job["shots"]:
                 generate(shot, seed).save(path)
                 gen_s = time.time() - t
             ref = shot.get("reference")
-            score = assess(path, shot.get("require", []), ref and str(OUT / ref), heads=shot.get("heads", 1), must=shot.get("must", ()))
+            score = assess(path, shot.get("require", []), ref, heads=shot.get("heads", 1), must=shot.get("must", ()))
             score.update(seed=seed, round=rnd, file=path.name, gen_s=gen_s and round(gen_s, 1))
             rec["rounds"].append(score)
             print(json.dumps(score), flush=True)

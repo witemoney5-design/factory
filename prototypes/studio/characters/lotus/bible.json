@@ -1,0 +1,14 @@
+{
+  "name": "Lotus",
+  "role": "Permanent narrator of FACTORY: keeper of strange stories",
+  "approved": "2026-12-11 by the owner (concept C, Lantern Keeper take 1)",
+  "reference": "reference.png",
+  "reference_sha256": "b44fdbad8a08c2bb9621678f956337e73a88455603f4fd22a8d8b9a7d6cb6f37",
+  "generated_with": { "model": "Animagine XL 4.0 Opt", "license": "CreativeML Open RAIL++-M", "seed": 10477114 },
+  "tags": "1girl, solo, original, adult, black hair, medium hair, long sidelocks, hair over one eye, green streaked hair, green eyes, light smile, long white coat, green coat lining, green trim, black high collar, black pants, black boots, holding lantern, glowing lantern, green light",
+  "negative_extra": "1boy, child, chibi, short coat, red eyes, blonde hair",
+  "personality": "Calm, kind, a little uncanny. Speaks softly, never rushes a scare, smiles at the dark.",
+  "signature": "Her lantern's light follows the story's mood: amber for safety, green for mystery, red for danger.",
+  "palette": ["#17181d", "#1f4d34", "#2f7a4c", "#5fbf7f", "#a9e3b8", "#f7f8fa", "#f7dcc4"],
+  "identity_check": { "method": "CCIP (dghs-imgutils)", "max_distance": 0.178 }
+}

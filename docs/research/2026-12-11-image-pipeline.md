@@ -113,7 +113,7 @@ Planned additions: a vision-language judge for composition and hands (a local Qw
 | One image, 26 steps | about 3.5 min |
 | QA per image (first run downloads models) | see the concept-run log in `prototypes/studio/` |
 
-Concept and environment results are in [section 7](#7-results-narrator-concepts-v3-and-environments).
+Concept, Lotus and environment results are in [section 7](#7-results-narrator-concepts-v3-lotus-environments). Load time with IP-Adapter on a fresh host (weights downloaded) was 371 s; image time varied from 200 s to 560 s on different hosts of the same type.
 
 ## 5. Rights and platform policy
 
@@ -133,9 +133,21 @@ Concept and environment results are in [section 7](#7-results-narrator-concepts-
 | Licence changes or community-licence conditions | Prefer Apache 2.0 and RAIL++ models; record licence per asset |
 | "Mass-produced AI" policy | Original stories, consistent invented characters, owner approval of every episode |
 
-## 7. Results: narrator concepts v3 and environments
+## 7. Results: narrator concepts v3, Lotus, environments
 
-See [the line-up](assets/narrator-v3-lineup.jpg) and the files listed below once the CPU run finishes; scores are in `prototypes/studio/runs/`.
+All images below were made on this CPU with Animagine XL 4.0 Opt, picked or rejected by the QA loop, and viewed by a person. Manifests with every score: `prototypes/studio/runs/`.
+
+| Run | What happened | Status |
+| --- | --- | --- |
+| Narrator concepts v3 (3 designs × 2+ takes) | [Line-up](assets/narrator-v3-lineup.jpg). Aesthetic labels "good" to "best"; no known character recognised in any image. The owner chose take 1 of the Lantern Keeper, seen as a woman, and named her **Lotus** ([reference](assets/lotus-reference.jpg)) | Measured |
+| Gender check | The tagger flagged that several "male" concepts read as female. A `must` list now turns such misses into hard fails and triggers regeneration | Measured |
+| Environments | Haunted hallway and night kitchen plates ([hallway](assets/env-hallway.jpg), [kitchen](assets/env-kitchen.jpg)) scored 0.68 (aesthetic "normal"); the kitchen showed one mug, not two (prompt adherence gap the tagger did not catch) | Measured |
+| Hybrid composite | The two plates animated in Remotion with camera push-ins, lighting-engine flicker, a knock shake, subtitles and synthesised sound: 12 s, 5.2 MB. Code animated and lit the art; it drew nothing | Measured |
+| Identity: CCIP calibration | Distances from Lotus to the other concepts were 0.04–0.17, all under the default 0.178 "same character" threshold, because they share hair colour, eye colour and palette. **CCIP alone cannot tell our designs apart**; it only catches gross drift | Measured |
+| Identity: reference conditioning (IP-Adapter Plus, Apache 2.0) | [Lotus in a new scene](assets/lotus-ipadapter-test.jpg): coat, green accents, lantern and rendering style carried over; hair length and face shape drifted, and the reference's background bled into the scene. QA still passed it (0.955), confirming the identity gate is too lenient | Measured |
+| Identity: close-up portrait (IP-Adapter, scale 0.6) | [Reference vs portrait](assets/lotus-portrait-test.jpg): hair over one eye, green streak, green eye, coat and lantern all held; this framing kept her face closer than the full-body scene did. The reference's rocky background bled through again. QA 0.923, CCIP 0.064; 194 s | Measured |
+
+**Conclusions.** (1) Open anime models give professional-looking key art and backgrounds at no cost beyond compute. (2) Reference conditioning alone is not enough for a locked identity. Lotus needs a character LoRA trained on a curated sheet (T-041), with stricter identity checks: signature-feature tags (hair over one eye, coat, lantern), a CCIP threshold calibrated on her own images (for example 0.05), and a vision-language comparison against the reference (T-044). (3) CPU generation (3.5–9 minutes per image, depending on the host) proves the pipeline but cannot produce episodes. A GPU (T-039) is the next requirement.
 
 ## Sources
 

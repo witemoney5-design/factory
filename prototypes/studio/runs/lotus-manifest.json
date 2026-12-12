@@ -1,0 +1,89 @@
+{
+ "job": "lotus-tests.json",
+ "model": {
+  "file": "models/animagine-xl-4.0-opt.safetensors",
+  "config": "cagliostrolab/animagine-xl-4.0",
+  "name": "Animagine XL 4.0 Opt",
+  "license": "CreativeML Open RAIL++-M"
+ },
+ "shots": [
+  {
+   "id": "lotus-hallway",
+   "rounds": [
+    {
+     "aesthetic": 0.899,
+     "aesthetic_label": "best",
+     "adherence": 1.0,
+     "missing": [],
+     "heads": 1,
+     "hands": 1,
+     "sharpness": 253.9,
+     "known_characters": {},
+     "identity_distance": 0.074,
+     "fails": [],
+     "total": 0.955,
+     "seed": 903705,
+     "round": 0,
+     "file": "lotus-hallway-r0-s903705.png",
+     "gen_s": 557.8
+    }
+   ],
+   "best": {
+    "aesthetic": 0.899,
+    "aesthetic_label": "best",
+    "adherence": 1.0,
+    "missing": [],
+    "heads": 1,
+    "hands": 1,
+    "sharpness": 253.9,
+    "known_characters": {},
+    "identity_distance": 0.074,
+    "fails": [],
+    "total": 0.955,
+    "seed": 903705,
+    "round": 0,
+    "file": "lotus-hallway-r0-s903705.png",
+    "gen_s": 557.8
+   }
+  },
+  {
+   "id": "lotus-portrait",
+   "rounds": [
+    {
+     "aesthetic": 0.828,
+     "aesthetic_label": "great",
+     "adherence": 1.0,
+     "missing": [],
+     "heads": 1,
+     "hands": 0,
+     "sharpness": 283.9,
+     "known_characters": {},
+     "identity_distance": 0.064,
+     "fails": [],
+     "total": 0.923,
+     "seed": 12272264,
+     "round": 0,
+     "file": "lotus-portrait-r0-s12272264.png",
+     "gen_s": 194.2
+    }
+   ],
+   "best": {
+    "aesthetic": 0.828,
+    "aesthetic_label": "great",
+    "adherence": 1.0,
+    "missing": [],
+    "heads": 1,
+    "hands": 0,
+    "sharpness": 283.9,
+    "known_characters": {},
+    "identity_distance": 0.064,
+    "fails": [],
+    "total": 0.923,
+    "seed": 12272264,
+    "round": 0,
+    "file": "lotus-portrait-r0-s12272264.png",
+    "gen_s": 194.2
+   }
+  }
+ ]
+}

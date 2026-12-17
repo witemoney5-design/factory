@@ -1,0 +1,47 @@
+# FACTORY engine contract (T-051 to T-057)
+
+Every subsystem built in the 2026-12-17 expansion follows this contract, so parts built in parallel fit together.
+
+## Language and dependencies
+
+- **Python 3.11+, standard library only** for the engine, registry, growth, business and ops code (sqlite3, http.server, concurrent.futures, subprocess, hashlib, json, unittest). No pip installs for core code. Model work keeps using the existing venv at `/home/user/studio/.venv` through subprocess calls.
+- This changes the earlier decision "TypeScript on Node 22" in ARCHITECTURE.md: the working pipeline (gen.py, compile.py, analytics.py) is Python, and Remotion stays Node, called as a subprocess.
+- Run from the repo root with `python3 -m ...`; the repo root is the import root (`from pipelines import common`).
+
+## Shared module: `pipelines/common.py` (owned by the main session; do not edit, ask instead)
+
+- `HOME` (env `FACTORY_HOME`, default `~/.factory`): runtime state, never committed.
+- `db()`: one SQLite file, WAL mode. **Each subsystem prefixes its tables**: `eng_` engine, `reg_` registry, `rnd_` render, `grw_` growth and distribution, `biz_` business and reporting, `ops_` operations, memory and dashboard. Create tables with `CREATE TABLE IF NOT EXISTS` in an `init_db()` function in your own package.
+- `log(component, event, **fields)`: JSON lines in `HOME/logs/<component>.jsonl`.
+- `settings()` / `update_settings(changes, actor=)`: owner controls. `public_publishing_approved` and `budget_usd_monthly` change only with `actor="owner"`. Software never raises them.
+- `stopped()`: emergency stop. Check it before starting any new task.
+- `spend_allowed(usd, purpose)`: hard budget gate, $0 by default. Every paid call asks first. The ledger table is `ops_spend(ts, usd, purpose, provider)`, owned by ops.
+- `metric(value, source)`: every number for the owner carries its source: `measured`, `verified`, `estimate` or `unavailable`.
+
+## Engine handler interface (owned by T-052)
+
+A task kind is a plain function registered in `pipelines/<subsystem>/handlers.py`:
+
+```python
+from pipelines.engine import handler
+
+@handler("render.scene", pool="render", cpu=2, ram_gb=3, heavy=False, timeout_s=1800, retries=2)
+def render_scene(params: dict, ctx) -> dict:   # returns the outputs (JSON-serialisable), raises on failure
+    ctx.heartbeat(progress=0.5)                 # long tasks call this at least every 60 s
+    return {"file": "..."}
+```
+
+- `heavy=True` means the task holds `common.HEAVY_LOCK` (`flock`) while it runs: diffusion and any model over 2 GB RAM. Only one heavy task runs at a time on this 15 GB machine.
+- `ctx`: `task_id`, `workdir` (a Path), `log(event, **f)`, `heartbeat(progress=None)`, `cache` (content-addressed get/put by key) and `params_hash`.
+- The engine discovers handlers by importing `pipelines.*.handlers`. Until T-052 lands, subsystems keep their logic in plain functions and keep `handlers.py` as a thin wrapper.
+
+## Status interface (read by the dashboard, T-055)
+
+Each subsystem exposes `pipelines/<subsystem>/status.py: status() -> dict`. The function is cheap, makes no network calls and wraps every number with `common.metric`. The dashboard imports these lazily and shows "unavailable" when one fails.
+
+## Rules every subsystem inherits
+
+- No spending (`spend_allowed`), no public publishing (`public_publishing_approved`), no external posting, no account creation.
+- Never fabricate data: analytics, revenue, views and competitor numbers come from an authorised API or a cited public page, or are `unavailable`.
+- Tests: `tests/test_<subsystem>_*.py`, stdlib `unittest`, each test under 30 s. Tests use a temporary `FACTORY_HOME` and never touch `~/.factory`. Run with `python3 -m unittest discover -s tests -t .`.
+- Secrets never go in Git: tokens live in `HOME/secrets/` (mode 600) or in environment variables.

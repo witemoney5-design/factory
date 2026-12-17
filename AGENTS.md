@@ -4,7 +4,7 @@ This file is the single source of instructions for every AI assistant working on
 
 ## 1. Current phase
 
-**Research only. Do not write application code.** Research prototypes, benchmarks and documentation are allowed. Application development starts only when the owner approves Phase 0 and records it in [TASKS.md](TASKS.md) under "Owner decisions".
+**Building the engine (owner instruction, 2026-12-17).** On 2026-12-17 the owner asked for the skill system, the multi-agent production engine, the growth and distribution engine and the autonomous business mode to be implemented ("Implement actual functionality, not just documentation"). Application code is therefore allowed. The hard rules below still apply in full: no spending, no public publishing, no accounts and no Oracle signup until the owner approves each (T-011 to T-018 stay open). The shared contract for the new code is [pipelines/CONTRACT.md](pipelines/CONTRACT.md).
 
 ## 2. Hard rules
 

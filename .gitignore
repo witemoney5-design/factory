@@ -1,2 +1,4 @@
 prototypes/storyteller/build/
 prototypes/storyteller/analytics.db
+__pycache__/
+*.pyc

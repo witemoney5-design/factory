@@ -1,0 +1,23 @@
+{
+  "model": { "file": "models/animagine-xl-4.0-opt.safetensors", "config": "cagliostrolab/animagine-xl-4.0", "name": "Animagine XL 4.0 Opt", "license": "CreativeML Open RAIL++-M" },
+  "defaults": {
+    "quality": "masterpiece, high score, great score, absurdres",
+    "negative": "lowres, text, error, cropped, worst quality, low quality, low score, bad score, average score, signature, watermark, username, blurry, 1girl, 1boy, people, sun, daylight, blue sky, moon, stars",
+    "width": 768, "height": 1344, "steps": 26, "cfg": 5, "candidates": 1, "max_rounds": 1, "pass": 0.5
+  },
+  "shots": [
+    { "id": "p-street", "prompt": "scenery, no humans, night, narrow cobblestone street, row of street lamps on both sides, lamppost, lit windows, old european town houses, one-point perspective, vanishing point, wet cobblestones, reflection, light fog, warm lamplight, pitch black sky, dark fantasy, cinematic lighting",
+      "require": ["scenery", "no humans", "street", "lamppost"], "heads": 0 },
+    { "id": "p-establish", "prompt": "scenery, no humans, from above, vast old city at night, pitch black sky, countless tiny street lamps, lit windows, narrow winding streets, gothic towers, rooftops, chimneys, fog between buildings, warm lights in darkness, dark fantasy, cinematic, wide shot",
+      "require": ["scenery", "no humans", "city", "night"], "heads": 0 },
+    { "id": "p-gate", "prompt": "scenery, no humans, huge stone archway, city gate, looking through the arch into a narrow street, street lamps, cobblestone road, night, pitch black sky, fog, old town, warm lamplight, one-point perspective, dark fantasy, cinematic lighting",
+      "require": ["scenery", "no humans", "arch", "night"], "heads": 0 },
+    { "id": "p-painting", "prompt": "traditional media, painting, fresco, sunrise over green hills, rising sun, golden sun rays, morning sky, orange and gold, clouds, old painting, cracked paint, faded, weathered, craquelure, gold leaf, no humans, scenery",
+      "require": ["no humans", "sun", "sunrise"], "heads": 0 },
+    { "id": "p-hall", "prompt": "scenery, no humans, indoors, ruined ancient hall, large blank stone wall at the end, empty wall, stone pillars, arches, dust, cobwebs, rubble on floor, dark, single warm light, night, dark fantasy, cinematic lighting",
+      "require": ["scenery", "no humans", "indoors", "pillar"], "heads": 0 },
+    { "id": "p-buried", "prompt": "scenery, no humans, underground, giant glowing sphere buried in the earth beneath a city, golden light, light shining up through cracks, roots, rusted chains wrapped around the glowing sphere, ruins, dark cavern, epic scale, cinematic lighting, dark fantasy",
+      "negative": "lowres, text, error, cropped, worst quality, low quality, low score, bad score, average score, signature, watermark, username, blurry, 1girl, 1boy, people, blue sky, daylight, moon",
+      "require": ["scenery", "no humans", "glowing"], "heads": 0 }
+  ]
+}

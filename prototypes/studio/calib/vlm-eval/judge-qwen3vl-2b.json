@@ -1,0 +1,4261 @@
+{
+ "_meta": {
+  "model": "Qwen/Qwen3-VL-2B-Instruct",
+  "max_pixels": 393216,
+  "dtype": "bfloat16",
+  "threads": 4,
+  "questions": {
+   "multiple_people": {
+    "q": "Is there more than one person or more than one face in this image, including partial, faded or background figures? Answer yes or no.",
+    "options_good_bad": [
+     "no",
+     "yes"
+    ],
+    "role": "reject",
+    "region": "full"
+   },
+   "hair_ornament": {
+    "q": "Is there a hair clip, hairpin, hair band or any other hair ornament or accessory in her hair? Answer yes or no.",
+    "options_good_bad": [
+     "no",
+     "yes"
+    ],
+    "role": "reject",
+    "region": "full"
+   },
+   "hair_ornament_head": {
+    "q": "Is there a hair clip, hairpin, hair band or any other hair ornament or accessory in her hair? Answer yes or no.",
+    "options_good_bad": [
+     "no",
+     "yes"
+    ],
+    "role": "info",
+    "region": "head"
+   },
+   "both_eyes": {
+    "q": "Look at her face. Is one of her eyes hidden behind her hair, or are both of her eyes visible? Answer 'one' or 'both'.",
+    "options_good_bad": [
+     "one",
+     "both"
+    ],
+    "role": "info",
+    "region": "full"
+   },
+   "one_eye_hidden_head": {
+    "q": "Is one of her eyes covered by her hair? Answer yes or no.",
+    "options_good_bad": [
+     "yes",
+     "no"
+    ],
+    "role": "info",
+    "region": "head"
+   },
+   "eye_count_head": {
+    "q": "How many of her eyes can you see? Answer 1 or 2.",
+    "options_good_bad": [
+     "1",
+     "2"
+    ],
+    "role": "info",
+    "region": "head"
+   },
+   "face_cut_off": {
+    "q": "Is her face partly cut off by the edge of the image, so that her eyes or mouth are outside the picture? Answer yes or no.",
+    "options_good_bad": [
+     "no",
+     "yes"
+    ],
+    "role": "info",
+    "region": "full"
+   },
+   "eyes_in_frame": {
+    "q": "Can you see at least one of her eyes in this picture? Answer yes or no.",
+    "options_good_bad": [
+     "yes",
+     "no"
+    ],
+    "role": "review",
+    "region": "full"
+   },
+   "hands_malformed": {
+    "q": "Are any of the visible hands malformed, for example with extra fingers, missing fingers, fused fingers or twisted shapes? Answer yes or no.",
+    "options_good_bad": [
+     "no",
+     "yes"
+    ],
+    "role": "info",
+    "region": "full"
+   },
+   "coat_white_green": {
+    "q": "Is she wearing a white coat with green trim? Answer yes or no.",
+    "options_good_bad": [
+     "yes",
+     "no"
+    ],
+    "role": "review",
+    "region": "full"
+   },
+   "green_streak": {
+    "q": "Does her black hair have a green streak? Answer yes or no.",
+    "options_good_bad": [
+     "yes",
+     "no"
+    ],
+    "role": "info",
+    "region": "full"
+   },
+   "streak_colour_head": {
+    "q": "Her black hair has one streak of a lighter colour. Is that streak green or white? Answer green or white.",
+    "options_good_bad": [
+     "green",
+     "white"
+    ],
+    "role": "info",
+    "region": "head"
+   }
+  },
+  "thresholds": {
+   "reject": 0.8,
+   "review": 0.5
+  },
+  "runs": [
+   {
+    "load_s": 6.8,
+    "rss_after_load_gb": 0.52,
+    "peak_rss_gb": 5.14,
+    "images": 47
+   },
+   {
+    "load_s": 2.9,
+    "rss_after_load_gb": 0.52,
+    "peak_rss_gb": 5.69,
+    "images": 47
+   }
+  ]
+ },
+ "images": {
+  "out/model-sheet/sheet--face-closeup-r0-s305115.png": {
+   "size": [
+    608,
+    608
+   ],
+   "head_box": [
+    96,
+    0,
+    1024,
+    940
+   ],
+   "answers": {
+    "multiple_people": {
+     "p_defect": 1.0,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "hair_ornament": {
+     "p_defect": 0.076,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "both_eyes": {
+     "p_defect": 0.6792,
+     "answer": "both",
+     "option_mass": 1.0
+    },
+    "face_cut_off": {
+     "p_defect": 0.3828,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hands_malformed": {
+     "p_defect": 0.0,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "coat_white_green": {
+     "p_defect": 0.0,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "green_streak": {
+     "p_defect": 0.0,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "hair_ornament_head": {
+     "p_defect": 0.0965,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "one_eye_hidden_head": {
+     "p_defect": 0.1682,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "eye_count_head": {
+     "p_defect": 0.9954,
+     "answer": "2",
+     "option_mass": 0.733
+    },
+    "eyes_in_frame": {
+     "p_defect": 0.003,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "streak_colour_head": {
+     "p_defect": 0.0017,
+     "answer": "green",
+     "option_mass": 0.984
+    }
+   },
+   "seconds": 9.59,
+   "timed_runs": [
+    {
+     "questions": 7,
+     "seconds": 17.43
+    },
+    {
+     "questions": 5,
+     "seconds": 9.59
+    }
+   ],
+   "verdict": "reject",
+   "reasons": [
+    "multiple_people p=1.00"
+   ]
+  },
+  "out/model-sheet/sheet--face-closeup-r1-s305215.png": {
+   "size": [
+    608,
+    608
+   ],
+   "head_box": [
+    300,
+    0,
+    1024,
+    835
+   ],
+   "answers": {
+    "multiple_people": {
+     "p_defect": 0.9998,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "hair_ornament": {
+     "p_defect": 0.1834,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "both_eyes": {
+     "p_defect": 0.7773,
+     "answer": "both",
+     "option_mass": 1.0
+    },
+    "face_cut_off": {
+     "p_defect": 0.3633,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hands_malformed": {
+     "p_defect": 0.0,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "coat_white_green": {
+     "p_defect": 0.0,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "green_streak": {
+     "p_defect": 0.0,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "hair_ornament_head": {
+     "p_defect": 0.381,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "one_eye_hidden_head": {
+     "p_defect": 0.7646,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "eye_count_head": {
+     "p_defect": 0.9859,
+     "answer": "2",
+     "option_mass": 0.972
+    },
+    "eyes_in_frame": {
+     "p_defect": 0.0004,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "streak_colour_head": {
+     "p_defect": 0.0046,
+     "answer": "green",
+     "option_mass": 0.973
+    }
+   },
+   "seconds": 5.71,
+   "timed_runs": [
+    {
+     "questions": 7,
+     "seconds": 11.9
+    },
+    {
+     "questions": 5,
+     "seconds": 5.71
+    }
+   ],
+   "verdict": "reject",
+   "reasons": [
+    "multiple_people p=1.00"
+   ]
+  },
+  "out/model-sheet/sheet--face-closeup-r2-s305315.png": {
+   "size": [
+    608,
+    608
+   ],
+   "head_box": [
+    254,
+    0,
+    1024,
+    726
+   ],
+   "answers": {
+    "multiple_people": {
+     "p_defect": 1.0,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "hair_ornament": {
+     "p_defect": 0.0003,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "both_eyes": {
+     "p_defect": 0.7311,
+     "answer": "both",
+     "option_mass": 1.0
+    },
+    "face_cut_off": {
+     "p_defect": 0.2422,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hands_malformed": {
+     "p_defect": 0.0,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "coat_white_green": {
+     "p_defect": 0.0,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "green_streak": {
+     "p_defect": 0.0003,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "hair_ornament_head": {
+     "p_defect": 0.0052,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "one_eye_hidden_head": {
+     "p_defect": 0.6657,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "eye_count_head": {
+     "p_defect": 0.989,
+     "answer": "2",
+     "option_mass": 0.934
+    },
+    "eyes_in_frame": {
+     "p_defect": 0.0008,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "streak_colour_head": {
+     "p_defect": 0.0003,
+     "answer": "green",
+     "option_mass": 0.995
+    }
+   },
+   "seconds": 5.91,
+   "timed_runs": [
+    {
+     "questions": 7,
+     "seconds": 29.67
+    },
+    {
+     "questions": 5,
+     "seconds": 5.91
+    }
+   ],
+   "verdict": "reject",
+   "reasons": [
+    "multiple_people p=1.00"
+   ]
+  },
+  "out/model-sheet/sheet--face-closeup-sad-r0-s4555430.png": {
+   "size": [
+    608,
+    608
+   ],
+   "head_box": [
+    28,
+    0,
+    1024,
+    550
+   ],
+   "answers": {
+    "multiple_people": {
+     "p_defect": 0.0001,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hair_ornament": {
+     "p_defect": 0.0376,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "both_eyes": {
+     "p_defect": 0.3487,
+     "answer": "one",
+     "option_mass": 1.0
+    },
+    "face_cut_off": {
+     "p_defect": 0.2849,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hands_malformed": {
+     "p_defect": 0.0,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "coat_white_green": {
+     "p_defect": 0.0,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "green_streak": {
+     "p_defect": 0.0,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "hair_ornament_head": {
+     "p_defect": 0.0856,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "one_eye_hidden_head": {
+     "p_defect": 0.0627,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "eye_count_head": {
+     "p_defect": 0.8808,
+     "answer": "2",
+     "option_mass": 0.962
+    },
+    "eyes_in_frame": {
+     "p_defect": 0.0066,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "streak_colour_head": {
+     "p_defect": 0.0002,
+     "answer": "green",
+     "option_mass": 0.996
+    }
+   },
+   "seconds": 5.59,
+   "timed_runs": [
+    {
+     "questions": 7,
+     "seconds": 12.89
+    },
+    {
+     "questions": 5,
+     "seconds": 5.59
+    }
+   ],
+   "verdict": "pass",
+   "reasons": []
+  },
+  "out/model-sheet/sheet--face-closeup-sad-r1-s4555530.png": {
+   "size": [
+    608,
+    608
+   ],
+   "head_box": [
+    0,
+    0,
+    1024,
+    777
+   ],
+   "answers": {
+    "multiple_people": {
+     "p_defect": 0.0,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hair_ornament": {
+     "p_defect": 0.781,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "both_eyes": {
+     "p_defect": 0.269,
+     "answer": "one",
+     "option_mass": 1.0
+    },
+    "face_cut_off": {
+     "p_defect": 0.1527,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hands_malformed": {
+     "p_defect": 0.0,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "coat_white_green": {
+     "p_defect": 0.0,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "green_streak": {
+     "p_defect": 0.004,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "hair_ornament_head": {
+     "p_defect": 0.566,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "one_eye_hidden_head": {
+     "p_defect": 0.0346,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "eye_count_head": {
+     "p_defect": 0.9399,
+     "answer": "2",
+     "option_mass": 0.88
+    },
+    "eyes_in_frame": {
+     "p_defect": 0.0462,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "streak_colour_head": {
+     "p_defect": 0.0006,
+     "answer": "green",
+     "option_mass": 0.996
+    }
+   },
+   "seconds": 5.64,
+   "timed_runs": [
+    {
+     "questions": 7,
+     "seconds": 27.19
+    },
+    {
+     "questions": 5,
+     "seconds": 5.64
+    }
+   ],
+   "verdict": "review",
+   "reasons": [
+    "hair_ornament p=0.78"
+   ]
+  },
+  "out/model-sheet/sheet--face-closeup-sad-r2-s4555630.png": {
+   "size": [
+    608,
+    608
+   ],
+   "head_box": [
+    0,
+    0,
+    1024,
+    264
+   ],
+   "answers": {
+    "multiple_people": {
+     "p_defect": 0.0001,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hair_ornament": {
+     "p_defect": 0.0032,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "both_eyes": {
+     "p_defect": 0.4379,
+     "answer": "one",
+     "option_mass": 1.0
+    },
+    "face_cut_off": {
+     "p_defect": 0.0643,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hands_malformed": {
+     "p_defect": 0.0,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "coat_white_green": {
+     "p_defect": 0.0,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "green_streak": {
+     "p_defect": 0.0176,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "hair_ornament_head": {
+     "p_defect": 0.0765,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "one_eye_hidden_head": {
+     "p_defect": 0.1067,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "eye_count_head": {
+     "p_defect": 0.3775,
+     "answer": "1",
+     "option_mass": 0.933
+    },
+    "eyes_in_frame": {
+     "p_defect": 0.9914,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "streak_colour_head": {
+     "p_defect": 0.0046,
+     "answer": "green",
+     "option_mass": 0.987
+    }
+   },
+   "seconds": 5.81,
+   "timed_runs": [
+    {
+     "questions": 7,
+     "seconds": 12.53
+    },
+    {
+     "questions": 5,
+     "seconds": 5.81
+    }
+   ],
+   "verdict": "review",
+   "reasons": [
+    "eyes_in_frame p=0.99 (soft)"
+   ]
+  },
+  "out/model-sheet/sheet--front-full-grey-r0-s8497456.png": {
+   "size": [
+    512,
+    736
+   ],
+   "head_box": [
+    239,
+    0,
+    585,
+    303
+   ],
+   "answers": {
+    "multiple_people": {
+     "p_defect": 0.0001,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hair_ornament": {
+     "p_defect": 0.2033,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "both_eyes": {
+     "p_defect": 0.321,
+     "answer": "one",
+     "option_mass": 1.0
+    },
+    "face_cut_off": {
+     "p_defect": 0.1117,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hands_malformed": {
+     "p_defect": 0.0,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "coat_white_green": {
+     "p_defect": 0.0,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "green_streak": {
+     "p_defect": 0.0,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "hair_ornament_head": {
+     "p_defect": 0.0041,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "one_eye_hidden_head": {
+     "p_defect": 0.0953,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "eye_count_head": {
+     "p_defect": 0.982,
+     "answer": "2",
+     "option_mass": 0.95
+    },
+    "eyes_in_frame": {
+     "p_defect": 0.0327,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "streak_colour_head": {
+     "p_defect": 0.0015,
+     "answer": "green",
+     "option_mass": 0.975
+    }
+   },
+   "seconds": 4.53,
+   "timed_runs": [
+    {
+     "questions": 7,
+     "seconds": 14.63
+    },
+    {
+     "questions": 5,
+     "seconds": 4.53
+    }
+   ],
+   "verdict": "pass",
+   "reasons": []
+  },
+  "out/model-sheet/sheet--front-full-r0-s12339405.png": {
+   "size": [
+    512,
+    736
+   ],
+   "head_box": [
+    295,
+    0,
+    622,
+    333
+   ],
+   "answers": {
+    "multiple_people": {
+     "p_defect": 0.0001,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hair_ornament": {
+     "p_defect": 0.0233,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "both_eyes": {
+     "p_defect": 0.7058,
+     "answer": "both",
+     "option_mass": 1.0
+    },
+    "face_cut_off": {
+     "p_defect": 0.0997,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hands_malformed": {
+     "p_defect": 0.0,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "coat_white_green": {
+     "p_defect": 0.0,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "green_streak": {
+     "p_defect": 0.0029,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "hair_ornament_head": {
+     "p_defect": 0.0069,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "one_eye_hidden_head": {
+     "p_defect": 0.0411,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "eye_count_head": {
+     "p_defect": 0.9526,
+     "answer": "2",
+     "option_mass": 0.899
+    },
+    "eyes_in_frame": {
+     "p_defect": 0.0046,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "streak_colour_head": {
+     "p_defect": 0.0125,
+     "answer": "green",
+     "option_mass": 0.984
+    }
+   },
+   "seconds": 4.32,
+   "timed_runs": [
+    {
+     "questions": 7,
+     "seconds": 12.98
+    },
+    {
+     "questions": 5,
+     "seconds": 4.32
+    }
+   ],
+   "verdict": "pass",
+   "reasons": []
+  },
+  "out/model-sheet/sheet--front-full-r1-s12339505.png": {
+   "size": [
+    512,
+    736
+   ],
+   "head_box": [
+    274,
+    0,
+    631,
+    330
+   ],
+   "answers": {
+    "multiple_people": {
+     "p_defect": 0.0013,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hair_ornament": {
+     "p_defect": 0.3507,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "both_eyes": {
+     "p_defect": 0.5928,
+     "answer": "both",
+     "option_mass": 1.0
+    },
+    "face_cut_off": {
+     "p_defect": 0.1481,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hands_malformed": {
+     "p_defect": 0.0,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "coat_white_green": {
+     "p_defect": 0.0,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "green_streak": {
+     "p_defect": 0.0,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "hair_ornament_head": {
+     "p_defect": 0.603,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "one_eye_hidden_head": {
+     "p_defect": 0.1589,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "eye_count_head": {
+     "p_defect": 0.9859,
+     "answer": "2",
+     "option_mass": 0.959
+    },
+    "eyes_in_frame": {
+     "p_defect": 0.0327,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "streak_colour_head": {
+     "p_defect": 0.0009,
+     "answer": "green",
+     "option_mass": 0.971
+    }
+   },
+   "seconds": 4.79,
+   "timed_runs": [
+    {
+     "questions": 7,
+     "seconds": 12.49
+    },
+    {
+     "questions": 5,
+     "seconds": 4.79
+    }
+   ],
+   "verdict": "pass",
+   "reasons": []
+  },
+  "out/model-sheet/sheet--kneel-full-r0-s14491196.png": {
+   "size": [
+    512,
+    736
+   ],
+   "head_box": [
+    204,
+    0,
+    652,
+    396
+   ],
+   "answers": {
+    "multiple_people": {
+     "p_defect": 0.0001,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hair_ornament": {
+     "p_defect": 0.4721,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "both_eyes": {
+     "p_defect": 0.8176,
+     "answer": "both",
+     "option_mass": 1.0
+    },
+    "face_cut_off": {
+     "p_defect": 0.1146,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hands_malformed": {
+     "p_defect": 0.0,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "coat_white_green": {
+     "p_defect": 0.0,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "green_streak": {
+     "p_defect": 0.0002,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "hair_ornament_head": {
+     "p_defect": 0.3263,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "one_eye_hidden_head": {
+     "p_defect": 0.6792,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "eye_count_head": {
+     "p_defect": 0.9627,
+     "answer": "2",
+     "option_mass": 0.962
+    },
+    "eyes_in_frame": {
+     "p_defect": 0.0327,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "streak_colour_head": {
+     "p_defect": 0.0086,
+     "answer": "green",
+     "option_mass": 0.984
+    }
+   },
+   "seconds": 5.38,
+   "timed_runs": [
+    {
+     "questions": 7,
+     "seconds": 14.02
+    },
+    {
+     "questions": 5,
+     "seconds": 5.38
+    }
+   ],
+   "verdict": "pass",
+   "reasons": []
+  },
+  "out/model-sheet/sheet--listen-cowboy-r0-s7916053.png": {
+   "size": [
+    512,
+    736
+   ],
+   "head_box": [
+    122,
+    0,
+    781,
+    295
+   ],
+   "answers": {
+    "multiple_people": {
+     "p_defect": 0.0008,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hair_ornament": {
+     "p_defect": 0.9331,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "both_eyes": {
+     "p_defect": 0.6225,
+     "answer": "both",
+     "option_mass": 1.0
+    },
+    "face_cut_off": {
+     "p_defect": 0.1475,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hands_malformed": {
+     "p_defect": 0.0,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "coat_white_green": {
+     "p_defect": 0.0,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "green_streak": {
+     "p_defect": 0.0002,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "hair_ornament_head": {
+     "p_defect": 0.9068,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "one_eye_hidden_head": {
+     "p_defect": 0.311,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "eye_count_head": {
+     "p_defect": 0.9859,
+     "answer": "2",
+     "option_mass": 0.966
+    },
+    "eyes_in_frame": {
+     "p_defect": 0.0064,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "streak_colour_head": {
+     "p_defect": 0.0,
+     "answer": "green",
+     "option_mass": 0.998
+    }
+   },
+   "seconds": 5.74,
+   "timed_runs": [
+    {
+     "questions": 7,
+     "seconds": 11.98
+    },
+    {
+     "questions": 5,
+     "seconds": 5.74
+    }
+   ],
+   "verdict": "reject",
+   "reasons": [
+    "hair_ornament p=0.93"
+   ]
+  },
+  "out/model-sheet/sheet--listen-cowboy-r1-s7916153.png": {
+   "size": [
+    512,
+    736
+   ],
+   "head_box": [
+    78,
+    0,
+    698,
+    459
+   ],
+   "answers": {
+    "multiple_people": {
+     "p_defect": 0.0002,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hair_ornament": {
+     "p_defect": 0.2953,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "both_eyes": {
+     "p_defect": 0.5001,
+     "answer": "both",
+     "option_mass": 1.0
+    },
+    "face_cut_off": {
+     "p_defect": 0.1431,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hands_malformed": {
+     "p_defect": 0.0,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "coat_white_green": {
+     "p_defect": 0.0,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "green_streak": {
+     "p_defect": 0.0023,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "hair_ornament_head": {
+     "p_defect": 0.4394,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "one_eye_hidden_head": {
+     "p_defect": 0.0342,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "eye_count_head": {
+     "p_defect": 0.977,
+     "answer": "2",
+     "option_mass": 0.907
+    },
+    "eyes_in_frame": {
+     "p_defect": 0.0281,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "streak_colour_head": {
+     "p_defect": 0.0036,
+     "answer": "green",
+     "option_mass": 0.994
+    }
+   },
+   "seconds": 5.7,
+   "timed_runs": [
+    {
+     "questions": 7,
+     "seconds": 14.46
+    },
+    {
+     "questions": 5,
+     "seconds": 5.7
+    }
+   ],
+   "verdict": "pass",
+   "reasons": []
+  },
+  "out/model-sheet/sheet--listen-cowboy-r2-s7916253.png": {
+   "size": [
+    512,
+    736
+   ],
+   "head_box": [
+    99,
+    0,
+    694,
+    469
+   ],
+   "answers": {
+    "multiple_people": {
+     "p_defect": 0.0003,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hair_ornament": {
+     "p_defect": 0.0111,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "both_eyes": {
+     "p_defect": 0.5623,
+     "answer": "both",
+     "option_mass": 1.0
+    },
+    "face_cut_off": {
+     "p_defect": 0.0914,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hands_malformed": {
+     "p_defect": 0.0,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "coat_white_green": {
+     "p_defect": 0.0,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "green_streak": {
+     "p_defect": 0.0,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "hair_ornament_head": {
+     "p_defect": 0.0086,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "one_eye_hidden_head": {
+     "p_defect": 0.232,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "eye_count_head": {
+     "p_defect": 0.9876,
+     "answer": "2",
+     "option_mass": 0.957
+    },
+    "eyes_in_frame": {
+     "p_defect": 0.0445,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "streak_colour_head": {
+     "p_defect": 0.0003,
+     "answer": "green",
+     "option_mass": 0.992
+    }
+   },
+   "seconds": 5.83,
+   "timed_runs": [
+    {
+     "questions": 7,
+     "seconds": 14.4
+    },
+    {
+     "questions": 5,
+     "seconds": 5.83
+    }
+   ],
+   "verdict": "pass",
+   "reasons": []
+  },
+  "out/model-sheet/sheet--offer-cowboy-r0-s15192018.png": {
+   "size": [
+    512,
+    736
+   ],
+   "head_box": [
+    155,
+    0,
+    773,
+    380
+   ],
+   "answers": {
+    "multiple_people": {
+     "p_defect": 0.0003,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hair_ornament": {
+     "p_defect": 0.0007,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "both_eyes": {
+     "p_defect": 0.7058,
+     "answer": "both",
+     "option_mass": 1.0
+    },
+    "face_cut_off": {
+     "p_defect": 0.1298,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hands_malformed": {
+     "p_defect": 0.0,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "coat_white_green": {
+     "p_defect": 0.0,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "green_streak": {
+     "p_defect": 0.0,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "hair_ornament_head": {
+     "p_defect": 0.0001,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "one_eye_hidden_head": {
+     "p_defect": 0.1443,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "eye_count_head": {
+     "p_defect": 0.9047,
+     "answer": "2",
+     "option_mass": 0.927
+    },
+    "eyes_in_frame": {
+     "p_defect": 0.0095,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "streak_colour_head": {
+     "p_defect": 0.0002,
+     "answer": "green",
+     "option_mass": 0.996
+    }
+   },
+   "seconds": 5.51,
+   "timed_runs": [
+    {
+     "questions": 7,
+     "seconds": 21.6
+    },
+    {
+     "questions": 5,
+     "seconds": 5.51
+    }
+   ],
+   "verdict": "pass",
+   "reasons": []
+  },
+  "out/model-sheet/sheet--offer-cowboy-r1-s15192118.png": {
+   "size": [
+    512,
+    736
+   ],
+   "head_box": [
+    101,
+    0,
+    763,
+    461
+   ],
+   "answers": {
+    "multiple_people": {
+     "p_defect": 0.0041,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hair_ornament": {
+     "p_defect": 0.1662,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "both_eyes": {
+     "p_defect": 0.7311,
+     "answer": "both",
+     "option_mass": 1.0
+    },
+    "face_cut_off": {
+     "p_defect": 0.0985,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hands_malformed": {
+     "p_defect": 0.0,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "coat_white_green": {
+     "p_defect": 0.0,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "green_streak": {
+     "p_defect": 0.0001,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "hair_ornament_head": {
+     "p_defect": 0.9628,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "one_eye_hidden_head": {
+     "p_defect": 0.0211,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "eye_count_head": {
+     "p_defect": 0.9876,
+     "answer": "2",
+     "option_mass": 0.912
+    },
+    "eyes_in_frame": {
+     "p_defect": 0.0175,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "streak_colour_head": {
+     "p_defect": 0.0001,
+     "answer": "green",
+     "option_mass": 0.997
+    }
+   },
+   "seconds": 5.81,
+   "timed_runs": [
+    {
+     "questions": 7,
+     "seconds": 10.94
+    },
+    {
+     "questions": 5,
+     "seconds": 5.81
+    }
+   ],
+   "verdict": "pass",
+   "reasons": []
+  },
+  "out/model-sheet/sheet--offer-cowboy-r2-s15192218.png": {
+   "size": [
+    512,
+    736
+   ],
+   "head_box": [
+    201,
+    0,
+    727,
+    421
+   ],
+   "answers": {
+    "multiple_people": {
+     "p_defect": 0.0267,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hair_ornament": {
+     "p_defect": 0.0538,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "both_eyes": {
+     "p_defect": 0.5001,
+     "answer": "both",
+     "option_mass": 1.0
+    },
+    "face_cut_off": {
+     "p_defect": 0.1372,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hands_malformed": {
+     "p_defect": 0.0,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "coat_white_green": {
+     "p_defect": 0.0,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "green_streak": {
+     "p_defect": 0.0,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "hair_ornament_head": {
+     "p_defect": 0.5412,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "one_eye_hidden_head": {
+     "p_defect": 0.148,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "eye_count_head": {
+     "p_defect": 0.9707,
+     "answer": "2",
+     "option_mass": 0.903
+    },
+    "eyes_in_frame": {
+     "p_defect": 0.0569,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "streak_colour_head": {
+     "p_defect": 0.0001,
+     "answer": "green",
+     "option_mass": 0.995
+    }
+   },
+   "seconds": 5.75,
+   "timed_runs": [
+    {
+     "questions": 7,
+     "seconds": 12.49
+    },
+    {
+     "questions": 5,
+     "seconds": 5.75
+    }
+   ],
+   "verdict": "pass",
+   "reasons": []
+  },
+  "out/model-sheet/sheet--portrait-from-above-r0-s6914348.png": {
+   "size": [
+    512,
+    736
+   ],
+   "head_box": [
+    0,
+    0,
+    832,
+    446
+   ],
+   "answers": {
+    "multiple_people": {
+     "p_defect": 0.0049,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hair_ornament": {
+     "p_defect": 0.0067,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "both_eyes": {
+     "p_defect": 0.7058,
+     "answer": "both",
+     "option_mass": 1.0
+    },
+    "face_cut_off": {
+     "p_defect": 0.2686,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hands_malformed": {
+     "p_defect": 0.0,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "coat_white_green": {
+     "p_defect": 0.0,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "green_streak": {
+     "p_defect": 0.0,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "hair_ornament_head": {
+     "p_defect": 0.0052,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "one_eye_hidden_head": {
+     "p_defect": 0.886,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "eye_count_head": {
+     "p_defect": 0.9241,
+     "answer": "2",
+     "option_mass": 0.936
+    },
+    "eyes_in_frame": {
+     "p_defect": 0.0122,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "streak_colour_head": {
+     "p_defect": 0.0013,
+     "answer": "green",
+     "option_mass": 0.994
+    }
+   },
+   "seconds": 5.64,
+   "timed_runs": [
+    {
+     "questions": 7,
+     "seconds": 11.29
+    },
+    {
+     "questions": 5,
+     "seconds": 5.64
+    }
+   ],
+   "verdict": "pass",
+   "reasons": []
+  },
+  "out/model-sheet/sheet--portrait-from-above-r1-s6914448.png": {
+   "size": [
+    512,
+    736
+   ],
+   "head_box": [
+    0,
+    0,
+    785,
+    864
+   ],
+   "answers": {
+    "multiple_people": {
+     "p_defect": 0.001,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hair_ornament": {
+     "p_defect": 0.0603,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "both_eyes": {
+     "p_defect": 0.5927,
+     "answer": "both",
+     "option_mass": 1.0
+    },
+    "face_cut_off": {
+     "p_defect": 0.2367,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hands_malformed": {
+     "p_defect": 0.0,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "coat_white_green": {
+     "p_defect": 0.0,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "green_streak": {
+     "p_defect": 0.0074,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "hair_ornament_head": {
+     "p_defect": 0.0111,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "one_eye_hidden_head": {
+     "p_defect": 0.2189,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "eye_count_head": {
+     "p_defect": 0.9941,
+     "answer": "2",
+     "option_mass": 0.889
+    },
+    "eyes_in_frame": {
+     "p_defect": 0.0039,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "streak_colour_head": {
+     "p_defect": 0.0003,
+     "answer": "green",
+     "option_mass": 0.986
+    }
+   },
+   "seconds": 5.26,
+   "timed_runs": [
+    {
+     "questions": 7,
+     "seconds": 12.4
+    },
+    {
+     "questions": 5,
+     "seconds": 5.26
+    }
+   ],
+   "verdict": "pass",
+   "reasons": []
+  },
+  "out/model-sheet/sheet--portrait-from-above-r2-s6914548.png": {
+   "size": [
+    512,
+    736
+   ],
+   "head_box": [
+    0,
+    0,
+    832,
+    879
+   ],
+   "answers": {
+    "multiple_people": {
+     "p_defect": 0.0046,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hair_ornament": {
+     "p_defect": 0.9588,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "both_eyes": {
+     "p_defect": 0.4379,
+     "answer": "one",
+     "option_mass": 1.0
+    },
+    "face_cut_off": {
+     "p_defect": 0.213,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hands_malformed": {
+     "p_defect": 0.0,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "coat_white_green": {
+     "p_defect": 0.0,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "green_streak": {
+     "p_defect": 0.0,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "hair_ornament_head": {
+     "p_defect": 0.8688,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "one_eye_hidden_head": {
+     "p_defect": 0.148,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "eye_count_head": {
+     "p_defect": 0.9627,
+     "answer": "2",
+     "option_mass": 0.936
+    },
+    "eyes_in_frame": {
+     "p_defect": 0.0035,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "streak_colour_head": {
+     "p_defect": 0.0003,
+     "answer": "green",
+     "option_mass": 0.994
+    }
+   },
+   "seconds": 5.71,
+   "timed_runs": [
+    {
+     "questions": 7,
+     "seconds": 11.22
+    },
+    {
+     "questions": 5,
+     "seconds": 5.71
+    }
+   ],
+   "verdict": "reject",
+   "reasons": [
+    "hair_ornament p=0.96"
+   ]
+  },
+  "out/model-sheet/sheet--portrait-from-below-r0-s9799685.png": {
+   "size": [
+    512,
+    736
+   ],
+   "head_box": [
+    57,
+    0,
+    832,
+    654
+   ],
+   "answers": {
+    "multiple_people": {
+     "p_defect": 0.0001,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hair_ornament": {
+     "p_defect": 0.0477,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "both_eyes": {
+     "p_defect": 0.6225,
+     "answer": "both",
+     "option_mass": 1.0
+    },
+    "face_cut_off": {
+     "p_defect": 0.133,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hands_malformed": {
+     "p_defect": 0.0,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "coat_white_green": {
+     "p_defect": 0.0,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "green_streak": {
+     "p_defect": 0.0037,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "hair_ornament_head": {
+     "p_defect": 0.3812,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "one_eye_hidden_head": {
+     "p_defect": 0.5105,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "eye_count_head": {
+     "p_defect": 0.9841,
+     "answer": "2",
+     "option_mass": 0.966
+    },
+    "eyes_in_frame": {
+     "p_defect": 0.0105,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "streak_colour_head": {
+     "p_defect": 0.0004,
+     "answer": "green",
+     "option_mass": 0.998
+    }
+   },
+   "seconds": 5.57,
+   "timed_runs": [
+    {
+     "questions": 7,
+     "seconds": 12.23
+    },
+    {
+     "questions": 5,
+     "seconds": 5.57
+    }
+   ],
+   "verdict": "pass",
+   "reasons": []
+  },
+  "out/model-sheet/sheet--portrait-from-below-r1-s9799785.png": {
+   "size": [
+    512,
+    736
+   ],
+   "head_box": [
+    180,
+    0,
+    832,
+    524
+   ],
+   "answers": {
+    "multiple_people": {
+     "p_defect": 0.0002,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hair_ornament": {
+     "p_defect": 0.8699,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "both_eyes": {
+     "p_defect": 0.5927,
+     "answer": "both",
+     "option_mass": 1.0
+    },
+    "face_cut_off": {
+     "p_defect": 0.1801,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hands_malformed": {
+     "p_defect": 0.0,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "coat_white_green": {
+     "p_defect": 0.0,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "green_streak": {
+     "p_defect": 0.0015,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "hair_ornament_head": {
+     "p_defect": 0.683,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "one_eye_hidden_head": {
+     "p_defect": 0.1888,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "eye_count_head": {
+     "p_defect": 0.9948,
+     "answer": "2",
+     "option_mass": 0.933
+    },
+    "eyes_in_frame": {
+     "p_defect": 0.0083,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "streak_colour_head": {
+     "p_defect": 0.0007,
+     "answer": "green",
+     "option_mass": 0.994
+    }
+   },
+   "seconds": 5.38,
+   "timed_runs": [
+    {
+     "questions": 7,
+     "seconds": 11.94
+    },
+    {
+     "questions": 5,
+     "seconds": 5.38
+    }
+   ],
+   "verdict": "reject",
+   "reasons": [
+    "hair_ornament p=0.87"
+   ]
+  },
+  "out/model-sheet/sheet--portrait-from-below-r2-s9799885.png": {
+   "size": [
+    512,
+    736
+   ],
+   "head_box": [
+    166,
+    0,
+    832,
+    577
+   ],
+   "answers": {
+    "multiple_people": {
+     "p_defect": 0.0001,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hair_ornament": {
+     "p_defect": 0.6269,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "both_eyes": {
+     "p_defect": 0.5622,
+     "answer": "both",
+     "option_mass": 1.0
+    },
+    "face_cut_off": {
+     "p_defect": 0.1982,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hands_malformed": {
+     "p_defect": 0.0,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "coat_white_green": {
+     "p_defect": 0.0,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "green_streak": {
+     "p_defect": 0.001,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "hair_ornament_head": {
+     "p_defect": 0.9844,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "one_eye_hidden_head": {
+     "p_defect": 0.4612,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "eye_count_head": {
+     "p_defect": 0.9941,
+     "answer": "2",
+     "option_mass": 0.963
+    },
+    "eyes_in_frame": {
+     "p_defect": 0.0178,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "streak_colour_head": {
+     "p_defect": 0.0001,
+     "answer": "green",
+     "option_mass": 0.997
+    }
+   },
+   "seconds": 5.01,
+   "timed_runs": [
+    {
+     "questions": 7,
+     "seconds": 12.65
+    },
+    {
+     "questions": 5,
+     "seconds": 5.01
+    }
+   ],
+   "verdict": "review",
+   "reasons": [
+    "hair_ornament p=0.63"
+   ]
+  },
+  "out/model-sheet/sheet--portrait-front-r0-s7438144.png": {
+   "size": [
+    512,
+    736
+   ],
+   "head_box": [
+    0,
+    0,
+    832,
+    656
+   ],
+   "answers": {
+    "multiple_people": {
+     "p_defect": 0.0003,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hair_ornament": {
+     "p_defect": 0.0015,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "both_eyes": {
+     "p_defect": 0.6225,
+     "answer": "both",
+     "option_mass": 1.0
+    },
+    "face_cut_off": {
+     "p_defect": 0.1,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hands_malformed": {
+     "p_defect": 0.0,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "coat_white_green": {
+     "p_defect": 0.0,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "green_streak": {
+     "p_defect": 0.0,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "hair_ornament_head": {
+     "p_defect": 0.0606,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "one_eye_hidden_head": {
+     "p_defect": 0.2451,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "eye_count_head": {
+     "p_defect": 0.9924,
+     "answer": "2",
+     "option_mass": 0.931
+    },
+    "eyes_in_frame": {
+     "p_defect": 0.0091,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "streak_colour_head": {
+     "p_defect": 0.0001,
+     "answer": "green",
+     "option_mass": 0.997
+    }
+   },
+   "seconds": 5.48,
+   "timed_runs": [
+    {
+     "questions": 7,
+     "seconds": 11.61
+    },
+    {
+     "questions": 5,
+     "seconds": 5.48
+    }
+   ],
+   "verdict": "pass",
+   "reasons": []
+  },
+  "out/model-sheet/sheet--portrait-side-r0-s2183487.png": {
+   "size": [
+    512,
+    736
+   ],
+   "head_box": [
+    0,
+    0,
+    832,
+    549
+   ],
+   "answers": {
+    "multiple_people": {
+     "p_defect": 0.0004,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hair_ornament": {
+     "p_defect": 0.8946,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "both_eyes": {
+     "p_defect": 0.6792,
+     "answer": "both",
+     "option_mass": 1.0
+    },
+    "face_cut_off": {
+     "p_defect": 0.1695,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hands_malformed": {
+     "p_defect": 0.0,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "coat_white_green": {
+     "p_defect": 0.0,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "green_streak": {
+     "p_defect": 0.0043,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "hair_ornament_head": {
+     "p_defect": 0.8816,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "one_eye_hidden_head": {
+     "p_defect": 0.8544,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "eye_count_head": {
+     "p_defect": 0.989,
+     "answer": "2",
+     "option_mass": 0.957
+    },
+    "eyes_in_frame": {
+     "p_defect": 0.0092,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "streak_colour_head": {
+     "p_defect": 0.0003,
+     "answer": "green",
+     "option_mass": 0.997
+    }
+   },
+   "seconds": 6.24,
+   "timed_runs": [
+    {
+     "questions": 7,
+     "seconds": 13.4
+    },
+    {
+     "questions": 5,
+     "seconds": 6.24
+    }
+   ],
+   "verdict": "reject",
+   "reasons": [
+    "hair_ornament p=0.89"
+   ]
+  },
+  "out/model-sheet/sheet--portrait-side-r1-s2183587.png": {
+   "size": [
+    512,
+    736
+   ],
+   "head_box": [
+    0,
+    0,
+    832,
+    402
+   ],
+   "answers": {
+    "multiple_people": {
+     "p_defect": 1.0,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "hair_ornament": {
+     "p_defect": 0.0002,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "both_eyes": {
+     "p_defect": 0.5927,
+     "answer": "both",
+     "option_mass": 1.0
+    },
+    "face_cut_off": {
+     "p_defect": 0.2076,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hands_malformed": {
+     "p_defect": 0.0,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "coat_white_green": {
+     "p_defect": 0.0,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "green_streak": {
+     "p_defect": 0.0012,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "hair_ornament_head": {
+     "p_defect": 0.0032,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "one_eye_hidden_head": {
+     "p_defect": 0.2244,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "eye_count_head": {
+     "p_defect": 0.977,
+     "answer": "2",
+     "option_mass": 0.898
+    },
+    "eyes_in_frame": {
+     "p_defect": 0.0196,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "streak_colour_head": {
+     "p_defect": 0.0,
+     "answer": "green",
+     "option_mass": 0.998
+    }
+   },
+   "seconds": 5.51,
+   "timed_runs": [
+    {
+     "questions": 7,
+     "seconds": 11.86
+    },
+    {
+     "questions": 5,
+     "seconds": 5.51
+    }
+   ],
+   "verdict": "reject",
+   "reasons": [
+    "multiple_people p=1.00"
+   ]
+  },
+  "out/model-sheet/sheet--portrait-side-r2-s2183687.png": {
+   "size": [
+    512,
+    736
+   ],
+   "head_box": [
+    66,
+    0,
+    832,
+    687
+   ],
+   "answers": {
+    "multiple_people": {
+     "p_defect": 0.0002,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hair_ornament": {
+     "p_defect": 0.8825,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "both_eyes": {
+     "p_defect": 0.5001,
+     "answer": "both",
+     "option_mass": 1.0
+    },
+    "face_cut_off": {
+     "p_defect": 0.0743,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hands_malformed": {
+     "p_defect": 0.0,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "coat_white_green": {
+     "p_defect": 0.0,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "green_streak": {
+     "p_defect": 0.0,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "hair_ornament_head": {
+     "p_defect": 0.9998,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "one_eye_hidden_head": {
+     "p_defect": 0.4509,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "eye_count_head": {
+     "p_defect": 0.9941,
+     "answer": "2",
+     "option_mass": 0.917
+    },
+    "eyes_in_frame": {
+     "p_defect": 0.0035,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "streak_colour_head": {
+     "p_defect": 0.0001,
+     "answer": "green",
+     "option_mass": 0.996
+    }
+   },
+   "seconds": 5.72,
+   "timed_runs": [
+    {
+     "questions": 7,
+     "seconds": 12.41
+    },
+    {
+     "questions": 5,
+     "seconds": 5.72
+    }
+   ],
+   "verdict": "reject",
+   "reasons": [
+    "hair_ornament p=0.88"
+   ]
+  },
+  "out/model-sheet/sheet--portrait-smile-r0-s16512350.png": {
+   "size": [
+    512,
+    736
+   ],
+   "head_box": [
+    0,
+    0,
+    832,
+    801
+   ],
+   "answers": {
+    "multiple_people": {
+     "p_defect": 0.0001,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hair_ornament": {
+     "p_defect": 0.9972,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "both_eyes": {
+     "p_defect": 0.6225,
+     "answer": "both",
+     "option_mass": 1.0
+    },
+    "face_cut_off": {
+     "p_defect": 0.0796,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hands_malformed": {
+     "p_defect": 0.0,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "coat_white_green": {
+     "p_defect": 0.0,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "green_streak": {
+     "p_defect": 0.0,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "hair_ornament_head": {
+     "p_defect": 0.9949,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "one_eye_hidden_head": {
+     "p_defect": 0.0499,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "eye_count_head": {
+     "p_defect": 0.9841,
+     "answer": "2",
+     "option_mass": 0.964
+    },
+    "eyes_in_frame": {
+     "p_defect": 0.0022,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "streak_colour_head": {
+     "p_defect": 0.0001,
+     "answer": "green",
+     "option_mass": 0.997
+    }
+   },
+   "seconds": 5.9,
+   "timed_runs": [
+    {
+     "questions": 7,
+     "seconds": 11.24
+    },
+    {
+     "questions": 5,
+     "seconds": 5.9
+    }
+   ],
+   "verdict": "reject",
+   "reasons": [
+    "hair_ornament p=1.00"
+   ]
+  },
+  "out/model-sheet/sheet--raise-cowboy-dark-r0-s15469567.png": {
+   "size": [
+    512,
+    736
+   ],
+   "head_box": [
+    74,
+    0,
+    646,
+    429
+   ],
+   "answers": {
+    "multiple_people": {
+     "p_defect": 0.0001,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hair_ornament": {
+     "p_defect": 0.0067,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "both_eyes": {
+     "p_defect": 0.6792,
+     "answer": "both",
+     "option_mass": 1.0
+    },
+    "face_cut_off": {
+     "p_defect": 0.1372,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hands_malformed": {
+     "p_defect": 0.0,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "coat_white_green": {
+     "p_defect": 0.0,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "green_streak": {
+     "p_defect": 0.0009,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "hair_ornament_head": {
+     "p_defect": 0.0142,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "one_eye_hidden_head": {
+     "p_defect": 0.3016,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "eye_count_head": {
+     "p_defect": 0.9859,
+     "answer": "2",
+     "option_mass": 0.936
+    },
+    "eyes_in_frame": {
+     "p_defect": 0.0201,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "streak_colour_head": {
+     "p_defect": 0.0013,
+     "answer": "green",
+     "option_mass": 0.989
+    }
+   },
+   "seconds": 4.87,
+   "timed_runs": [
+    {
+     "questions": 7,
+     "seconds": 13.47
+    },
+    {
+     "questions": 5,
+     "seconds": 4.87
+    }
+   ],
+   "verdict": "pass",
+   "reasons": []
+  },
+  "out/model-sheet/sheet--raise-cowboy-dark-r1-s15469667.png": {
+   "size": [
+    512,
+    736
+   ],
+   "head_box": [
+    125,
+    0,
+    685,
+    447
+   ],
+   "answers": {
+    "multiple_people": {
+     "p_defect": 0.0002,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hair_ornament": {
+     "p_defect": 0.0545,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "both_eyes": {
+     "p_defect": 0.6514,
+     "answer": "both",
+     "option_mass": 1.0
+    },
+    "face_cut_off": {
+     "p_defect": 0.1304,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hands_malformed": {
+     "p_defect": 0.0,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "coat_white_green": {
+     "p_defect": 0.0,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "green_streak": {
+     "p_defect": 0.0,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "hair_ornament_head": {
+     "p_defect": 0.6309,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "one_eye_hidden_head": {
+     "p_defect": 0.1401,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "eye_count_head": {
+     "p_defect": 0.9841,
+     "answer": "2",
+     "option_mass": 0.894
+    },
+    "eyes_in_frame": {
+     "p_defect": 0.0095,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "streak_colour_head": {
+     "p_defect": 0.0019,
+     "answer": "green",
+     "option_mass": 0.985
+    }
+   },
+   "seconds": 5.04,
+   "timed_runs": [
+    {
+     "questions": 7,
+     "seconds": 11.47
+    },
+    {
+     "questions": 5,
+     "seconds": 5.04
+    }
+   ],
+   "verdict": "pass",
+   "reasons": []
+  },
+  "out/model-sheet/sheet--raise-cowboy-dark-r2-s15469767.png": {
+   "size": [
+    512,
+    736
+   ],
+   "head_box": [
+    183,
+    0,
+    832,
+    500
+   ],
+   "answers": {
+    "multiple_people": {
+     "p_defect": 0.001,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hair_ornament": {
+     "p_defect": 0.0086,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "both_eyes": {
+     "p_defect": 0.6792,
+     "answer": "both",
+     "option_mass": 1.0
+    },
+    "face_cut_off": {
+     "p_defect": 0.22,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hands_malformed": {
+     "p_defect": 0.0,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "coat_white_green": {
+     "p_defect": 0.0,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "green_streak": {
+     "p_defect": 0.0026,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "hair_ornament_head": {
+     "p_defect": 0.0032,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "one_eye_hidden_head": {
+     "p_defect": 0.7618,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "eye_count_head": {
+     "p_defect": 0.9914,
+     "answer": "2",
+     "option_mass": 0.967
+    },
+    "eyes_in_frame": {
+     "p_defect": 0.0517,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "streak_colour_head": {
+     "p_defect": 0.0041,
+     "answer": "green",
+     "option_mass": 0.997
+    }
+   },
+   "seconds": 5.68,
+   "timed_runs": [
+    {
+     "questions": 7,
+     "seconds": 13.26
+    },
+    {
+     "questions": 5,
+     "seconds": 5.68
+    }
+   ],
+   "verdict": "pass",
+   "reasons": []
+  },
+  "out/model-sheet/sheet--raise-cowboy-r0-s16186232.png": {
+   "size": [
+    512,
+    736
+   ],
+   "head_box": [
+    127,
+    0,
+    674,
+    473
+   ],
+   "answers": {
+    "multiple_people": {
+     "p_defect": 0.0002,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hair_ornament": {
+     "p_defect": 0.6532,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "both_eyes": {
+     "p_defect": 0.7311,
+     "answer": "both",
+     "option_mass": 1.0
+    },
+    "face_cut_off": {
+     "p_defect": 0.0848,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hands_malformed": {
+     "p_defect": 0.0,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "coat_white_green": {
+     "p_defect": 0.0,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "green_streak": {
+     "p_defect": 0.0033,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "hair_ornament_head": {
+     "p_defect": 0.9893,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "one_eye_hidden_head": {
+     "p_defect": 0.5751,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "eye_count_head": {
+     "p_defect": 0.982,
+     "answer": "2",
+     "option_mass": 0.958
+    },
+    "eyes_in_frame": {
+     "p_defect": 0.0106,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "streak_colour_head": {
+     "p_defect": 0.0059,
+     "answer": "green",
+     "option_mass": 0.995
+    }
+   },
+   "seconds": 5.66,
+   "timed_runs": [
+    {
+     "questions": 7,
+     "seconds": 12.98
+    },
+    {
+     "questions": 5,
+     "seconds": 5.66
+    }
+   ],
+   "verdict": "review",
+   "reasons": [
+    "hair_ornament p=0.65"
+   ]
+  },
+  "out/model-sheet/sheet--raise-cowboy-r1-s16186332.png": {
+   "size": [
+    512,
+    736
+   ],
+   "head_box": [
+    116,
+    0,
+    756,
+    512
+   ],
+   "answers": {
+    "multiple_people": {
+     "p_defect": 0.0001,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hair_ornament": {
+     "p_defect": 0.0477,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "both_eyes": {
+     "p_defect": 0.6225,
+     "answer": "both",
+     "option_mass": 1.0
+    },
+    "face_cut_off": {
+     "p_defect": 0.1151,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hands_malformed": {
+     "p_defect": 0.0,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "coat_white_green": {
+     "p_defect": 0.0,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "green_streak": {
+     "p_defect": 0.0001,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "hair_ornament_head": {
+     "p_defect": 0.184,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "one_eye_hidden_head": {
+     "p_defect": 0.39,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "eye_count_head": {
+     "p_defect": 0.9924,
+     "answer": "2",
+     "option_mass": 0.932
+    },
+    "eyes_in_frame": {
+     "p_defect": 0.0363,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "streak_colour_head": {
+     "p_defect": 0.0019,
+     "answer": "green",
+     "option_mass": 0.996
+    }
+   },
+   "seconds": 5.54,
+   "timed_runs": [
+    {
+     "questions": 7,
+     "seconds": 12.84
+    },
+    {
+     "questions": 5,
+     "seconds": 5.54
+    }
+   ],
+   "verdict": "pass",
+   "reasons": []
+  },
+  "out/model-sheet/sheet--side-left-full-r0-s12019729.png": {
+   "size": [
+    512,
+    736
+   ],
+   "head_box": [
+    182,
+    0,
+    573,
+    303
+   ],
+   "answers": {
+    "multiple_people": {
+     "p_defect": 0.0001,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hair_ornament": {
+     "p_defect": 0.1496,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "both_eyes": {
+     "p_defect": 0.6225,
+     "answer": "both",
+     "option_mass": 1.0
+    },
+    "face_cut_off": {
+     "p_defect": 0.1117,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hands_malformed": {
+     "p_defect": 0.0,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "coat_white_green": {
+     "p_defect": 0.0,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "green_streak": {
+     "p_defect": 0.0001,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "hair_ornament_head": {
+     "p_defect": 0.3009,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "one_eye_hidden_head": {
+     "p_defect": 0.3487,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "eye_count_head": {
+     "p_defect": 0.8808,
+     "answer": "2",
+     "option_mass": 0.909
+    },
+    "eyes_in_frame": {
+     "p_defect": 0.0228,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "streak_colour_head": {
+     "p_defect": 0.0052,
+     "answer": "green",
+     "option_mass": 0.975
+    }
+   },
+   "seconds": 4.67,
+   "timed_runs": [
+    {
+     "questions": 7,
+     "seconds": 11.97
+    },
+    {
+     "questions": 5,
+     "seconds": 4.67
+    }
+   ],
+   "verdict": "pass",
+   "reasons": []
+  },
+  "out/model-sheet/sheet--three-quarter-full-r0-s2544661.png": {
+   "size": [
+    512,
+    736
+   ],
+   "head_box": [
+    230,
+    0,
+    616,
+    328
+   ],
+   "answers": {
+    "multiple_people": {
+     "p_defect": 0.0001,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hair_ornament": {
+     "p_defect": 0.0086,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "both_eyes": {
+     "p_defect": 0.5001,
+     "answer": "both",
+     "option_mass": 1.0
+    },
+    "face_cut_off": {
+     "p_defect": 0.1527,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hands_malformed": {
+     "p_defect": 0.0,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "coat_white_green": {
+     "p_defect": 0.0,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "green_streak": {
+     "p_defect": 0.0,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "hair_ornament_head": {
+     "p_defect": 0.002,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "one_eye_hidden_head": {
+     "p_defect": 0.2942,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "eye_count_head": {
+     "p_defect": 0.9399,
+     "answer": "2",
+     "option_mass": 0.939
+    },
+    "eyes_in_frame": {
+     "p_defect": 0.0051,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "streak_colour_head": {
+     "p_defect": 0.0006,
+     "answer": "green",
+     "option_mass": 0.992
+    }
+   },
+   "seconds": 4.64,
+   "timed_runs": [
+    {
+     "questions": 7,
+     "seconds": 11.93
+    },
+    {
+     "questions": 5,
+     "seconds": 4.64
+    }
+   ],
+   "verdict": "pass",
+   "reasons": []
+  },
+  "characters/lotus/reference.png": {
+   "size": [
+    512,
+    736
+   ],
+   "head_box": [
+    260,
+    0,
+    573,
+    291
+   ],
+   "answers": {
+    "multiple_people": {
+     "p_defect": 0.0008,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hair_ornament": {
+     "p_defect": 0.068,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "both_eyes": {
+     "p_defect": 0.438,
+     "answer": "one",
+     "option_mass": 1.0
+    },
+    "face_cut_off": {
+     "p_defect": 0.1228,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hands_malformed": {
+     "p_defect": 0.0,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "coat_white_green": {
+     "p_defect": 0.0,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "green_streak": {
+     "p_defect": 0.0023,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "hair_ornament_head": {
+     "p_defect": 0.0999,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "one_eye_hidden_head": {
+     "p_defect": 0.0408,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "eye_count_head": {
+     "p_defect": 0.8176,
+     "answer": "2",
+     "option_mass": 0.895
+    },
+    "eyes_in_frame": {
+     "p_defect": 0.0401,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "streak_colour_head": {
+     "p_defect": 0.0008,
+     "answer": "green",
+     "option_mass": 0.993
+    }
+   },
+   "seconds": 3.86,
+   "timed_runs": [
+    {
+     "questions": 7,
+     "seconds": 12.9
+    },
+    {
+     "questions": 5,
+     "seconds": 3.86
+    }
+   ],
+   "verdict": "pass",
+   "reasons": []
+  },
+  "out/lotus/lotus-portrait.png": {
+   "size": [
+    512,
+    736
+   ],
+   "head_box": [
+    0,
+    0,
+    832,
+    806
+   ],
+   "answers": {
+    "multiple_people": {
+     "p_defect": 0.0012,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hair_ornament": {
+     "p_defect": 0.0007,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "both_eyes": {
+     "p_defect": 0.6225,
+     "answer": "both",
+     "option_mass": 1.0
+    },
+    "face_cut_off": {
+     "p_defect": 0.1063,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hands_malformed": {
+     "p_defect": 0.0,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "coat_white_green": {
+     "p_defect": 0.0,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "green_streak": {
+     "p_defect": 0.0,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "hair_ornament_head": {
+     "p_defect": 0.0032,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "one_eye_hidden_head": {
+     "p_defect": 0.6834,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "eye_count_head": {
+     "p_defect": 0.9914,
+     "answer": "2",
+     "option_mass": 0.959
+    },
+    "eyes_in_frame": {
+     "p_defect": 0.0409,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "streak_colour_head": {
+     "p_defect": 0.0002,
+     "answer": "green",
+     "option_mass": 0.998
+    }
+   },
+   "seconds": 5.31,
+   "timed_runs": [
+    {
+     "questions": 7,
+     "seconds": 11.16
+    },
+    {
+     "questions": 5,
+     "seconds": 5.31
+    }
+   ],
+   "verdict": "pass",
+   "reasons": []
+  },
+  "calib/aug-small-jpeg.jpg": {
+   "size": [
+    512,
+    736
+   ],
+   "head_box": [
+    181,
+    0,
+    401,
+    205
+   ],
+   "answers": {
+    "multiple_people": {
+     "p_defect": 0.0008,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hair_ornament": {
+     "p_defect": 0.0488,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "both_eyes": {
+     "p_defect": 0.5314,
+     "answer": "both",
+     "option_mass": 1.0
+    },
+    "face_cut_off": {
+     "p_defect": 0.1538,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hands_malformed": {
+     "p_defect": 0.0,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "coat_white_green": {
+     "p_defect": 0.0,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "green_streak": {
+     "p_defect": 0.0009,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "hair_ornament_head": {
+     "p_defect": 0.0542,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "one_eye_hidden_head": {
+     "p_defect": 0.0937,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "eye_count_head": {
+     "p_defect": 0.8176,
+     "answer": "2",
+     "option_mass": 0.946
+    },
+    "eyes_in_frame": {
+     "p_defect": 0.0133,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "streak_colour_head": {
+     "p_defect": 0.0012,
+     "answer": "green",
+     "option_mass": 0.984
+    }
+   },
+   "seconds": 3.61,
+   "timed_runs": [
+    {
+     "questions": 7,
+     "seconds": 13.08
+    },
+    {
+     "questions": 5,
+     "seconds": 3.61
+    }
+   ],
+   "verdict": "pass",
+   "reasons": []
+  },
+  "calib/aug-darker.png": {
+   "size": [
+    512,
+    736
+   ],
+   "head_box": [
+    260,
+    0,
+    573,
+    292
+   ],
+   "answers": {
+    "multiple_people": {
+     "p_defect": 0.0005,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hair_ornament": {
+     "p_defect": 0.0605,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "both_eyes": {
+     "p_defect": 0.3777,
+     "answer": "one",
+     "option_mass": 1.0
+    },
+    "face_cut_off": {
+     "p_defect": 0.1294,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hands_malformed": {
+     "p_defect": 0.0,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "coat_white_green": {
+     "p_defect": 0.0,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "green_streak": {
+     "p_defect": 0.0015,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "hair_ornament_head": {
+     "p_defect": 0.0235,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "one_eye_hidden_head": {
+     "p_defect": 0.0601,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "eye_count_head": {
+     "p_defect": 0.9047,
+     "answer": "2",
+     "option_mass": 0.883
+    },
+    "eyes_in_frame": {
+     "p_defect": 0.028,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "streak_colour_head": {
+     "p_defect": 0.0006,
+     "answer": "green",
+     "option_mass": 0.996
+    }
+   },
+   "seconds": 4.13,
+   "timed_runs": [
+    {
+     "questions": 7,
+     "seconds": 12.01
+    },
+    {
+     "questions": 5,
+     "seconds": 4.13
+    }
+   ],
+   "verdict": "pass",
+   "reasons": []
+  },
+  "calib/aug-cowboy-crop.png": {
+   "size": [
+    640,
+    576
+   ],
+   "head_box": [
+    258,
+    0,
+    576,
+    290
+   ],
+   "answers": {
+    "multiple_people": {
+     "p_defect": 0.0015,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hair_ornament": {
+     "p_defect": 0.1207,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "both_eyes": {
+     "p_defect": 0.3777,
+     "answer": "one",
+     "option_mass": 1.0
+    },
+    "face_cut_off": {
+     "p_defect": 0.1452,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hands_malformed": {
+     "p_defect": 0.0,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "coat_white_green": {
+     "p_defect": 0.0,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "green_streak": {
+     "p_defect": 0.0111,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "hair_ornament_head": {
+     "p_defect": 0.007,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "one_eye_hidden_head": {
+     "p_defect": 0.0203,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "eye_count_head": {
+     "p_defect": 0.8176,
+     "answer": "2",
+     "option_mass": 0.803
+    },
+    "eyes_in_frame": {
+     "p_defect": 0.0131,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "streak_colour_head": {
+     "p_defect": 0.0004,
+     "answer": "green",
+     "option_mass": 0.993
+    }
+   },
+   "seconds": 4.0,
+   "timed_runs": [
+    {
+     "questions": 7,
+     "seconds": 12.8
+    },
+    {
+     "questions": 5,
+     "seconds": 4.0
+    }
+   ],
+   "verdict": "pass",
+   "reasons": []
+  },
+  "out/lotus/lotus-hallway.png": {
+   "size": [
+    512,
+    736
+   ],
+   "head_box": [
+    182,
+    0,
+    742,
+    474
+   ],
+   "answers": {
+    "multiple_people": {
+     "p_defect": 0.0044,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hair_ornament": {
+     "p_defect": 0.0015,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "both_eyes": {
+     "p_defect": 0.5313,
+     "answer": "both",
+     "option_mass": 1.0
+    },
+    "face_cut_off": {
+     "p_defect": 0.1228,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hands_malformed": {
+     "p_defect": 0.0,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "coat_white_green": {
+     "p_defect": 0.0,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "green_streak": {
+     "p_defect": 0.0002,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "hair_ornament_head": {
+     "p_defect": 0.0007,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "one_eye_hidden_head": {
+     "p_defect": 0.023,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "eye_count_head": {
+     "p_defect": 0.9903,
+     "answer": "2",
+     "option_mass": 0.92
+    },
+    "eyes_in_frame": {
+     "p_defect": 0.1953,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "streak_colour_head": {
+     "p_defect": 0.0001,
+     "answer": "green",
+     "option_mass": 0.998
+    }
+   },
+   "seconds": 5.15,
+   "timed_runs": [
+    {
+     "questions": 7,
+     "seconds": 11.51
+    },
+    {
+     "questions": 5,
+     "seconds": 5.15
+    }
+   ],
+   "verdict": "pass",
+   "reasons": []
+  },
+  "out/lotus/lotus-sheet.png": {
+   "size": [
+    736,
+    512
+   ],
+   "head_box": [
+    584,
+    0,
+    800,
+    194
+   ],
+   "answers": {
+    "multiple_people": {
+     "p_defect": 1.0,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "hair_ornament": {
+     "p_defect": 0.165,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "both_eyes": {
+     "p_defect": 0.8671,
+     "answer": "both",
+     "option_mass": 1.0
+    },
+    "face_cut_off": {
+     "p_defect": 0.0739,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hands_malformed": {
+     "p_defect": 0.0,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "coat_white_green": {
+     "p_defect": 0.0,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "green_streak": {
+     "p_defect": 0.118,
+     "answer": "yes",
+     "option_mass": 0.999
+    },
+    "hair_ornament_head": {
+     "p_defect": 0.0068,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "one_eye_hidden_head": {
+     "p_defect": 0.1779,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "eye_count_head": {
+     "p_defect": 0.9399,
+     "answer": "2",
+     "option_mass": 0.905
+    },
+    "eyes_in_frame": {
+     "p_defect": 0.047,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "streak_colour_head": {
+     "p_defect": 0.0004,
+     "answer": "green",
+     "option_mass": 0.975
+    }
+   },
+   "seconds": 3.61,
+   "timed_runs": [
+    {
+     "questions": 7,
+     "seconds": 11.56
+    },
+    {
+     "questions": 5,
+     "seconds": 3.61
+    }
+   ],
+   "verdict": "reject",
+   "reasons": [
+    "multiple_people p=1.00"
+   ]
+  },
+  "out/narrator/keeper-r0-s10477115.png": {
+   "size": [
+    512,
+    736
+   ],
+   "head_box": [
+    256,
+    48,
+    593,
+    352
+   ],
+   "answers": {
+    "multiple_people": {
+     "p_defect": 0.0097,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hair_ornament": {
+     "p_defect": 0.0019,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "both_eyes": {
+     "p_defect": 0.7773,
+     "answer": "both",
+     "option_mass": 1.0
+    },
+    "face_cut_off": {
+     "p_defect": 0.1168,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hands_malformed": {
+     "p_defect": 0.0,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "coat_white_green": {
+     "p_defect": 0.0,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "green_streak": {
+     "p_defect": 0.0002,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "hair_ornament_head": {
+     "p_defect": 0.0186,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "one_eye_hidden_head": {
+     "p_defect": 0.0742,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "eye_count_head": {
+     "p_defect": 0.9399,
+     "answer": "2",
+     "option_mass": 0.925
+    },
+    "eyes_in_frame": {
+     "p_defect": 0.0904,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "streak_colour_head": {
+     "p_defect": 0.0,
+     "answer": "green",
+     "option_mass": 0.997
+    }
+   },
+   "seconds": 4.0,
+   "timed_runs": [
+    {
+     "questions": 7,
+     "seconds": 11.04
+    },
+    {
+     "questions": 5,
+     "seconds": 4.0
+    }
+   ],
+   "verdict": "pass",
+   "reasons": []
+  },
+  "out/narrator/keeper-r1-s10477214.png": {
+   "size": [
+    512,
+    736
+   ],
+   "head_box": [
+    263,
+    0,
+    567,
+    281
+   ],
+   "answers": {
+    "multiple_people": {
+     "p_defect": 0.0022,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hair_ornament": {
+     "p_defect": 0.0181,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "both_eyes": {
+     "p_defect": 0.5001,
+     "answer": "both",
+     "option_mass": 1.0
+    },
+    "face_cut_off": {
+     "p_defect": 0.0845,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hands_malformed": {
+     "p_defect": 0.0,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "coat_white_green": {
+     "p_defect": 0.0,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "green_streak": {
+     "p_defect": 0.0003,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "hair_ornament_head": {
+     "p_defect": 0.0026,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "one_eye_hidden_head": {
+     "p_defect": 0.0675,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "eye_count_head": {
+     "p_defect": 0.9047,
+     "answer": "2",
+     "option_mass": 0.938
+    },
+    "eyes_in_frame": {
+     "p_defect": 0.0909,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "streak_colour_head": {
+     "p_defect": 0.0535,
+     "answer": "green",
+     "option_mass": 0.977
+    }
+   },
+   "seconds": 4.11,
+   "timed_runs": [
+    {
+     "questions": 7,
+     "seconds": 11.63
+    },
+    {
+     "questions": 5,
+     "seconds": 4.11
+    }
+   ],
+   "verdict": "pass",
+   "reasons": []
+  },
+  "out/narrator/archivist-r0-s3317430.png": {
+   "size": [
+    512,
+    736
+   ],
+   "head_box": [
+    225,
+    18,
+    664,
+    467
+   ],
+   "answers": {
+    "multiple_people": {
+     "p_defect": 0.0016,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hair_ornament": {
+     "p_defect": 0.0067,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "both_eyes": {
+     "p_defect": 0.6792,
+     "answer": "both",
+     "option_mass": 1.0
+    },
+    "face_cut_off": {
+     "p_defect": 0.0965,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hands_malformed": {
+     "p_defect": 0.0,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "coat_white_green": {
+     "p_defect": 0.0189,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "green_streak": {
+     "p_defect": 0.0001,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "hair_ornament_head": {
+     "p_defect": 0.0003,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "one_eye_hidden_head": {
+     "p_defect": 0.3208,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "eye_count_head": {
+     "p_defect": 0.9988,
+     "answer": "2",
+     "option_mass": 0.93
+    },
+    "eyes_in_frame": {
+     "p_defect": 0.1181,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "streak_colour_head": {
+     "p_defect": 0.0001,
+     "answer": "green",
+     "option_mass": 0.998
+    }
+   },
+   "seconds": 5.65,
+   "timed_runs": [
+    {
+     "questions": 7,
+     "seconds": 11.68
+    },
+    {
+     "questions": 5,
+     "seconds": 5.65
+    }
+   ],
+   "verdict": "pass",
+   "reasons": []
+  },
+  "out/narrator/archivist-r0-s3317431.png": {
+   "size": [
+    512,
+    736
+   ],
+   "head_box": [
+    207,
+    17,
+    643,
+    520
+   ],
+   "answers": {
+    "multiple_people": {
+     "p_defect": 0.0002,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hair_ornament": {
+     "p_defect": 0.0007,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "both_eyes": {
+     "p_defect": 0.5927,
+     "answer": "both",
+     "option_mass": 1.0
+    },
+    "face_cut_off": {
+     "p_defect": 0.0217,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hands_malformed": {
+     "p_defect": 0.0,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "coat_white_green": {
+     "p_defect": 0.0501,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "green_streak": {
+     "p_defect": 0.2698,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "hair_ornament_head": {
+     "p_defect": 0.0032,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "one_eye_hidden_head": {
+     "p_defect": 0.4268,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "eye_count_head": {
+     "p_defect": 0.9975,
+     "answer": "2",
+     "option_mass": 0.953
+    },
+    "eyes_in_frame": {
+     "p_defect": 0.8928,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "streak_colour_head": {
+     "p_defect": 0.0009,
+     "answer": "green",
+     "option_mass": 0.991
+    }
+   },
+   "seconds": 5.36,
+   "timed_runs": [
+    {
+     "questions": 7,
+     "seconds": 11.66
+    },
+    {
+     "questions": 5,
+     "seconds": 5.36
+    }
+   ],
+   "verdict": "review",
+   "reasons": [
+    "eyes_in_frame p=0.89 (soft)"
+   ]
+  },
+  "out/narrator/host-r0-s8838428.png": {
+   "size": [
+    512,
+    736
+   ],
+   "head_box": [
+    248,
+    7,
+    572,
+    345
+   ],
+   "answers": {
+    "multiple_people": {
+     "p_defect": 0.0004,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hair_ornament": {
+     "p_defect": 0.0204,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "both_eyes": {
+     "p_defect": 0.7773,
+     "answer": "both",
+     "option_mass": 1.0
+    },
+    "face_cut_off": {
+     "p_defect": 0.0892,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hands_malformed": {
+     "p_defect": 0.0,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "coat_white_green": {
+     "p_defect": 0.9955,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "green_streak": {
+     "p_defect": 0.0,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "hair_ornament_head": {
+     "p_defect": 0.0003,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "one_eye_hidden_head": {
+     "p_defect": 0.5388,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "eye_count_head": {
+     "p_defect": 0.9876,
+     "answer": "2",
+     "option_mass": 0.957
+    },
+    "eyes_in_frame": {
+     "p_defect": 0.0944,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "streak_colour_head": {
+     "p_defect": 0.0001,
+     "answer": "green",
+     "option_mass": 0.984
+    }
+   },
+   "seconds": 4.31,
+   "timed_runs": [
+    {
+     "questions": 7,
+     "seconds": 11.49
+    },
+    {
+     "questions": 5,
+     "seconds": 4.31
+    }
+   ],
+   "verdict": "review",
+   "reasons": [
+    "coat_white_green p=1.00 (soft)"
+   ]
+  },
+  "out/narrator/host-r0-s8838429.png": {
+   "size": [
+    512,
+    736
+   ],
+   "head_box": [
+    311,
+    0,
+    832,
+    412
+   ],
+   "answers": {
+    "multiple_people": {
+     "p_defect": 0.0006,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hair_ornament": {
+     "p_defect": 0.0025,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "both_eyes": {
+     "p_defect": 0.7311,
+     "answer": "both",
+     "option_mass": 1.0
+    },
+    "face_cut_off": {
+     "p_defect": 0.1094,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "hands_malformed": {
+     "p_defect": 0.0,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "coat_white_green": {
+     "p_defect": 0.0012,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "green_streak": {
+     "p_defect": 0.0,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "hair_ornament_head": {
+     "p_defect": 0.0006,
+     "answer": "no",
+     "option_mass": 1.0
+    },
+    "one_eye_hidden_head": {
+     "p_defect": 0.2802,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "eye_count_head": {
+     "p_defect": 0.9983,
+     "answer": "2",
+     "option_mass": 0.909
+    },
+    "eyes_in_frame": {
+     "p_defect": 0.0066,
+     "answer": "yes",
+     "option_mass": 1.0
+    },
+    "streak_colour_head": {
+     "p_defect": 0.0001,
+     "answer": "green",
+     "option_mass": 0.999
+    }
+   },
+   "seconds": 5.23,
+   "timed_runs": [
+    {
+     "questions": 7,
+     "seconds": 13.31
+    },
+    {
+     "questions": 5,
+     "seconds": 5.23
+    }
+   ],
+   "verdict": "pass",
+   "reasons": []
+  }
+ }
+}

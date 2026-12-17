@@ -1,0 +1,13 @@
+{
+ "episode": "The City Where Everyone Forgot the Sun",
+ "task": "T-064 (Prototype C)",
+ "format": {"width": 1080, "height": 1920, "fps": 30},
+ "director_notes": [
+  "The city is the subject; Lotus is a visitor and a light source. Her lantern is the only moving light in a world of fixed lamps, so wherever she goes the light on the walls moves with her.",
+  "Every shot has motion inside the frame (light, mist, dust, cloth, faces); camera moves are slow and always parallax moves over depth-split layers, never a zoom on a flat image.",
+  "Colour script: warm sodium amber in the streets, Lotus's lantern green, the painting gold, the reveal gold-white; the lights-out beat drains to blue-black.",
+  "Lights out is staged in the street shot: lamps die one by one from the vanishing point toward camera, each taking its pool of light on the cobbles and walls with it, windows follow, then black."
+ ],
+ "script_source": "Lines adopted from T-063 when prototypes/storyteller/stories/lotus-city-01.json exists; see 'dialogue' and README.",
+ "shots": []
+}

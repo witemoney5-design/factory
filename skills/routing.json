@@ -1,0 +1,1910 @@
+{
+ "policy": "Prefer deterministic code; use a model only where code cannot do the job; use the cheapest tier that meets the quality standard.",
+ "hosted_tiers_need": "an approved Anthropic Console account and monthly budget (T-012); the budget is $0 today, so hosted tiers are unavailable and those skills cannot run unattended yet",
+ "tiers": {
+  "deterministic": "Plain code, no model. Always preferred.",
+  "local-cpu-model": "Local model on this CPU box (Kokoro, whisper.cpp, SDXL via the studio venv, WD14, CCIP). Free; heavy ones hold the heavy lock.",
+  "small-hosted-model": "Haiku-class hosted model. Needs an approved Anthropic Console account and monthly budget (T-012); budget is $0 today, so unavailable.",
+  "large-hosted-model": "Sonnet/Opus-class hosted model for writing and judgement. Same approval (T-012); unavailable at $0.",
+  "vision": "Image judgement. Local Qwen3-VL-2B on CPU is a feasibility run (T-044); hosted vision needs T-012. Not available for production."
+ },
+ "counts": {
+  "deterministic": 133,
+  "local-cpu-model": 25,
+  "small-hosted-model": 44,
+  "large-hosted-model": 58,
+  "vision": 10
+ },
+ "skills": {
+  "S001": {
+   "tier": "large-hosted-model",
+   "pool": "research",
+   "fallback": "small-hosted-model",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S002": {
+   "tier": "large-hosted-model",
+   "pool": "research",
+   "fallback": "small-hosted-model",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S003": {
+   "tier": "large-hosted-model",
+   "pool": "research",
+   "fallback": "small-hosted-model",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S004": {
+   "tier": "small-hosted-model",
+   "pool": "research",
+   "fallback": "deterministic",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S005": {
+   "tier": "small-hosted-model",
+   "pool": "research",
+   "fallback": "deterministic",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S006": {
+   "tier": "large-hosted-model",
+   "pool": "research",
+   "fallback": "small-hosted-model",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S007": {
+   "tier": "deterministic",
+   "pool": "research",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S008": {
+   "tier": "small-hosted-model",
+   "pool": "research",
+   "fallback": "deterministic",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S009": {
+   "tier": "small-hosted-model",
+   "pool": "research",
+   "fallback": "deterministic",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S010": {
+   "tier": "small-hosted-model",
+   "pool": "research",
+   "fallback": "deterministic",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S011": {
+   "tier": "deterministic",
+   "pool": "research",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S012": {
+   "tier": "small-hosted-model",
+   "pool": "research",
+   "fallback": "deterministic",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S013": {
+   "tier": "small-hosted-model",
+   "pool": "research",
+   "fallback": "deterministic",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S014": {
+   "tier": "small-hosted-model",
+   "pool": "research",
+   "fallback": "deterministic",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S015": {
+   "tier": "small-hosted-model",
+   "pool": "research",
+   "fallback": "deterministic",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S016": {
+   "tier": "large-hosted-model",
+   "pool": "research",
+   "fallback": "small-hosted-model",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S017": {
+   "tier": "deterministic",
+   "pool": "research",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S018": {
+   "tier": "large-hosted-model",
+   "pool": "research",
+   "fallback": "small-hosted-model",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S019": {
+   "tier": "small-hosted-model",
+   "pool": "research",
+   "fallback": "deterministic",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S020": {
+   "tier": "deterministic",
+   "pool": "research",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S021": {
+   "tier": "deterministic",
+   "pool": "research",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S022": {
+   "tier": "deterministic",
+   "pool": "research",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S023": {
+   "tier": "deterministic",
+   "pool": "research",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S024": {
+   "tier": "deterministic",
+   "pool": "research",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S025": {
+   "tier": "deterministic",
+   "pool": "research",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S026": {
+   "tier": "deterministic",
+   "pool": "research",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S027": {
+   "tier": "small-hosted-model",
+   "pool": "research",
+   "fallback": "deterministic",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S028": {
+   "tier": "small-hosted-model",
+   "pool": "research",
+   "fallback": "deterministic",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S029": {
+   "tier": "small-hosted-model",
+   "pool": "research",
+   "fallback": "deterministic",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S030": {
+   "tier": "large-hosted-model",
+   "pool": "research",
+   "fallback": "small-hosted-model",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S031": {
+   "tier": "large-hosted-model",
+   "pool": "research",
+   "fallback": "small-hosted-model",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S032": {
+   "tier": "large-hosted-model",
+   "pool": "research",
+   "fallback": "small-hosted-model",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S033": {
+   "tier": "large-hosted-model",
+   "pool": "research",
+   "fallback": "small-hosted-model",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S034": {
+   "tier": "small-hosted-model",
+   "pool": "research",
+   "fallback": "deterministic",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S035": {
+   "tier": "deterministic",
+   "pool": "research",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S036": {
+   "tier": "deterministic",
+   "pool": "research",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S037": {
+   "tier": "large-hosted-model",
+   "pool": "script",
+   "fallback": "small-hosted-model",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S038": {
+   "tier": "large-hosted-model",
+   "pool": "script",
+   "fallback": "small-hosted-model",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S039": {
+   "tier": "large-hosted-model",
+   "pool": "script",
+   "fallback": "small-hosted-model",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S040": {
+   "tier": "large-hosted-model",
+   "pool": "script",
+   "fallback": "small-hosted-model",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S041": {
+   "tier": "large-hosted-model",
+   "pool": "script",
+   "fallback": "small-hosted-model",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S042": {
+   "tier": "large-hosted-model",
+   "pool": "script",
+   "fallback": "small-hosted-model",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S043": {
+   "tier": "large-hosted-model",
+   "pool": "script",
+   "fallback": "small-hosted-model",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S044": {
+   "tier": "large-hosted-model",
+   "pool": "script",
+   "fallback": "small-hosted-model",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S045": {
+   "tier": "deterministic",
+   "pool": "script",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S046": {
+   "tier": "large-hosted-model",
+   "pool": "script",
+   "fallback": "small-hosted-model",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S047": {
+   "tier": "large-hosted-model",
+   "pool": "script",
+   "fallback": "small-hosted-model",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S048": {
+   "tier": "large-hosted-model",
+   "pool": "script",
+   "fallback": "small-hosted-model",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S049": {
+   "tier": "large-hosted-model",
+   "pool": "script",
+   "fallback": "small-hosted-model",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S050": {
+   "tier": "large-hosted-model",
+   "pool": "script",
+   "fallback": "small-hosted-model",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S051": {
+   "tier": "deterministic",
+   "pool": "script",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S052": {
+   "tier": "local-cpu-model",
+   "pool": "script",
+   "fallback": "deterministic",
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S053": {
+   "tier": "large-hosted-model",
+   "pool": "script",
+   "fallback": "small-hosted-model",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S054": {
+   "tier": "deterministic",
+   "pool": "script",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S055": {
+   "tier": "large-hosted-model",
+   "pool": "script",
+   "fallback": "small-hosted-model",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S056": {
+   "tier": "large-hosted-model",
+   "pool": "script",
+   "fallback": "small-hosted-model",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S057": {
+   "tier": "large-hosted-model",
+   "pool": "script",
+   "fallback": "small-hosted-model",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S058": {
+   "tier": "large-hosted-model",
+   "pool": "script",
+   "fallback": "small-hosted-model",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S059": {
+   "tier": "deterministic",
+   "pool": "script",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S060": {
+   "tier": "large-hosted-model",
+   "pool": "script",
+   "fallback": "small-hosted-model",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S061": {
+   "tier": "large-hosted-model",
+   "pool": "script",
+   "fallback": "small-hosted-model",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S062": {
+   "tier": "large-hosted-model",
+   "pool": "script",
+   "fallback": "small-hosted-model",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S063": {
+   "tier": "large-hosted-model",
+   "pool": "script",
+   "fallback": "small-hosted-model",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S064": {
+   "tier": "large-hosted-model",
+   "pool": "script",
+   "fallback": "small-hosted-model",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S065": {
+   "tier": "large-hosted-model",
+   "pool": "script",
+   "fallback": "small-hosted-model",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S066": {
+   "tier": "large-hosted-model",
+   "pool": "script",
+   "fallback": "small-hosted-model",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S067": {
+   "tier": "large-hosted-model",
+   "pool": "script",
+   "fallback": "small-hosted-model",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S068": {
+   "tier": "large-hosted-model",
+   "pool": "script",
+   "fallback": "small-hosted-model",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S069": {
+   "tier": "deterministic",
+   "pool": "script",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S070": {
+   "tier": "large-hosted-model",
+   "pool": "script",
+   "fallback": "small-hosted-model",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S071": {
+   "tier": "large-hosted-model",
+   "pool": "script",
+   "fallback": "small-hosted-model",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S072": {
+   "tier": "deterministic",
+   "pool": "script",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S073": {
+   "tier": "large-hosted-model",
+   "pool": "script",
+   "fallback": "small-hosted-model",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S074": {
+   "tier": "large-hosted-model",
+   "pool": "script",
+   "fallback": "small-hosted-model",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S075": {
+   "tier": "large-hosted-model",
+   "pool": "script",
+   "fallback": "small-hosted-model",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S076": {
+   "tier": "large-hosted-model",
+   "pool": "script",
+   "fallback": "small-hosted-model",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S077": {
+   "tier": "large-hosted-model",
+   "pool": "script",
+   "fallback": "small-hosted-model",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S078": {
+   "tier": "large-hosted-model",
+   "pool": "script",
+   "fallback": "small-hosted-model",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S079": {
+   "tier": "large-hosted-model",
+   "pool": "script",
+   "fallback": "small-hosted-model",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S080": {
+   "tier": "large-hosted-model",
+   "pool": "script",
+   "fallback": "small-hosted-model",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S081": {
+   "tier": "large-hosted-model",
+   "pool": "script",
+   "fallback": "small-hosted-model",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S082": {
+   "tier": "large-hosted-model",
+   "pool": "script",
+   "fallback": "small-hosted-model",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S083": {
+   "tier": "large-hosted-model",
+   "pool": "script",
+   "fallback": "small-hosted-model",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S084": {
+   "tier": "large-hosted-model",
+   "pool": "script",
+   "fallback": "small-hosted-model",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S085": {
+   "tier": "large-hosted-model",
+   "pool": "script",
+   "fallback": "small-hosted-model",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S086": {
+   "tier": "large-hosted-model",
+   "pool": "script",
+   "fallback": "small-hosted-model",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S087": {
+   "tier": "large-hosted-model",
+   "pool": "script",
+   "fallback": "small-hosted-model",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S088": {
+   "tier": "large-hosted-model",
+   "pool": "script",
+   "fallback": "small-hosted-model",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S089": {
+   "tier": "large-hosted-model",
+   "pool": "script",
+   "fallback": "small-hosted-model",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S090": {
+   "tier": "large-hosted-model",
+   "pool": "script",
+   "fallback": "small-hosted-model",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S091": {
+   "tier": "small-hosted-model",
+   "pool": "storyboard",
+   "fallback": "deterministic",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S092": {
+   "tier": "small-hosted-model",
+   "pool": "storyboard",
+   "fallback": "deterministic",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S093": {
+   "tier": "small-hosted-model",
+   "pool": "storyboard",
+   "fallback": "deterministic",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S094": {
+   "tier": "small-hosted-model",
+   "pool": "storyboard",
+   "fallback": "deterministic",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S095": {
+   "tier": "small-hosted-model",
+   "pool": "storyboard",
+   "fallback": "deterministic",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S096": {
+   "tier": "small-hosted-model",
+   "pool": "storyboard",
+   "fallback": "deterministic",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S097": {
+   "tier": "small-hosted-model",
+   "pool": "storyboard",
+   "fallback": "deterministic",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S098": {
+   "tier": "small-hosted-model",
+   "pool": "storyboard",
+   "fallback": "deterministic",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S099": {
+   "tier": "small-hosted-model",
+   "pool": "storyboard",
+   "fallback": "deterministic",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S100": {
+   "tier": "small-hosted-model",
+   "pool": "storyboard",
+   "fallback": "deterministic",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S101": {
+   "tier": "small-hosted-model",
+   "pool": "storyboard",
+   "fallback": "deterministic",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S102": {
+   "tier": "small-hosted-model",
+   "pool": "storyboard",
+   "fallback": "deterministic",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S103": {
+   "tier": "small-hosted-model",
+   "pool": "storyboard",
+   "fallback": "deterministic",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S104": {
+   "tier": "small-hosted-model",
+   "pool": "storyboard",
+   "fallback": "deterministic",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S105": {
+   "tier": "small-hosted-model",
+   "pool": "storyboard",
+   "fallback": "deterministic",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S106": {
+   "tier": "deterministic",
+   "pool": "storyboard",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S107": {
+   "tier": "deterministic",
+   "pool": "storyboard",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S108": {
+   "tier": "vision",
+   "pool": "storyboard",
+   "fallback": "deterministic",
+   "needs_account": false,
+   "blocked_by": "T-012"
+  },
+  "S109": {
+   "tier": "local-cpu-model",
+   "pool": "image",
+   "fallback": "deterministic",
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S110": {
+   "tier": "small-hosted-model",
+   "pool": "image",
+   "fallback": "deterministic",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S111": {
+   "tier": "small-hosted-model",
+   "pool": "image",
+   "fallback": "deterministic",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S112": {
+   "tier": "local-cpu-model",
+   "pool": "image",
+   "fallback": "deterministic",
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S113": {
+   "tier": "local-cpu-model",
+   "pool": "image",
+   "fallback": "deterministic",
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S114": {
+   "tier": "local-cpu-model",
+   "pool": "image",
+   "fallback": "deterministic",
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S115": {
+   "tier": "local-cpu-model",
+   "pool": "image",
+   "fallback": "deterministic",
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S116": {
+   "tier": "local-cpu-model",
+   "pool": "image",
+   "fallback": "deterministic",
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S117": {
+   "tier": "local-cpu-model",
+   "pool": "image",
+   "fallback": "deterministic",
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S118": {
+   "tier": "local-cpu-model",
+   "pool": "image",
+   "fallback": "deterministic",
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S119": {
+   "tier": "local-cpu-model",
+   "pool": "image",
+   "fallback": "deterministic",
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S120": {
+   "tier": "vision",
+   "pool": "qa",
+   "fallback": "deterministic",
+   "needs_account": false,
+   "blocked_by": "T-012"
+  },
+  "S121": {
+   "tier": "deterministic",
+   "pool": "qa",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S122": {
+   "tier": "local-cpu-model",
+   "pool": "image",
+   "fallback": "deterministic",
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S123": {
+   "tier": "vision",
+   "pool": "qa",
+   "fallback": "deterministic",
+   "needs_account": false,
+   "blocked_by": "T-012"
+  },
+  "S124": {
+   "tier": "deterministic",
+   "pool": "image",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S125": {
+   "tier": "deterministic",
+   "pool": "image",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S126": {
+   "tier": "deterministic",
+   "pool": "image",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S127": {
+   "tier": "deterministic",
+   "pool": "render",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S128": {
+   "tier": "deterministic",
+   "pool": "render",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S129": {
+   "tier": "deterministic",
+   "pool": "render",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S130": {
+   "tier": "deterministic",
+   "pool": "render",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S131": {
+   "tier": "deterministic",
+   "pool": "render",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S132": {
+   "tier": "deterministic",
+   "pool": "render",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S133": {
+   "tier": "deterministic",
+   "pool": "render",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S134": {
+   "tier": "deterministic",
+   "pool": "render",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S135": {
+   "tier": "deterministic",
+   "pool": "render",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S136": {
+   "tier": "deterministic",
+   "pool": "render",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S137": {
+   "tier": "deterministic",
+   "pool": "render",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S138": {
+   "tier": "deterministic",
+   "pool": "animation",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S139": {
+   "tier": "local-cpu-model",
+   "pool": "animation",
+   "fallback": "deterministic",
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S140": {
+   "tier": "local-cpu-model",
+   "pool": "animation",
+   "fallback": "deterministic",
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S141": {
+   "tier": "large-hosted-model",
+   "pool": "video",
+   "fallback": "small-hosted-model",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S142": {
+   "tier": "deterministic",
+   "pool": "render",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S143": {
+   "tier": "deterministic",
+   "pool": "render",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S144": {
+   "tier": "deterministic",
+   "pool": "render",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S145": {
+   "tier": "local-cpu-model",
+   "pool": "voice",
+   "fallback": "deterministic",
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S146": {
+   "tier": "local-cpu-model",
+   "pool": "voice",
+   "fallback": "deterministic",
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S147": {
+   "tier": "local-cpu-model",
+   "pool": "voice",
+   "fallback": "deterministic",
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S148": {
+   "tier": "local-cpu-model",
+   "pool": "voice",
+   "fallback": "deterministic",
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S149": {
+   "tier": "local-cpu-model",
+   "pool": "voice",
+   "fallback": "deterministic",
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S150": {
+   "tier": "local-cpu-model",
+   "pool": "voice",
+   "fallback": "deterministic",
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S151": {
+   "tier": "local-cpu-model",
+   "pool": "voice",
+   "fallback": "deterministic",
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S152": {
+   "tier": "local-cpu-model",
+   "pool": "voice",
+   "fallback": "deterministic",
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S153": {
+   "tier": "deterministic",
+   "pool": "audio",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S154": {
+   "tier": "deterministic",
+   "pool": "audio",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S155": {
+   "tier": "deterministic",
+   "pool": "audio",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S156": {
+   "tier": "deterministic",
+   "pool": "audio",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S157": {
+   "tier": "deterministic",
+   "pool": "audio",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S158": {
+   "tier": "deterministic",
+   "pool": "audio",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S159": {
+   "tier": "deterministic",
+   "pool": "audio",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S160": {
+   "tier": "deterministic",
+   "pool": "audio",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S161": {
+   "tier": "deterministic",
+   "pool": "audio",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S162": {
+   "tier": "deterministic",
+   "pool": "qa",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S163": {
+   "tier": "deterministic",
+   "pool": "edit",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S164": {
+   "tier": "deterministic",
+   "pool": "edit",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S165": {
+   "tier": "deterministic",
+   "pool": "edit",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S166": {
+   "tier": "deterministic",
+   "pool": "edit",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S167": {
+   "tier": "deterministic",
+   "pool": "edit",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S168": {
+   "tier": "deterministic",
+   "pool": "edit",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S169": {
+   "tier": "deterministic",
+   "pool": "edit",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S170": {
+   "tier": "deterministic",
+   "pool": "edit",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S171": {
+   "tier": "local-cpu-model",
+   "pool": "edit",
+   "fallback": "deterministic",
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S172": {
+   "tier": "deterministic",
+   "pool": "edit",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S173": {
+   "tier": "deterministic",
+   "pool": "edit",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S174": {
+   "tier": "deterministic",
+   "pool": "edit",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S175": {
+   "tier": "deterministic",
+   "pool": "edit",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S176": {
+   "tier": "deterministic",
+   "pool": "edit",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S177": {
+   "tier": "deterministic",
+   "pool": "edit",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S178": {
+   "tier": "vision",
+   "pool": "qa",
+   "fallback": "deterministic",
+   "needs_account": false,
+   "blocked_by": "T-012"
+  },
+  "S179": {
+   "tier": "vision",
+   "pool": "qa",
+   "fallback": "deterministic",
+   "needs_account": false,
+   "blocked_by": "T-012"
+  },
+  "S180": {
+   "tier": "vision",
+   "pool": "qa",
+   "fallback": "deterministic",
+   "needs_account": false,
+   "blocked_by": "T-012"
+  },
+  "S181": {
+   "tier": "small-hosted-model",
+   "pool": "publish",
+   "fallback": "deterministic",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S182": {
+   "tier": "small-hosted-model",
+   "pool": "publish",
+   "fallback": "deterministic",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S183": {
+   "tier": "deterministic",
+   "pool": "publish",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S184": {
+   "tier": "local-cpu-model",
+   "pool": "publish",
+   "fallback": "deterministic",
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S185": {
+   "tier": "vision",
+   "pool": "publish",
+   "fallback": "deterministic",
+   "needs_account": false,
+   "blocked_by": "T-012"
+  },
+  "S186": {
+   "tier": "vision",
+   "pool": "qa",
+   "fallback": "deterministic",
+   "needs_account": false,
+   "blocked_by": "T-012"
+  },
+  "S187": {
+   "tier": "small-hosted-model",
+   "pool": "publish",
+   "fallback": "deterministic",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S188": {
+   "tier": "small-hosted-model",
+   "pool": "publish",
+   "fallback": "deterministic",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S189": {
+   "tier": "small-hosted-model",
+   "pool": "publish",
+   "fallback": "deterministic",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S190": {
+   "tier": "small-hosted-model",
+   "pool": "publish",
+   "fallback": "deterministic",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S191": {
+   "tier": "deterministic",
+   "pool": "publish",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S192": {
+   "tier": "deterministic",
+   "pool": "publish",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S193": {
+   "tier": "deterministic",
+   "pool": "publish",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S194": {
+   "tier": "deterministic",
+   "pool": "publish",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S195": {
+   "tier": "deterministic",
+   "pool": "publish",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S196": {
+   "tier": "vision",
+   "pool": "publish",
+   "fallback": "deterministic",
+   "needs_account": false,
+   "blocked_by": "T-012"
+  },
+  "S197": {
+   "tier": "deterministic",
+   "pool": "publish",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S198": {
+   "tier": "vision",
+   "pool": "qa",
+   "fallback": "deterministic",
+   "needs_account": false,
+   "blocked_by": "T-012"
+  },
+  "S199": {
+   "tier": "deterministic",
+   "pool": "publish",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S200": {
+   "tier": "deterministic",
+   "pool": "publish",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S201": {
+   "tier": "deterministic",
+   "pool": "publish",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S202": {
+   "tier": "deterministic",
+   "pool": "publish",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S203": {
+   "tier": "deterministic",
+   "pool": "publish",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S204": {
+   "tier": "deterministic",
+   "pool": "publish",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S205": {
+   "tier": "deterministic",
+   "pool": "publish",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S206": {
+   "tier": "deterministic",
+   "pool": "publish",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S207": {
+   "tier": "deterministic",
+   "pool": "publish",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S208": {
+   "tier": "small-hosted-model",
+   "pool": "publish",
+   "fallback": "deterministic",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S209": {
+   "tier": "local-cpu-model",
+   "pool": "publish",
+   "fallback": "deterministic",
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S210": {
+   "tier": "small-hosted-model",
+   "pool": "publish",
+   "fallback": "deterministic",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S211": {
+   "tier": "small-hosted-model",
+   "pool": "publish",
+   "fallback": "deterministic",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S212": {
+   "tier": "small-hosted-model",
+   "pool": "publish",
+   "fallback": "deterministic",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S213": {
+   "tier": "small-hosted-model",
+   "pool": "publish",
+   "fallback": "deterministic",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S214": {
+   "tier": "local-cpu-model",
+   "pool": "publish",
+   "fallback": "deterministic",
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S215": {
+   "tier": "small-hosted-model",
+   "pool": "publish",
+   "fallback": "deterministic",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S216": {
+   "tier": "small-hosted-model",
+   "pool": "publish",
+   "fallback": "deterministic",
+   "needs_account": true,
+   "blocked_by": "T-012"
+  },
+  "S217": {
+   "tier": "deterministic",
+   "pool": "analytics",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S218": {
+   "tier": "deterministic",
+   "pool": "analytics",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S219": {
+   "tier": "deterministic",
+   "pool": "analytics",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S220": {
+   "tier": "deterministic",
+   "pool": "analytics",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S221": {
+   "tier": "deterministic",
+   "pool": "analytics",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S222": {
+   "tier": "deterministic",
+   "pool": "analytics",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S223": {
+   "tier": "deterministic",
+   "pool": "analytics",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S224": {
+   "tier": "deterministic",
+   "pool": "analytics",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S225": {
+   "tier": "deterministic",
+   "pool": "analytics",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S226": {
+   "tier": "deterministic",
+   "pool": "analytics",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S227": {
+   "tier": "deterministic",
+   "pool": "analytics",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S228": {
+   "tier": "deterministic",
+   "pool": "analytics",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S229": {
+   "tier": "deterministic",
+   "pool": "analytics",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S230": {
+   "tier": "deterministic",
+   "pool": "analytics",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S231": {
+   "tier": "deterministic",
+   "pool": "analytics",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S232": {
+   "tier": "deterministic",
+   "pool": "analytics",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S233": {
+   "tier": "deterministic",
+   "pool": "analytics",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S234": {
+   "tier": "deterministic",
+   "pool": "analytics",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S235": {
+   "tier": "deterministic",
+   "pool": "ops",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S236": {
+   "tier": "deterministic",
+   "pool": "ops",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S237": {
+   "tier": "deterministic",
+   "pool": "ops",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S238": {
+   "tier": "deterministic",
+   "pool": "ops",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S239": {
+   "tier": "deterministic",
+   "pool": "ops",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S240": {
+   "tier": "deterministic",
+   "pool": "ops",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S241": {
+   "tier": "deterministic",
+   "pool": "ops",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S242": {
+   "tier": "deterministic",
+   "pool": "ops",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S243": {
+   "tier": "deterministic",
+   "pool": "ops",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S244": {
+   "tier": "deterministic",
+   "pool": "ops",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S245": {
+   "tier": "deterministic",
+   "pool": "ops",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S246": {
+   "tier": "deterministic",
+   "pool": "ops",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S247": {
+   "tier": "deterministic",
+   "pool": "ops",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S248": {
+   "tier": "deterministic",
+   "pool": "ops",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S249": {
+   "tier": "deterministic",
+   "pool": "ops",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S250": {
+   "tier": "deterministic",
+   "pool": "ops",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S251": {
+   "tier": "deterministic",
+   "pool": "ops",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S252": {
+   "tier": "deterministic",
+   "pool": "ops",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S253": {
+   "tier": "deterministic",
+   "pool": "ops",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S254": {
+   "tier": "deterministic",
+   "pool": "ops",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S255": {
+   "tier": "deterministic",
+   "pool": "ops",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S256": {
+   "tier": "deterministic",
+   "pool": "ops",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S257": {
+   "tier": "deterministic",
+   "pool": "ops",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S258": {
+   "tier": "deterministic",
+   "pool": "ops",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S259": {
+   "tier": "deterministic",
+   "pool": "ops",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S260": {
+   "tier": "deterministic",
+   "pool": "ops",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S261": {
+   "tier": "deterministic",
+   "pool": "ops",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S262": {
+   "tier": "deterministic",
+   "pool": "ops",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S263": {
+   "tier": "deterministic",
+   "pool": "ops",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S264": {
+   "tier": "deterministic",
+   "pool": "ops",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S265": {
+   "tier": "deterministic",
+   "pool": "ops",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S266": {
+   "tier": "deterministic",
+   "pool": "ops",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S267": {
+   "tier": "deterministic",
+   "pool": "ops",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S268": {
+   "tier": "deterministic",
+   "pool": "ops",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S269": {
+   "tier": "deterministic",
+   "pool": "ops",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  },
+  "S270": {
+   "tier": "deterministic",
+   "pool": "ops",
+   "fallback": null,
+   "needs_account": false,
+   "blocked_by": null
+  }
+ }
+}

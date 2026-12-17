@@ -1,0 +1,45 @@
+{
+ "_doc": "Render quality profiles (T-053). Selected by common.settings()['quality_profile']. Remotion CLI options per profile; 'scale' multiplies the 1080x1920 composition. standard = what the queue renders today (Remotion defaults: CRF 18, x264 medium, JPEG 80, AAC 320k). Benchmarks: experiments/benchmarks/render/README.md.",
+ "default": "standard",
+ "profiles": {
+  "draft": {
+   "description": "Fast preview: half resolution, fast encode. Not for publishing.",
+   "scale": 0.5,
+   "codec": "h264",
+   "crf": 28,
+   "x264_preset": "veryfast",
+   "image_format": "jpeg",
+   "jpeg_quality": 70,
+   "pixel_format": "yuv420p",
+   "audio_codec": "aac",
+   "audio_bitrate": "128k",
+   "concurrency": 4
+  },
+  "standard": {
+   "description": "Daily content: Remotion defaults, the settings the queue uses today.",
+   "scale": 1,
+   "codec": "h264",
+   "crf": 18,
+   "x264_preset": "medium",
+   "image_format": "jpeg",
+   "jpeg_quality": 80,
+   "pixel_format": "yuv420p",
+   "audio_codec": "aac",
+   "audio_bitrate": "320k",
+   "concurrency": 4
+  },
+  "cinematic": {
+   "description": "Higher quality encode for flagship episodes: lower CRF, slower x264 preset, near-lossless frame capture.",
+   "scale": 1,
+   "codec": "h264",
+   "crf": 15,
+   "x264_preset": "slow",
+   "image_format": "jpeg",
+   "jpeg_quality": 95,
+   "pixel_format": "yuv420p",
+   "audio_codec": "aac",
+   "audio_bitrate": "320k",
+   "concurrency": 4
+  }
+ }
+}

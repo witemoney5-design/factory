@@ -1,0 +1,191 @@
+[
+ {
+  "file": "/home/user/my-video/out/lotus/comedy-01-ghost-cafe.mp4",
+  "ok": false,
+  "failures": [
+   "integrated loudness -19.7 LUFS outside -14.0\u00b12.0"
+  ],
+  "warnings": [
+   "short black 0.00-0.17s (0.17s)"
+  ],
+  "measured": {
+   "size_mb": 18.34,
+   "duration_s": 38.4,
+   "width": 1080,
+   "height": 1920,
+   "fps": 30.0,
+   "video_codec": "h264",
+   "pix_fmt": "yuv420p",
+   "frames": 1152,
+   "video_duration_s": 38.4,
+   "video_bitrate_kbps": 3494,
+   "audio_codec": "aac",
+   "sample_rate": 48000,
+   "channels": 2,
+   "audio_duration_s": 38.4,
+   "audio_bitrate_kbps": 317,
+   "av_duration_diff_s": 0.0,
+   "integrated_lufs": -19.7,
+   "lra_lu": 0.0,
+   "true_peak_dbtp": -3.1,
+   "black_segments": [
+    {
+     "start": 0.0,
+     "end": 0.166667,
+     "duration": 0.166667
+    }
+   ],
+   "holds": [],
+   "decode_errors": []
+  },
+  "targets": {
+   "width": 1080,
+   "height": 1920,
+   "fps": 30,
+   "video_codec": "h264",
+   "pix_fmt": "yuv420p",
+   "audio_codec": "aac",
+   "require_audio": true,
+   "loudness_target_lufs": -14.0,
+   "loudness_tolerance_lu": 2.0,
+   "true_peak_max_dbtp": -1.0,
+   "av_duration_tolerance_s": 0.1,
+   "black_pix_th": 0.1,
+   "black_min_s": 0.1,
+   "black_max_s": 1.0,
+   "black_start_max_s": 0.5,
+   "freeze_noise": 0.001,
+   "freeze_min_s": 1.0,
+   "freeze_max_s": 6.0,
+   "max_size_mb": 500,
+   "min_duration_s": 5,
+   "max_duration_s": 180
+  }
+ },
+ {
+  "file": "/home/user/my-video/out/lotus/horror-01-knocks.mp4",
+  "ok": false,
+  "failures": [
+   "integrated loudness -18.1 LUFS outside -14.0\u00b12.0"
+  ],
+  "warnings": [
+   "short black 0.00-0.17s (0.17s)"
+  ],
+  "measured": {
+   "size_mb": 22.16,
+   "duration_s": 55.936,
+   "width": 1080,
+   "height": 1920,
+   "fps": 30.0,
+   "video_codec": "h264",
+   "pix_fmt": "yuv420p",
+   "frames": 1678,
+   "video_duration_s": 55.933,
+   "video_bitrate_kbps": 2843,
+   "audio_codec": "aac",
+   "sample_rate": 48000,
+   "channels": 2,
+   "audio_duration_s": 55.936,
+   "audio_bitrate_kbps": 317,
+   "av_duration_diff_s": 0.003,
+   "integrated_lufs": -18.1,
+   "lra_lu": 0.0,
+   "true_peak_dbtp": -2.9,
+   "black_segments": [
+    {
+     "start": 0.0,
+     "end": 0.166667,
+     "duration": 0.166667
+    }
+   ],
+   "holds": [],
+   "decode_errors": []
+  },
+  "targets": {
+   "width": 1080,
+   "height": 1920,
+   "fps": 30,
+   "video_codec": "h264",
+   "pix_fmt": "yuv420p",
+   "audio_codec": "aac",
+   "require_audio": true,
+   "loudness_target_lufs": -14.0,
+   "loudness_tolerance_lu": 2.0,
+   "true_peak_max_dbtp": -1.0,
+   "av_duration_tolerance_s": 0.1,
+   "black_pix_th": 0.1,
+   "black_min_s": 0.1,
+   "black_max_s": 1.0,
+   "black_start_max_s": 0.5,
+   "freeze_noise": 0.001,
+   "freeze_min_s": 1.0,
+   "freeze_max_s": 6.0,
+   "max_size_mb": 500,
+   "min_duration_s": 5,
+   "max_duration_s": 180
+  }
+ },
+ {
+  "file": "/home/user/my-video/out/lotus/scifi-01-tern.mp4",
+  "ok": false,
+  "failures": [
+   "integrated loudness -18.6 LUFS outside -14.0\u00b12.0"
+  ],
+  "warnings": [
+   "short black 0.00-0.17s (0.17s)"
+  ],
+  "measured": {
+   "size_mb": 28.5,
+   "duration_s": 54.571,
+   "width": 1080,
+   "height": 1920,
+   "fps": 30.0,
+   "video_codec": "h264",
+   "pix_fmt": "yuv420p",
+   "frames": 1637,
+   "video_duration_s": 54.567,
+   "video_bitrate_kbps": 3852,
+   "audio_codec": "aac",
+   "sample_rate": 48000,
+   "channels": 2,
+   "audio_duration_s": 54.571,
+   "audio_bitrate_kbps": 317,
+   "av_duration_diff_s": 0.004,
+   "integrated_lufs": -18.6,
+   "lra_lu": 0.0,
+   "true_peak_dbtp": -3.0,
+   "black_segments": [
+    {
+     "start": 0.0,
+     "end": 0.166667,
+     "duration": 0.166667
+    }
+   ],
+   "holds": [],
+   "decode_errors": []
+  },
+  "targets": {
+   "width": 1080,
+   "height": 1920,
+   "fps": 30,
+   "video_codec": "h264",
+   "pix_fmt": "yuv420p",
+   "audio_codec": "aac",
+   "require_audio": true,
+   "loudness_target_lufs": -14.0,
+   "loudness_tolerance_lu": 2.0,
+   "true_peak_max_dbtp": -1.0,
+   "av_duration_tolerance_s": 0.1,
+   "black_pix_th": 0.1,
+   "black_min_s": 0.1,
+   "black_max_s": 1.0,
+   "black_start_max_s": 0.5,
+   "freeze_noise": 0.001,
+   "freeze_min_s": 1.0,
+   "freeze_max_s": 6.0,
+   "max_size_mb": 500,
+   "min_duration_s": 5,
+   "max_duration_s": 180
+  }
+ }
+]

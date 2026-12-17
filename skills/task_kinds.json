@@ -1,0 +1,104 @@
+{
+ "story.write": [
+  "S055",
+  "S057",
+  "S058",
+  "S072"
+ ],
+ "story.compile": [
+  "S072",
+  "S092",
+  "S093",
+  "S094",
+  "S110"
+ ],
+ "image.plate": [
+  "S109",
+  "S119",
+  "S123"
+ ],
+ "image.pose": [
+  "S109",
+  "S114",
+  "S123"
+ ],
+ "image.expression": [
+  "S139",
+  "S114"
+ ],
+ "voice.narration": [
+  "S145",
+  "S147"
+ ],
+ "audio.mix": [
+  "S153",
+  "S155",
+  "S158",
+  "S159"
+ ],
+ "render.scene": [
+  "S127",
+  "S128"
+ ],
+ "render.episode": [
+  "S127",
+  "S163",
+  "S171",
+  "S172",
+  "S158"
+ ],
+ "qa.render": [
+  "S178",
+  "S179",
+  "S180"
+ ],
+ "package.video": [
+  "S181",
+  "S188",
+  "S192",
+  "S198"
+ ],
+ "publish.dry_run": [
+  "S202",
+  "S203",
+  "S204",
+  "S205"
+ ],
+ "analytics.report": [
+  "S217",
+  "S226",
+  "S234"
+ ],
+ "growth.plan": [
+  "S226",
+  "S230",
+  "S234"
+ ],
+ "ops.health": [
+  "S252",
+  "S262",
+  "S264"
+ ],
+ "ops.budget": [
+  "S259",
+  "S260"
+ ],
+ "business.report": [
+  "S268",
+  "S269",
+  "S233"
+ ],
+ "universe.world": [
+  "S042",
+  "S043",
+  "S072",
+  "S101",
+  "S106"
+ ],
+ "animation.speech": [
+  "S145",
+  "S140",
+  "S139",
+  "S138"
+ ]
+}

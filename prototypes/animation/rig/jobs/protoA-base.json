@@ -1,0 +1,15 @@
+{
+  "model": { "file": "models/animagine-xl-4.0-opt.safetensors", "config": "cagliostrolab/animagine-xl-4.0", "name": "Animagine XL 4.0 Opt", "license": "CreativeML Open RAIL++-M" },
+  "canon": "/home/user/factory/prototypes/storyteller/canon/lotus.json",
+  "defaults": {
+    "quality": "masterpiece, high score, great score, absurdres",
+    "negative": "1boy, multiple girls, child, chibi, long hair, very long hair, short hair, hood, hat, dress, skirt, hair ornament, hairclip, red coat, black coat, blonde hair, brown hair, white hair, red eyes, blue eyes, both eyes visible, open mouth, worst quality, low quality, bad anatomy, watermark, text",
+    "width": 768, "height": 1344, "steps": 26, "cfg": 5, "candidates": 2, "max_rounds": 2, "pass": 0.7
+  },
+  "shots": [
+    { "id": "protoA-base", "ip_reference": "characters/lotus/portrait.png", "ip_scale": 0.6, "reference": "characters/lotus/portrait.png", "heads": 1,
+      "prompt": "1girl, solo, black hair, medium hair, hair over one eye, green streaked hair, green eyes, white coat, black high collar, upper body, facing viewer, looking at viewer, light smile, closed mouth, holding lantern, glowing lantern, indoors, dim room, bookshelf, candle, window, night, rain, candlelight",
+      "require": ["1girl", "black hair", "green eyes", "upper body", "indoors"], "must": ["1girl"],
+      "identity": { "frame": "upper", "lantern": false } }
+  ]
+}

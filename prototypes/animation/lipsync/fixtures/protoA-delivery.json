@@ -1,0 +1,45 @@
+{
+ "about": "Prototype A delivery (T-059). Warm then ominous: the greeting runs near neutral pace, the turn ('Some are not.') and the hook slow to about the horror pace (0.90; the genre file says 0.88, nudged up to fit the 15 s brief), the warning a touch slower (0.88) (Lotus lowers her voice for big moments). Sentence ends get short pauses (horror pause_mult 1.4 x 0.20 s = 0.28 s), the beat before the turn a little longer, and the '...' a real pause (1.4 x 0.55 s = 0.77 s). Choices are design judgments (Assumption); the result is measured in narration.timing.json.",
+ "voice": "af_heart",
+ "genre": "horror",
+ "lead_in_s": 0.2,
+ "tail_s": 0.35,
+ "chunks": [
+  {
+   "text": "Hello, I'm Lotus.",
+   "speed": 1.0,
+   "pause_after_s": 0.28,
+   "mood": "warm"
+  },
+  {
+   "text": "I collect the stories nobody finished telling.",
+   "speed": 0.98,
+   "pause_after_s": 0.28,
+   "mood": "warm"
+  },
+  {
+   "text": "Some are kind.",
+   "speed": 0.95,
+   "pause_after_s": 0.22,
+   "mood": "knowing"
+  },
+  {
+   "text": "Some are not.",
+   "speed": 0.9,
+   "pause_after_s": 0.42,
+   "mood": "knowing"
+  },
+  {
+   "text": "Tonight's is about a door that only opens from the other side...",
+   "speed": 0.9,
+   "pause_after_s": 0.77,
+   "mood": "ominous"
+  },
+  {
+   "text": "so stay near my light, and whatever you hear, don't answer it.",
+   "speed": 0.88,
+   "pause_after_s": 0.0,
+   "mood": "ominous"
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "about": "Storytelling modes, episode openings, shot types and the screen-time budget for schema-2 stories. Owned by the ADVENTURE WRITER and CINEMATIC DIRECTOR; compile.py and continuity.py read it.",
+ "screen_share": {"min": 0.10, "max": 0.20, "rule": "Lotus is physically on screen 10-20% of runtime; the story's own characters and places fill 80-90%. She may narrate off screen at any time. Outside the range is a warning, not an error."},
+ "modes": {
+  "A": {"name": "Witness", "lotus": "watches events unfold at the edge of things and tells us what she saw; she does not intervene", "share": [0.10, 0.15], "fits": ["horror", "emotional", "myth-history"]},
+  "B": {"name": "Investigator", "lotus": "asks questions, follows clues, finds the object that unlocks the story", "share": [0.12, 0.20], "fits": ["mystery", "scifi", "series"]},
+  "C": {"name": "Participant", "lotus": "is pulled into events and has to act; still not the protagonist: she helps someone else's story turn", "share": [0.15, 0.20], "fits": ["dark-fantasy", "series", "comedy-adventure"]},
+  "D": {"name": "Historian", "lotus": "finds a relic in a ruin and tells what happened there; we go into the past and watch it (into-the-past transition)", "share": [0.10, 0.14], "fits": ["myth-history", "dark-fantasy", "emotional"]},
+  "E": {"name": "Traveler", "lotus": "passes through a world on her way elsewhere and catches one small story in passing", "share": [0.10, 0.15], "fits": ["comedy-adventure", "philosophical", "emotional"]},
+  "F": {"name": "Survivor", "lotus": "is in danger herself; the world's story and her escape are tangled together", "share": [0.15, 0.20], "fits": ["horror", "scifi", "dark-fantasy"]},
+  "G": {"name": "Guide", "lotus": "leads someone (a resident, a lost child, a ghost) through their own world to what they need to see", "share": [0.12, 0.18], "fits": ["emotional", "philosophical", "myth-history"]},
+  "H": {"name": "Memory", "lotus": "tells a story from one of her own earlier journeys, from the Stillhouse, with an ember in her hands", "share": [0.10, 0.14], "fits": ["series", "emotional", "philosophical"]}
+ },
+ "mode_rotation": "Never the same mode twice in a row; every mode at least once in any ten consecutive episodes.",
+ "openings": {
+  "new-doorway": "she steps through a frame into a world we have never seen",
+  "mid-adventure": "we cut in while she is already running, hiding or falling",
+  "stranger-speaks": "a character from the world speaks to her (and to us) before we see either of them",
+  "relic-first": "an object in close-up; the story is in it",
+  "archive-calls": "in the Stillhouse, a shelf lights up or a jar goes dark",
+  "in-the-past": "we start in the past and only later find Lotus listening in the present",
+  "aftermath": "the event is over; she arrives to the silence after it"
+ },
+ "opening_rotation": "Never the same opening twice in a row.",
+ "shot_types": {
+  "establishing": {"default_frame": ["extreme-wide", "wide"], "what": "the place, before anyone speaks"},
+  "wide": {"default_frame": ["wide"], "what": "people in their place"},
+  "medium": {"default_frame": ["cowboy"], "what": "a character doing something"},
+  "two-shot": {"default_frame": ["cowboy", "wide"], "what": "two characters in one frame"},
+  "close-up": {"default_frame": ["upper", "face"], "what": "a face, a feeling"},
+  "ots": {"default_frame": ["cowboy", "upper"], "what": "over one character's shoulder onto another; counts as screen time for the shoulder's owner if it is Lotus"},
+  "tracking": {"default_frame": ["wide", "cowboy"], "what": "moving with someone"},
+  "pov": {"default_frame": ["wide", "detail"], "what": "what a character sees"},
+  "insert": {"default_frame": ["detail"], "what": "an object, a clue"},
+  "reaction": {"default_frame": ["upper", "cowboy"], "what": "a character taking something in"}
+ },
+ "transition_types": ["travel-in", "travel-out", "into-past", "out-of-past"],
+ "understandability": "Every episode must work for a first-time viewer: the first time a name or invented term is spoken, the same line or beat says what it is (an apposition, 'I'm X', or the story's terms map). The host's own name needs no explanation.",
+ "always_known_terms": ["Lotus"]
+}

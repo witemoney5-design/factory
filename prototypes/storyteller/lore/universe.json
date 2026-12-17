@@ -1,16 +1,121 @@
 {
-  "universe": "The Lantern Archive",
-  "premise": "Every story that has ever been told leaves an ember. Lotus keeps them. She walks into stories while they are happening, so that someone remembers them, and carries one ember home in her lantern each time.",
-  "places": {
-    "stillhouse": { "what": "Her home between stories: a narrow lighthouse-like tower full of shelves of glass jars, each holding an ember. Rain outside, always night.", "prompt": "lighthouse interior, spiral staircase, shelves of glass jars with small glowing embers, wooden floor, rain on window, night, warm candlelight" },
-    "threshold":  { "what": "A door that opens onto whatever story is next. Seen only in series episodes.", "prompt": "old wooden door standing alone, light spilling from the gap, dark void, mist" }
+ "universe": "The Lantern Archive",
+ "premise": "Every story that has ever been told leaves an ember. Lotus keeps them. She walks into stories while they are happening, so that someone remembers them, and carries one ember home in her lantern each time. The Archive is an endless library between worlds: every world that has told a story has a shelf, and every shelf ends in a door. Lotus is its traveling host; each world's story belongs to its own people (owner direction 2026-12-17).",
+ "places": {
+  "stillhouse": {
+   "what": "Her home between stories: a narrow lighthouse-like tower full of shelves of glass jars, each holding an ember. Rain outside, always night.",
+   "prompt": "lighthouse interior, spiral staircase, shelves of glass jars with small glowing embers, wooden floor, rain on window, night, warm candlelight"
   },
-  "recurring": {
-    "ember":   { "rule": "Each video ends with an ember drifting into her lantern. The ember count increases by one per published video (shown small, bottom corner).", "line": "Another one for the lantern." },
-    "moth":    { "rule": "A pale moth appears once in every video, never pointed out. Viewers who spot it are the community's in-joke.", "visual": "small pale white moth" },
-    "the_hush":{ "rule": "Something that erases stories nobody remembers. Never seen whole; appears as missing words, blank pages, sudden silence, a frame where the colour drains. Main threat of the episodic series; in standalones only a hint once every few videos." },
-    "her_eye": { "rule": "Her right eye is always covered by her hair. Long-running mystery: it is said to see how every story ends. It is never shown. Canon visual must not change." },
-    "lantern": { "rule": "The flame changes colour with the story's mood (canon lantern_moods). Only the flame and its glow change; the lantern body and her coat do not." }
+  "threshold": {
+   "what": "A door that opens onto whatever story is next. Seen only in series episodes.",
+   "prompt": "old wooden door standing alone, light spilling from the gap, dark void, mist"
   },
-  "continuity_state": { "ember_count": 0, "open_threads": [], "series": {} }
+  "archive-stacks": {
+   "what": "The endless stacks of the Lantern Archive. Every world has a shelf and every shelf ends in a small door; dark shelves are worlds the Hush has eaten.",
+   "prompt": "endless library, towering wooden bookshelves vanishing upward into darkness, spiral ladders, small doors set into the ends of shelves, floating dust, warm lamps, night"
+  },
+  "halloway": {
+   "what": "Small overcast town erased by the Hush in episodes 1-3, restored in ep 3. Recurring locations below; reuse these prompts so the town looks the same across episodes.",
+   "prompt": "small town main street, overcast, shop signs completely blank, empty pavement",
+   "locations": {
+    "halloway-street": "small town main street, overcast, shop signs completely blank, empty pavement",
+    "blank-graves": "village graveyard, gravestones with no writing, mist, grey sky",
+    "tamsin-steps": "front steps of a small house at dusk, open handwritten notebook lying on the step, porch light, blank house number",
+    "edda-lane": "narrow cobbled lane at night, row of old iron street lamps all unlit, one small cottage at the far end with its door ajar, mist",
+    "edda-kitchen": "small old cottage kitchen at night, wooden table, an unlit old lantern on the table, a handwritten paper note pinned to the wall above it, dust, cold moonlight through window",
+    "halloway-square": "small town square at night, stone steps up to an old clock, iron street lamps, shop signs above the square, light rain"
+   },
+   "note": "Notebook prompt for tamsin-steps adopted as canonical (merged 2026-12-17)."
+  }
+ },
+ "recurring": {
+  "ember": {
+   "rule": "Each video ends with an ember drifting into her lantern. The ember count increases by one per published video (shown small, bottom corner).",
+   "line": "Another one for the lantern."
+  },
+  "moth": {
+   "rule": "A pale moth appears once in every video, never pointed out. Viewers who spot it are the community's in-joke. Secret (never said on screen): the moth is the only thing that crosses worlds with her uninvited.",
+   "visual": "small pale white moth"
+  },
+  "the_hush": {
+   "rule": "Something that erases stories nobody remembers. Never seen whole; appears as missing words, blank pages, sudden silence, a frame where the colour drains. Main threat of the episodic series; in standalones only a hint once every few videos. Ink fades where the Hush feeds. A name or story stays only when someone else says it to you: a story needs a listener as well as a teller. A lost name can be given back by someone who heard it."
+  },
+  "her_eye": {
+   "rule": "Her right eye is always covered by her hair. Long-running mystery: it is said to see how every story ends. It is never shown. Canon visual must not change. Looking costs her something she has not named. The eye shows more than she asks for (it showed her own ending). Used once (Embers 3): ep 3: Lotus lifts her hair once to see how Halloway ends. Shown only as her voice over plates with Lotus absent (beats 4-5); she lets her hair fall before she appears again. The eye is still never shown."
+  },
+  "lantern": {
+   "rule": "The flame changes colour with the story's mood (canon lantern_moods). Only the flame and its glow change; the lantern body and her coat do not. Lotus can light another lantern from her flame. She had never done it before ep 3. A flame given is not an ember: the ember count is unaffected. A lit twin lantern lets its holder keep a place's stories (Tamsin, Halloway). The lantern is also how she travels (universe/rules/travel.json)."
+  },
+  "twin_lanterns": {
+   "rule": "At least one other lantern exactly like Lotus's exists (Edda Vane's). Visual: same lantern body as canon, flame unlit until ep 3, then amber. Do not draw anyone else holding it on screen.",
+   "status": "open mystery"
+  },
+  "shut_eye_sun": {
+   "rule": "A small sun with one eye, shut. First painted in the corner of Morrow's sunrise (lotus-city-01). Never named on screen; show it in at least two more worlds before anyone names it.",
+   "visual": "small painted symbol of a sun with a single closed eye in its centre",
+   "status": "open mystery"
+  }
+ },
+ "continuity_state": {
+  "ember_count": 0,
+  "open_threads": [
+   "Lotus has forgotten before: the note in her own handwriting",
+   "Edda Vane's lantern, now lit and carried by Tamsin",
+   "the eye showed Lotus her own ending",
+   "What did Morrow bury, and who are 'we'?",
+   "the sun with its eye shut, painted in the corner of the sunrise"
+  ],
+  "series": {
+   "embers": {
+    "episodes_written": 3,
+    "arc": "Halloway (episodes 1-3), closed in ep 3",
+    "threads_closed": {
+     "Lotus cannot remember her own name": "ep 2: Tamsin reads it back from her notebook ('Lotus. Carries a lantern. Kind.')",
+     "the Hush is erasing Halloway": "ep 3: Tamsin reads all 312 names aloud in the square, the town listens, the signs fill in",
+     "Tamsin's fading name": "ep 3: the town says her name back to her"
+    },
+    "threads_opened": {
+     "Lotus has forgotten before": "ep 2 cliffhanger: a note in her handwriting, 'If you are reading this, you forgot again.' Ep 3: she was in Halloway about forty years ago",
+     "Edda Vane's lantern": "ep 2: an exact twin of Lotus's lantern, cold. Ep 3: lit from Lotus's flame and given to Tamsin. Who made it, and why Edda had it, is open",
+     "the eye showed Lotus her own ending": "ep 3: the covered eye showed her how Halloway ends, then her own ending. Not told to anyone"
+    },
+    "teasers": [
+     "Ep 4, Forty Years Ago: Lotus searches the Stillhouse for the ember she carried out of Halloway the first time, and finds its jar empty.",
+     "Ep 5, The Story Nobody Tells: the Hush leaves Halloway and follows the one story Lotus has never told anyone: her own."
+    ]
+   },
+   "lantern-archive": {
+    "episodes_written": 1,
+    "arc": "Morrow (episode 1 open)",
+    "threads_opened": {
+     "morrow-buried-sun": "lotus-city-01",
+     "shut-eye-sun": "lotus-city-01"
+    },
+    "teasers": [
+     "Morrow, Below: Lotus and Oriel go down into the Undercroft to find what is still rising."
+    ]
+   }
+  },
+  "ember_count_note": "Published videos only; raised at publication by the owner's workflow. Written episodes do not count.",
+  "database": "The canonical universe database (worlds, characters, timeline, mysteries, objects) is prototypes/storyteller/universe/data/. This file keeps the narrative lore; the DB keeps the facts."
+ },
+ "characters": {
+  "tamsin": {
+   "what": "A girl of Halloway who wrote everyone's name in a notebook (312 names) and read them all aloud each night. Wrote her own name on her hand because nobody said it to her. Now carries Edda's lantern and tells Halloway its stories.",
+   "on_screen": "never drawn; implied by her notebook, steps and voice in narration (the pipeline only generates Lotus as a character)"
+  },
+  "edda_vane": {
+   "what": "Halloway's lamplighter and storyteller; the first person the Hush took, after the town stopped listening. Kept Lotus's note for about forty years by reading it aloud. Owned a lantern identical to Lotus's. Her fate is open.",
+   "on_screen": "never drawn; her lane, kitchen and lantern stand in for her"
+  },
+  "_note": "Full records, voices and status live in universe/data/characters.json; this is a summary."
+ },
+ "moth_log": {
+  "ep2": "beat 3, tamsin-steps wide",
+  "ep3": "beat 3, edda-kitchen cowboy",
+  "lotus-city-01": "beat 4, morrow-gallery wide"
+ },
+ "merged": [
+  "proposed-embers-02-03.json (2026-12-17)"
+ ]
 }

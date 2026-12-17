@@ -1,0 +1,47 @@
+[
+ {
+  "id": "lotus-tamsin",
+  "a": "lotus",
+  "b": "tamsin",
+  "kind": "friend",
+  "since": "series-embers-01",
+  "status": "active",
+  "note": "Tamsin gave Lotus her name back; Lotus gave Tamsin a flame."
+ },
+ {
+  "id": "lotus-edda",
+  "a": "lotus",
+  "b": "edda-vane",
+  "kind": "unknown",
+  "since": "series-embers-02",
+  "status": "unresolved",
+  "note": "Edda kept Lotus's note for forty years."
+ },
+ {
+  "id": "tamsin-edda",
+  "a": "tamsin",
+  "b": "edda-vane",
+  "kind": "successor",
+  "since": "series-embers-03",
+  "status": "active",
+  "note": "Tamsin carries Edda's lantern."
+ },
+ {
+  "id": "lotus-oriel",
+  "a": "lotus",
+  "b": "oriel",
+  "kind": "ally",
+  "since": "lotus-city-01",
+  "status": "active",
+  "note": "He showed her the painting."
+ },
+ {
+  "id": "oriel-voice",
+  "a": "oriel",
+  "b": "morrow-voice",
+  "kind": "subject",
+  "since": "lotus-city-01",
+  "status": "strained",
+  "note": "He has obeyed the Wardens all his life."
+ }
+]

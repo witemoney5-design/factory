@@ -1,0 +1,511 @@
+{
+ "archive-keeper": {
+  "id": "archive-keeper",
+  "name": "Archive keeper (canonical)",
+  "kind": "canonical",
+  "worlds": [
+   "lantern-archive",
+   "halloway"
+  ],
+  "climates": [
+   "any"
+  ],
+  "tech_range": [
+   0,
+   7
+  ],
+  "prompt": {
+   "full": "open long white coat, green trim, black high collar, black pants, black boots",
+   "cowboy": "open long white coat, green trim, black high collar, black pants",
+   "upper": "open long white coat, green trim, black high collar"
+  },
+  "negative_add": [],
+  "negative_remove": [],
+  "colour_profile": {
+   "dominant": "white",
+   "green_accent": "coat trim and lining"
+  },
+  "signature": {
+   "green_accent": true,
+   "lantern": true,
+   "high_collar": true
+  },
+  "gates": {
+   "coat": "as canon",
+   "coat_colour": "as canon (coat_white)",
+   "green_accents": "as canon (accent_green)",
+   "no_contamination": "as canon (coat_neutral)"
+  },
+  "gate_status": "passes current gates (it is the calibrated reference)",
+  "reference_sheet": "prototypes/studio/characters/lotus/reference.png",
+  "notes": "The coat she wears in the Stillhouse. Every crossing back to the Archive returns her to it."
+ },
+ "morrow-greatcoat": {
+  "id": "morrow-greatcoat",
+  "name": "Morrow greatcoat",
+  "kind": "world",
+  "worlds": [
+   "morrow"
+  ],
+  "climates": [
+   "cold temperate"
+  ],
+  "tech_range": [
+   2,
+   4
+  ],
+  "prompt": {
+   "full": "long ivory greatcoat, short shoulder cape, green coat lining, green trim, black high collar, black gloves, black pants, black boots",
+   "cowboy": "long ivory greatcoat, short shoulder cape, green trim, black high collar, black gloves",
+   "upper": "ivory greatcoat with short shoulder cape, green trim, black high collar"
+  },
+  "negative_add": [
+   "hood up"
+  ],
+  "negative_remove": [],
+  "colour_profile": {
+   "dominant": "white",
+   "green_accent": "lining and trim"
+  },
+  "signature": {
+   "green_accent": true,
+   "lantern": true,
+   "high_collar": true
+  },
+  "gates": {
+   "coat": "tags white coat / long coat",
+   "coat_colour": "coat_white (ivory still near-white)",
+   "green_accents": "accent_green",
+   "no_contamination": "coat_neutral; warm lamplight tint must stay within the 12% budget"
+  },
+  "gate_status": "designed to pass the current gates (white-dominant with green trim); assumption, not yet rendered or measured",
+  "reference_sheet": null,
+  "notes": "A lamplit-city variant of her coat: a shoulder cape and gloves against the cold stone. Pale on purpose: in a city of small amber lights she reads as the one cold, clean shape on screen."
+ },
+ "medieval-traveler": {
+  "id": "medieval-traveler",
+  "name": "Medieval traveller",
+  "kind": "archetype",
+  "worlds": [],
+  "climates": [
+   "temperate",
+   "cold temperate",
+   "alpine"
+  ],
+  "tech_range": [
+   1,
+   3
+  ],
+  "prompt": {
+   "full": "long hooded travelling cloak with hood down, green cloak lining, linen tunic, leather belt with pouches, dark trousers, leather boots, black high collar",
+   "cowboy": "long travelling cloak with hood down, green cloak lining, leather belt, black high collar",
+   "upper": "travelling cloak with hood down, green lining, black high collar"
+  },
+  "negative_add": [
+   "hood up",
+   "armor"
+  ],
+  "negative_remove": [
+   "hood"
+  ],
+  "colour_profile": {
+   "dominant": "earth brown",
+   "green_accent": "cloak lining"
+  },
+  "signature": {
+   "green_accent": true,
+   "lantern": true,
+   "high_collar": true
+  },
+  "gates": {
+   "coat": "needs tags 'cloak'",
+   "coat_colour": "coat_white must be off",
+   "green_accents": "accent_green",
+   "no_contamination": "needs a per-outfit dominant-colour check"
+  },
+  "gate_status": "needs per-outfit gates",
+  "reference_sheet": null,
+  "notes": "Hood is always down: hair, sidelocks and the covered eye must stay visible."
+ },
+ "cyberpunk-explorer": {
+  "id": "cyberpunk-explorer",
+  "name": "Neon-city explorer",
+  "kind": "archetype",
+  "worlds": [],
+  "climates": [
+   "any"
+  ],
+  "tech_range": [
+   6,
+   6
+  ],
+  "prompt": {
+   "full": "black high-collar techwear jacket, glowing green seam lines, cropped white inner jacket, black cargo pants, black boots",
+   "cowboy": "black high-collar techwear jacket, glowing green seam lines, cropped white inner jacket",
+   "upper": "black high-collar techwear jacket, glowing green seam lines"
+  },
+  "negative_add": [
+   "visor",
+   "helmet",
+   "mask"
+  ],
+  "negative_remove": [
+   "black coat"
+  ],
+  "colour_profile": {
+   "dominant": "black",
+   "green_accent": "glowing seams"
+  },
+  "signature": {
+   "green_accent": true,
+   "lantern": true,
+   "high_collar": true
+  },
+  "gates": {
+   "coat": "tags 'jacket'",
+   "coat_colour": "off (dark outfit)",
+   "green_accents": "accent_green (seams)",
+   "no_contamination": "off: neon light is the point; replace with a hue-cast limit on skin"
+  },
+  "gate_status": "needs per-outfit gates",
+  "reference_sheet": null,
+  "notes": "No visor or mask: her face is never covered."
+ },
+ "space-explorer": {
+  "id": "space-explorer",
+  "name": "Space explorer",
+  "kind": "archetype",
+  "worlds": [],
+  "climates": [
+   "artificial",
+   "vacuum"
+  ],
+  "tech_range": [
+   7,
+   7
+  ],
+  "prompt": {
+   "full": "white fitted flight suit, green piping, black high collar, utility harness, black boots",
+   "cowboy": "white fitted flight suit, green piping, black high collar, utility harness",
+   "upper": "white flight suit, green piping, black high collar"
+  },
+  "negative_add": [
+   "helmet",
+   "space helmet",
+   "visor"
+  ],
+  "negative_remove": [],
+  "colour_profile": {
+   "dominant": "white",
+   "green_accent": "piping"
+  },
+  "signature": {
+   "green_accent": true,
+   "lantern": true,
+   "high_collar": true
+  },
+  "gates": {
+   "coat": "tags 'bodysuit' instead of coat",
+   "coat_colour": "coat_white",
+   "green_accents": "accent_green",
+   "no_contamination": "coat_neutral"
+  },
+  "gate_status": "needs per-outfit gates (coat tag only)",
+  "reference_sheet": null,
+  "notes": "No helmet: the lantern's light lets her breathe in any world (travel rule)."
+ },
+ "victorian-investigator": {
+  "id": "victorian-investigator",
+  "name": "Gaslight investigator",
+  "kind": "archetype",
+  "worlds": [],
+  "climates": [
+   "temperate",
+   "cold temperate"
+  ],
+  "tech_range": [
+   4,
+   4
+  ],
+  "prompt": {
+   "full": "long dark green frock coat, white cravat, black high collar, grey waistcoat, black trousers, black boots, leather gloves",
+   "cowboy": "long dark green frock coat, white cravat, black high collar, grey waistcoat",
+   "upper": "dark green frock coat, white cravat, black high collar"
+  },
+  "negative_add": [
+   "top hat",
+   "deerstalker"
+  ],
+  "negative_remove": [
+   "hat"
+  ],
+  "colour_profile": {
+   "dominant": "dark green",
+   "green_accent": "the coat itself"
+  },
+  "signature": {
+   "green_accent": true,
+   "lantern": true,
+   "high_collar": true
+  },
+  "gates": {
+   "coat": "tags 'coat'",
+   "coat_colour": "off",
+   "green_accents": "accent_green (strongly)",
+   "no_contamination": "needs a per-outfit check"
+  },
+  "gate_status": "needs per-outfit gates",
+  "reference_sheet": null,
+  "notes": "No hat on screen."
+ },
+ "winter-traveler": {
+  "id": "winter-traveler",
+  "name": "Winter traveller",
+  "kind": "archetype",
+  "worlds": [],
+  "climates": [
+   "polar",
+   "alpine"
+  ],
+  "tech_range": [
+   0,
+   7
+  ],
+  "prompt": {
+   "full": "long padded white winter coat, green fur-lined trim, black high collar, green scarf, mittens, black fur boots",
+   "cowboy": "long padded white winter coat, green fur-lined trim, green scarf, black high collar",
+   "upper": "padded white winter coat, green scarf, black high collar"
+  },
+  "negative_add": [
+   "hood up",
+   "earmuffs",
+   "beanie"
+  ],
+  "negative_remove": [],
+  "colour_profile": {
+   "dominant": "white",
+   "green_accent": "scarf and trim"
+  },
+  "signature": {
+   "green_accent": true,
+   "lantern": true,
+   "high_collar": true
+  },
+  "gates": {
+   "coat": "as canon",
+   "coat_colour": "coat_white",
+   "green_accents": "accent_green",
+   "no_contamination": "coat_neutral (snow light is cold blue: check the tint budget)"
+  },
+  "gate_status": "likely passes current gates; recalibrate hair_mass (scarf adds dark pixels near the shoulders only if dark)",
+  "reference_sheet": null,
+  "notes": "No hat or hood up."
+ },
+ "desert-wanderer": {
+  "id": "desert-wanderer",
+  "name": "Desert wanderer",
+  "kind": "archetype",
+  "worlds": [],
+  "climates": [
+   "arid"
+  ],
+  "tech_range": [
+   0,
+   6
+  ],
+  "prompt": {
+   "full": "loose white desert robes, green sash, sheer wrap around the neck, black high collar, sandals over black wraps",
+   "cowboy": "loose white desert robes, green sash, sheer neck wrap, black high collar",
+   "upper": "white desert robes, sheer neck wrap, black high collar"
+  },
+  "negative_add": [
+   "turban",
+   "veil over face",
+   "headscarf"
+  ],
+  "negative_remove": [],
+  "colour_profile": {
+   "dominant": "white",
+   "green_accent": "sash"
+  },
+  "signature": {
+   "green_accent": true,
+   "lantern": true,
+   "high_collar": true
+  },
+  "gates": {
+   "coat": "tags 'robe'",
+   "coat_colour": "coat_white",
+   "green_accents": "accent_green",
+   "no_contamination": "coat_neutral (desert amber light: tint budget)"
+  },
+  "gate_status": "needs per-outfit gates (coat tag only)",
+  "reference_sheet": null,
+  "notes": "Nothing on her head: hair and the covered eye stay visible."
+ },
+ "royal-court": {
+  "id": "royal-court",
+  "name": "Royal court",
+  "kind": "archetype",
+  "worlds": [],
+  "climates": [
+   "any"
+  ],
+  "tech_range": [
+   1,
+   5
+  ],
+  "prompt": {
+   "full": "long white court gown with green embroidery, black high collar, long sleeves, green sash",
+   "cowboy": "white court gown with green embroidery, black high collar, green sash",
+   "upper": "white court gown bodice with green embroidery, black high collar"
+  },
+  "negative_add": [
+   "crown",
+   "tiara"
+  ],
+  "negative_remove": [
+   "dress"
+  ],
+  "colour_profile": {
+   "dominant": "white",
+   "green_accent": "embroidery and sash"
+  },
+  "signature": {
+   "green_accent": true,
+   "lantern": true,
+   "high_collar": true
+  },
+  "gates": {
+   "coat": "tags 'dress' or 'gown' instead of coat",
+   "coat_colour": "coat_white",
+   "green_accents": "accent_green",
+   "no_contamination": "coat_neutral"
+  },
+  "gate_status": "needs per-outfit gates (coat tag; canon negative bans 'dress')",
+  "reference_sheet": null,
+  "notes": "She is a guest, never royalty: no crown."
+ },
+ "underwater": {
+  "id": "underwater",
+  "name": "Deep-water diver",
+  "kind": "archetype",
+  "worlds": [],
+  "climates": [
+   "underwater"
+  ],
+  "tech_range": [
+   0,
+   7
+  ],
+  "prompt": {
+   "full": "white fitted diving suit, green fin-like trim, black high collar, floating hair, black boots",
+   "cowboy": "white fitted diving suit, green fin-like trim, black high collar, floating hair",
+   "upper": "white diving suit, green trim, black high collar, floating hair"
+  },
+  "negative_add": [
+   "diving helmet",
+   "goggles",
+   "mask",
+   "bubbles over face"
+  ],
+  "negative_remove": [],
+  "colour_profile": {
+   "dominant": "white",
+   "green_accent": "trim"
+  },
+  "signature": {
+   "green_accent": true,
+   "lantern": true,
+   "high_collar": true
+  },
+  "gates": {
+   "coat": "tags 'bodysuit'",
+   "coat_colour": "coat_white",
+   "green_accents": "accent_green",
+   "no_contamination": "off: water light is blue-green by design; use a skin-cast limit"
+  },
+  "gate_status": "needs per-outfit gates; hair_length geometry fails with floating hair (measure in still water or disable)",
+  "reference_sheet": null,
+  "notes": "No helmet: the lantern lets her breathe."
+ },
+ "modern-casual": {
+  "id": "modern-casual",
+  "name": "Modern casual",
+  "kind": "archetype",
+  "worlds": [],
+  "climates": [
+   "any"
+  ],
+  "tech_range": [
+   5,
+   6
+  ],
+  "prompt": {
+   "full": "long white trench coat over a black turtleneck, green scarf, black jeans, black boots",
+   "cowboy": "long white trench coat over a black turtleneck, green scarf",
+   "upper": "white trench coat, black turtleneck, green scarf"
+  },
+  "negative_add": [
+   "cap",
+   "headphones"
+  ],
+  "negative_remove": [],
+  "colour_profile": {
+   "dominant": "white",
+   "green_accent": "scarf"
+  },
+  "signature": {
+   "green_accent": true,
+   "lantern": true,
+   "high_collar": true
+  },
+  "gates": {
+   "coat": "as canon",
+   "coat_colour": "coat_white",
+   "green_accents": "accent_green",
+   "no_contamination": "coat_neutral"
+  },
+  "gate_status": "likely passes current gates; untested",
+  "reference_sheet": null,
+  "notes": "The turtleneck stands in for the high collar."
+ },
+ "supernatural-investigator": {
+  "id": "supernatural-investigator",
+  "name": "Night investigator",
+  "kind": "archetype",
+  "worlds": [],
+  "climates": [
+   "any"
+  ],
+  "tech_range": [
+   3,
+   6
+  ],
+  "prompt": {
+   "full": "long white coat with many small pockets, green trim, black high collar, satchel of charms and chalk, black pants, black boots",
+   "cowboy": "long white coat with many small pockets, green trim, black high collar, satchel",
+   "upper": "white coat with small pockets, green trim, black high collar"
+  },
+  "negative_add": [],
+  "negative_remove": [],
+  "colour_profile": {
+   "dominant": "white",
+   "green_accent": "trim"
+  },
+  "signature": {
+   "green_accent": true,
+   "lantern": true,
+   "high_collar": true
+  },
+  "gates": {
+   "coat": "as canon",
+   "coat_colour": "coat_white",
+   "green_accents": "accent_green",
+   "no_contamination": "coat_neutral"
+  },
+  "gate_status": "likely passes current gates; untested",
+  "reference_sheet": null,
+  "notes": "For horror and haunting worlds."
+ }
+}

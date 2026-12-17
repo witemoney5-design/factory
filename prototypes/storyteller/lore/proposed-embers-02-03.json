@@ -1,5 +1,5 @@
 {
- "about": "Proposed lore and continuity changes introduced by Embers episodes 2 and 3 (series-embers-02, series-embers-03). Not merged: universe.json is untouched. Merge by hand after the current build finishes.",
+ "about": "MERGED into universe.json and universe/data/ on 2026-12-17 (T-063). Kept for history; do not edit.",
  "continuity_state": {
   "ember_count": {
    "change": "+1 at publication of each episode (ep 2: +1, ep 3: +1)",

@@ -1,0 +1,83 @@
+{
+ "ember": {
+  "id": "ember",
+  "name": "ember",
+  "description": "Each world's story leaves an ember; one drifts into her lantern at the end of every video.",
+  "visual": "small glowing ember drifting into a lantern",
+  "meaning": "a story remembered",
+  "secret": null,
+  "spoken_name_allowed": true,
+  "explain": "the spark of a story Lotus carries home",
+  "appearances": [
+   {
+    "story": "every video",
+    "world": null
+   }
+  ]
+ },
+ "moth": {
+  "id": "moth",
+  "name": "the moth",
+  "description": "A pale moth appears once in every video, never pointed out.",
+  "visual": "small pale white moth",
+  "meaning": "community in-joke",
+  "secret": "the only thing that crosses worlds with her uninvited",
+  "spoken_name_allowed": false,
+  "explain": null,
+  "appearances": [
+   {
+    "story": "every video",
+    "world": null
+   }
+  ]
+ },
+ "green-lantern": {
+  "id": "green-lantern",
+  "name": "Lotus's lantern",
+  "description": "Her lantern; the flame colour follows the story's mood.",
+  "visual": "glowing green lantern",
+  "meaning": "travel, memory, light",
+  "secret": null,
+  "spoken_name_allowed": true,
+  "explain": "her lantern",
+  "appearances": [
+   {
+    "story": "every video",
+    "world": null
+   }
+  ]
+ },
+ "shut-eye-sun": {
+  "id": "shut-eye-sun",
+  "name": "the sun with its eye shut",
+  "description": "A small sun drawn with one eye in the middle, closed.",
+  "visual": "small painted symbol of a sun with a single closed eye in its centre",
+  "meaning": "unknown",
+  "secret": "see mysteries.json shut-eye-sun",
+  "spoken_name_allowed": false,
+  "explain": "a small painted mark: a sun with one eye, shut",
+  "appearances": [
+   {
+    "story": "lotus-city-01",
+    "world": "morrow",
+    "shot": "beat 4, shot 3"
+   }
+  ]
+ },
+ "blank-page": {
+  "id": "blank-page",
+  "name": "blank pages",
+  "description": "Where the Hush feeds: blank signs, blank pages, colour draining.",
+  "visual": "blank signs, blank pages",
+  "meaning": "the Hush",
+  "secret": null,
+  "spoken_name_allowed": true,
+  "explain": null,
+  "appearances": [
+   {
+    "story": "series-embers-01",
+    "world": "halloway"
+   }
+  ]
+ }
+}

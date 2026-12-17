@@ -1,0 +1,196 @@
+{
+ "the-hush": {
+  "id": "the-hush",
+  "question": "What is the Hush, and what does it want?",
+  "status": "open",
+  "scope": "universe",
+  "world": "lantern-archive",
+  "opened_in": "series-embers-01",
+  "closed_in": null,
+  "clues": [
+   {
+    "text": "it eats stories nobody tells any more",
+    "story": "series-embers-01"
+   },
+   {
+    "text": "a name stays only when someone else says it to you",
+    "story": "series-embers-02"
+   }
+  ],
+  "answer": null,
+  "explain": "something that erases stories nobody tells any more",
+  "payoff_window": "long arc"
+ },
+ "her-eye": {
+  "id": "her-eye",
+  "question": "What does Lotus's covered eye see, and what does looking cost her?",
+  "status": "open",
+  "scope": "universe",
+  "world": "lantern-archive",
+  "opened_in": "series-embers-01",
+  "closed_in": null,
+  "clues": [
+   {
+    "text": "it is said to see how every story ends",
+    "story": "series-embers-01"
+   },
+   {
+    "text": "it showed her how Halloway ends, and then her own ending",
+    "story": "series-embers-03"
+   }
+  ],
+  "answer": null,
+  "explain": "her right eye, always hidden under her hair",
+  "payoff_window": "never fully; the eye is never shown"
+ },
+ "lotus-name": {
+  "id": "lotus-name",
+  "question": "Lotus cannot remember her own name",
+  "status": "closed",
+  "scope": "arc",
+  "world": "halloway",
+  "opened_in": "series-embers-01",
+  "closed_in": "series-embers-02",
+  "clues": [
+   {
+    "text": "Tamsin reads it back from her notebook: 'Lotus. Carries a lantern. Kind.'",
+    "story": "series-embers-02"
+   }
+  ],
+  "answer": "Tamsin had written it down",
+  "explain": null,
+  "payoff_window": "closed"
+ },
+ "halloway-erasure": {
+  "id": "halloway-erasure",
+  "question": "Can Halloway be saved from the Hush?",
+  "status": "closed",
+  "scope": "arc",
+  "world": "halloway",
+  "opened_in": "series-embers-01",
+  "closed_in": "series-embers-03",
+  "clues": [
+   {
+    "text": "Tamsin reads all 312 names aloud in the square",
+    "story": "series-embers-03"
+   }
+  ],
+  "answer": "the town listened, and the signs filled in",
+  "explain": null,
+  "payoff_window": "closed"
+ },
+ "tamsin-name": {
+  "id": "tamsin-name",
+  "question": "Tamsin's name is fading",
+  "status": "closed",
+  "scope": "arc",
+  "world": "halloway",
+  "opened_in": "series-embers-01",
+  "closed_in": "series-embers-03",
+  "clues": [],
+  "answer": "the town says her name back to her",
+  "explain": null,
+  "payoff_window": "closed"
+ },
+ "forgotten-before": {
+  "id": "forgotten-before",
+  "question": "Lotus has forgotten before. What, and why?",
+  "status": "open",
+  "scope": "universe",
+  "world": "halloway",
+  "opened_in": "series-embers-02",
+  "closed_in": null,
+  "clues": [
+   {
+    "text": "a note in her own handwriting: 'If you are reading this, you forgot again.'",
+    "story": "series-embers-02"
+   },
+   {
+    "text": "she was in Halloway about forty years ago",
+    "story": "series-embers-03"
+   }
+  ],
+  "answer": null,
+  "explain": "she once left herself a note, and forgot she had",
+  "payoff_window": "long arc"
+ },
+ "twin-lantern": {
+  "id": "twin-lantern",
+  "question": "Who made Edda Vane's lantern, the twin of Lotus's, and why did Edda have it?",
+  "status": "open",
+  "scope": "universe",
+  "world": "halloway",
+  "opened_in": "series-embers-02",
+  "closed_in": null,
+  "clues": [
+   {
+    "text": "an exact twin of Lotus's lantern, cold",
+    "story": "series-embers-02"
+   },
+   {
+    "text": "lit from Lotus's flame and given to Tamsin",
+    "story": "series-embers-03"
+   }
+  ],
+  "answer": null,
+  "explain": "another lantern exactly like hers",
+  "payoff_window": "long arc"
+ },
+ "own-ending": {
+  "id": "own-ending",
+  "question": "What did the eye show Lotus about her own ending?",
+  "status": "open",
+  "scope": "universe",
+  "world": "halloway",
+  "opened_in": "series-embers-03",
+  "closed_in": null,
+  "clues": [],
+  "answer": null,
+  "explain": "something she saw and told no one",
+  "payoff_window": "series finale"
+ },
+ "morrow-buried-sun": {
+  "id": "morrow-buried-sun",
+  "question": "What did Morrow bury three hundred years ago, why, and who are 'we'?",
+  "status": "open",
+  "scope": "world",
+  "world": "morrow",
+  "opened_in": "lotus-city-01",
+  "closed_in": null,
+  "clues": [
+   {
+    "text": "the oldest painting in Morrow shows a sunrise over the same towers",
+    "story": "lotus-city-01"
+   },
+   {
+    "text": "the voice says 'We buried it'",
+    "story": "lotus-city-01"
+   },
+   {
+    "text": "the cobblestones are warm and glow gold from below",
+    "story": "lotus-city-01"
+   }
+  ],
+  "answer": "Secret (Mystery Architect only): the Lampwardens' ancestors buried the sun under the city to hide it from something that hunts light across worlds; they have kept the reason, but not the courage, for three hundred years. Pay off over 2-3 Morrow episodes.",
+  "explain": "Morrow's missing sun",
+  "payoff_window": "2-3 episodes"
+ },
+ "shut-eye-sun": {
+  "id": "shut-eye-sun",
+  "question": "Who paints a sun with its eye shut, and why does it turn up in more than one world?",
+  "status": "open",
+  "scope": "universe",
+  "world": "morrow",
+  "opened_in": "lotus-city-01",
+  "closed_in": null,
+  "clues": [
+   {
+    "text": "in the corner of Morrow's sunrise painting",
+    "story": "lotus-city-01"
+   }
+  ],
+  "answer": "Secret (Mystery Architect only): the mark of whoever teaches worlds to hide their light; it echoes Lotus's own covered eye. Show it in at least two more worlds before anyone names it.",
+  "explain": "a small painted mark: a sun with one eye, shut",
+  "payoff_window": "long arc"
+ }
+}

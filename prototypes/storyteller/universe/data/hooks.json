@@ -1,0 +1,85 @@
+{
+ "morrow-below": {
+  "id": "morrow-below",
+  "pitch": "Lotus and Oriel go down into the Undercroft to find what is still rising.",
+  "mode": "F",
+  "opening": "mid-adventure",
+  "worlds": [
+   "morrow"
+  ],
+  "characters": [
+   "oriel",
+   "morrow-voice"
+  ],
+  "mysteries": [
+   "morrow-buried-sun"
+  ],
+  "status": "outlined"
+ },
+ "forty-years-ago": {
+  "id": "forty-years-ago",
+  "pitch": "Embers 4: Lotus searches the Stillhouse for the ember she carried out of Halloway the first time, and finds its jar empty.",
+  "mode": "H",
+  "opening": "archive-calls",
+  "worlds": [
+   "lantern-archive",
+   "halloway"
+  ],
+  "characters": [
+   "lotus"
+  ],
+  "mysteries": [
+   "forgotten-before"
+  ],
+  "status": "idea"
+ },
+ "story-nobody-tells": {
+  "id": "story-nobody-tells",
+  "pitch": "Embers 5: the Hush leaves Halloway and follows the one story Lotus has never told anyone: her own.",
+  "mode": "C",
+  "opening": "mid-adventure",
+  "worlds": [
+   "lantern-archive"
+  ],
+  "characters": [
+   "lotus",
+   "tamsin"
+  ],
+  "mysteries": [
+   "the-hush",
+   "own-ending"
+  ],
+  "status": "idea"
+ },
+ "second-shut-eye": {
+  "id": "second-shut-eye",
+  "pitch": "In a world that has nothing to do with Morrow, Lotus finds the sun with its eye shut carved above a sealed well. She does not say what she is thinking.",
+  "mode": "A",
+  "opening": "relic-first",
+  "worlds": [],
+  "characters": [
+   "lotus"
+  ],
+  "mysteries": [
+   "shut-eye-sun"
+  ],
+  "status": "idea"
+ },
+ "oriel-returns": {
+  "id": "oriel-returns",
+  "pitch": "Oriel opens a shutter onto the sky, the first in three hundred years, and is arrested by the Lampwardens.",
+  "mode": "A",
+  "opening": "stranger-speaks",
+  "worlds": [
+   "morrow"
+  ],
+  "characters": [
+   "oriel",
+   "morrow-voice"
+  ],
+  "mysteries": [
+   "morrow-buried-sun"
+  ],
+  "status": "idea"
+ }
+}

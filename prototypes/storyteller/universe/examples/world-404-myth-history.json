@@ -1,0 +1,327 @@
+{
+ "id": "rookhaven",
+ "name": "Rookhaven",
+ "status": "generated",
+ "origin": "worldgen",
+ "kind": "world",
+ "genre": "myth-history",
+ "seed": 404,
+ "summary": "Rookhaven: halls carved into blue glacier ice, lit from inside in sharp mountain peaks above a sea of clouds. Gunpowder and print technology, high magic. The main square of Rookhaven is crowded with stone people.",
+ "explain": "a land among sharp mountain peaks above a sea of clouds",
+ "geography": {
+  "terrain": "mountain",
+  "climate": "alpine",
+  "water": "glacial streams; a sea of cloud below",
+  "scale": "one city and its hinterland",
+  "landmarks": [
+   "a cave hung with prayer cloths",
+   "a monastery above the clouds"
+  ]
+ },
+ "architecture": {
+  "style": "halls carved into blue glacier ice, lit from inside",
+  "materials": [
+   "ice",
+   "whalebone",
+   "felt"
+  ],
+  "landmark": "a great hall carved inside a glacier"
+ },
+ "civilization": {
+  "people": "Rookhavenians",
+  "governance": "the Temple: priests who keep the calendar and the law",
+  "population": "several hundred thousand",
+  "economy": "clockwork and instruments; ice harvesting and whale-oil"
+ },
+ "culture": {
+  "values": [
+   "patience",
+   "order"
+  ],
+  "rituals": [
+   "trees are planted for grandchildren never met",
+   "every citizen's day is written in a public ledger"
+  ],
+  "taboos": [
+   "harvesting before the elders say",
+   "being late"
+  ],
+  "arts": [
+   "slow-grown living sculpture",
+   "clockwork music boxes"
+  ],
+  "language": "sibilant sounds (s, sh, z...)"
+ },
+ "technology": {
+  "level": 3,
+  "level_name": "gunpowder-and-print",
+  "notable": [
+   "clockwork and instruments",
+   "ice harvesting and whale-oil"
+  ],
+  "light_sources": [
+   "oil street lamps",
+   "candles",
+   "lanterns",
+   "spell-lamps"
+  ]
+ },
+ "clothing": {
+  "materials": [
+   "thick wool",
+   "felt",
+   "sheepskin"
+  ],
+  "silhouette": "doublets, long skirts, cloaks and wide hats",
+  "palette": [
+   "#5a9a5a",
+   "#5a6a8a"
+  ],
+  "accessories": [
+   "tools of the clockmaker",
+   "clockwork music boxes"
+  ]
+ },
+ "weather": {
+  "pattern": "snow",
+  "sky": "low white sky",
+  "seasons": "yes"
+ },
+ "history": [
+  {
+   "era": "the founding",
+   "years_ago": 510,
+   "event": "Rookhavenians came to sharp mountain peaks above a sea of clouds 510 years ago, following the river."
+  },
+  {
+   "era": "the long peace",
+   "years_ago": 330,
+   "event": "The Temple kept the peace for centuries, and Rookhaven grew proud."
+  },
+  {
+   "era": "the turning",
+   "years_ago": 170,
+   "event": "Then, 170 years ago, came the first sign that the main square of Rookhaven is crowded with stone people, and the old records stop."
+  },
+  {
+   "era": "now",
+   "years_ago": 0,
+   "event": "The main square of Rookhaven is crowded with stone people. The broken treaty with the creatures is coming to a head."
+  }
+ ],
+ "lighting": {
+  "key": "low golden sun, long shadows; soft cold bounce light",
+  "practicals": [
+   "oil street lamps",
+   "candles",
+   "lanterns"
+  ],
+  "time_of_day": "golden-hour",
+  "mood": "awe"
+ },
+ "atmosphere": {
+  "particles": [
+   "snow"
+  ],
+  "air": "glacial streams; a sea of cloud below",
+  "mood_words": [
+   "awe",
+   "snow",
+   "gunpowder"
+  ]
+ },
+ "soundscape": {
+  "bed_tags": [
+   "high wind",
+   "distant bells",
+   "muffled wind",
+   "echoing drips"
+  ],
+  "sfx_tags": [
+   "bleating",
+   "whooshing wingbeats",
+   "patience ritual"
+  ],
+  "library": {
+   "bed": [
+    "wind",
+    "choir-pad"
+   ],
+   "sfx": [
+    "bell",
+    "sting",
+    "tick"
+   ]
+  },
+  "silence": "before the turn, the bed drops out entirely"
+ },
+ "supernatural": {
+  "magic_level": "high",
+  "rules": [
+   {
+    "rule": "A promise spoken aloud binds; breaking it turns the breaker to stone.",
+    "cost": "the stone people stand in the square, and their families still visit them",
+    "visual": "a square full of stone figures"
+   }
+  ],
+  "anomaly": "the main square of Rookhaven is crowded with stone people"
+ },
+ "conflicts": [
+  {
+   "name": "the broken treaty with the creatures",
+   "sides": [
+    "the people",
+    "the sky-rays"
+   ],
+   "stakes": "the border between them"
+  },
+  {
+   "name": "a hungry winter",
+   "sides": [
+    "the storehouse keepers",
+    "the hungry"
+   ],
+   "stakes": "who eats"
+  }
+ ],
+ "hidden_mysteries": [
+  {
+   "secret": "The great hall carved inside a glacier was built to keep something in, not out.",
+   "clues": [
+    "the locks on the great hall carved inside a glacier are on the outside",
+    "the oldest songs end on the word 'stay'",
+    "sky-rays will not go near it"
+   ]
+  }
+ ],
+ "creatures": [
+  {
+   "name": "cloud-sheep",
+   "kind": "sheep",
+   "role": "livestock",
+   "habitat": "mountain",
+   "look": "sheep with fleece so light they float on a tether",
+   "sound": "bleating"
+  },
+  {
+   "name": "sky-rays",
+   "kind": "flying ray",
+   "role": "neighbour",
+   "habitat": "mountain",
+   "look": "huge manta-like flyers with translucent wings",
+   "sound": "whooshing wingbeats"
+  }
+ ],
+ "archetypes": [
+  {
+   "role": "the one who never knew",
+   "name": "Chosmesh",
+   "occupation": "clockmaker",
+   "want": "to understand what everyone else accepts",
+   "fear": "that the old story is true",
+   "speech": "plain, quick, curious",
+   "look": "adult clockmaker, silver hair, violet eyes, doublets in felt",
+   "voice_suggestion": "am_onyx",
+   "prompt": "1boy, solo, original, mature, silver hair, violet eyes, doublets, thick wool"
+  },
+  {
+   "role": "the keeper of the secret",
+   "name": "Soshaiz",
+   "occupation": "a member of the Temple",
+   "want": "to keep Rookhaven as it is",
+   "fear": "what happens if the secret gets out",
+   "speech": "slow, formal, never quite answers",
+   "look": "middle-aged a member of the Temple, black hair, brown eyes, doublets in felt",
+   "voice_suggestion": "bm_lewis",
+   "prompt": "1boy, solo, original, mature, black hair, brown eyes, doublets, sheepskin"
+  },
+  {
+   "role": "the one who pushes back",
+   "name": "Chish",
+   "occupation": "ice-cutter",
+   "want": "to win the broken treaty with the creatures",
+   "fear": "being forgotten",
+   "speech": "sharp, funny, impatient",
+   "look": "young adult ice-cutter, grey hair, violet eyes, doublets in thick wool",
+   "voice_suggestion": "af_kore",
+   "prompt": "1girl, solo, original, adult, grey hair, violet eyes, doublets, thick wool"
+  },
+  {
+   "role": "the elder who remembers",
+   "name": "Mimoz",
+   "occupation": "elder",
+   "want": "to tell someone before it is too late",
+   "fear": "being right about the past",
+   "speech": "rambling, warm, suddenly precise",
+   "look": "old elder, grey hair, brown eyes, doublets in sheepskin",
+   "voice_suggestion": "af_bella",
+   "prompt": "1girl, solo, original, mature, grey hair, brown eyes, doublets, sheepskin"
+  }
+ ],
+ "palette": [
+  "#4a3020",
+  "#5a6a8a",
+  "#e8eef4",
+  "#e0a050",
+  "#5a9a5a"
+ ],
+ "plates": {
+  "rookhaven-establishing": "sharp mountain peaks above a sea of clouds, thin air, steep stone stairs, a cave hung with prayer cloths, halls carved into blue ice, glowing from within, falling snow, low golden sun",
+  "rookhaven-street": "halls carved into blue ice, glowing from within, oil street lamps, candles, falling snow, mountain town",
+  "rookhaven-interior": "interior of halls carved into blue glacier ice, ice, whalebone, felt, slow-grown living sculpture, oil street lamps",
+  "rookhaven-wilds": "sharp mountain peaks above a sea of clouds, thin air, steep stone stairs, a monastery above the clouds, falling snow",
+  "rookhaven-secret": "hidden place beneath great hall carved inside a glacier, ice, darkness, one faint light, dust",
+  "rookhaven-relic": "close-up of an old object on a worn surface, slow-grown living sculpture, oil street lamps, dust, depth of field"
+ },
+ "visual": {
+  "style": "anime background, cinematic lighting, detailed, atmospheric, low golden sun",
+  "negative": "gore, modern brand logos, modern, car, phone"
+ },
+ "lotus": {
+  "outfit": "winter-traveler",
+  "outfit_reason": "alpine climate",
+  "arrival": "threshold-door",
+  "departure": "door-closes"
+ },
+ "beyond_episode": "Beyond what Lotus sees: a hungry winter goes on in another district; ice harvesting and whale-oil carries on at every hour; and the Temple meet in a room nobody else has entered.",
+ "story_seeds": [
+  {
+   "mode": "G",
+   "opening": "stranger-speaks",
+   "premise": "Chosmesh, clockmaker, asks Lotus the question nobody in Rookhaven is allowed to ask: why the main square of Rookhaven is crowded with stone people."
+  },
+  {
+   "mode": "A",
+   "opening": "relic-first",
+   "premise": "Soshaiz is the last person who knows the truth about the great hall carved inside a glacier, and wants Lotus to carry it away before the broken treaty with the creatures ends it."
+  },
+  {
+   "mode": "A",
+   "opening": "stranger-speaks",
+   "premise": "Lotus arrives in the middle of a hungry winter; Chish hides her, and pays for it."
+  }
+ ],
+ "_gen": {
+  "geography": "cloud-peaks",
+  "tech": 3,
+  "magic": 3,
+  "weather": "snow",
+  "architecture": "ice-halls",
+  "governance": "temple",
+  "economy": [
+   "clockwork",
+   "ice"
+  ],
+  "supernatural": "binding-word",
+  "conflicts": [
+   "creature-treaty",
+   "hunger"
+  ],
+  "creatures": [
+   "cloud-sheep",
+   "sky-rays"
+  ],
+  "tod": "golden-hour",
+  "phonology": "sibilant"
+ }
+}

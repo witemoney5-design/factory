@@ -1,0 +1,330 @@
+{
+ "id": "lampford",
+ "name": "Lampford",
+ "status": "generated",
+ "origin": "worldgen",
+ "kind": "world",
+ "genre": "horror",
+ "seed": 303,
+ "summary": "Lampford: wooden houses on tall stilts joined by walkways in mangrove delta. Electric technology, low magic. Every person in Lampford dreamed the same dream last night.",
+ "explain": "a city among mangrove delta",
+ "geography": {
+  "terrain": "wetland, coast",
+  "climate": "tropical",
+  "water": "brown channels through mangroves",
+  "scale": "a scatter of towns",
+  "landmarks": [
+   "a tree older than the city",
+   "a market built on boats"
+  ]
+ },
+ "architecture": {
+  "style": "wooden houses on tall stilts joined by walkways",
+  "materials": [
+   "tarred timber",
+   "rope",
+   "reed thatch"
+  ],
+  "landmark": "a meeting house on the tallest stilts"
+ },
+ "civilization": {
+  "people": "Lampfordi",
+  "governance": "the Wardens: an old council that keeps one vital thing (water, light, the walls)",
+  "population": "a few thousand",
+  "economy": "spice, dye and timber; fishing and smoking fish"
+ },
+ "culture": {
+  "values": [
+   "remembrance",
+   "hospitality"
+  ],
+  "rituals": [
+   "the names of the dead are read aloud at every meal",
+   "any stranger is fed before they are asked their name"
+  ],
+  "taboos": [
+   "throwing away anything with writing on it",
+   "closing a door on a guest"
+  ],
+  "arts": [
+   "memory quilts sewn from the clothes of the dead",
+   "songs sung only for guests"
+  ],
+  "language": "hard sounds (k, g, d...)"
+ },
+ "technology": {
+  "level": 5,
+  "level_name": "electric",
+  "notable": [
+   "spice, dye and timber",
+   "fishing and smoking fish"
+  ],
+  "light_sources": [
+   "electric bulbs",
+   "street lights",
+   "neon signs"
+  ]
+ },
+ "clothing": {
+  "materials": [
+   "light cotton",
+   "palm fibre",
+   "silk"
+  ],
+  "silhouette": "tailored jackets and practical work clothes",
+  "palette": [
+   "#7a5ab0",
+   "#b8a070"
+  ],
+  "accessories": [
+   "tools of the dye-maker",
+   "songs sung only for guests"
+  ]
+ },
+ "weather": {
+  "pattern": "monsoon",
+  "sky": "torrential grey",
+  "seasons": "yes"
+ },
+ "history": [
+  {
+   "era": "the founding",
+   "years_ago": 180,
+   "event": "Lampford was founded 180 years ago by Kebran, who was never buried, because nobody found the body."
+  },
+  {
+   "era": "the long peace",
+   "years_ago": 90,
+   "event": "The Wardens kept the peace for centuries, and Lampford grew proud."
+  },
+  {
+   "era": "the turning",
+   "years_ago": 80,
+   "event": "Then, 80 years ago, came the beginning of the strike, and the old records stop."
+  },
+  {
+   "era": "now",
+   "years_ago": 0,
+   "event": "Every person in Lampford dreamed the same dream last night. The strike is coming to a head."
+  }
+ ],
+ "lighting": {
+  "key": "night, deep shadows, practical lights only; dim green-grey",
+  "practicals": [
+   "electric bulbs",
+   "street lights",
+   "neon signs"
+  ],
+  "time_of_day": "night",
+  "mood": "dread"
+ },
+ "atmosphere": {
+  "particles": [
+   "heavy rain"
+  ],
+  "air": "brown channels through mangroves",
+  "mood_words": [
+   "dread",
+   "monsoon",
+   "electric"
+  ]
+ },
+ "soundscape": {
+  "bed_tags": [
+   "insects",
+   "water lapping",
+   "frogs",
+   "torrential rain",
+   "creaking planks",
+   "water under the floor"
+  ],
+  "sfx_tags": [
+   "faint chiming",
+   "clattering legs",
+   "remembrance ritual"
+  ],
+  "library": {
+   "bed": [
+    "rain",
+    "hum"
+   ],
+   "sfx": [
+    "bell",
+    "buzz",
+    "static",
+    "sting",
+    "thunder"
+   ]
+  },
+  "silence": "before the turn, the bed drops out entirely"
+ },
+ "supernatural": {
+  "magic_level": "low",
+  "rules": [
+   {
+    "rule": "Everyone in the town dreams the same dream each night.",
+    "cost": "whoever dreams something different is exiled",
+    "visual": "everyone waking at the same moment"
+   }
+  ],
+  "anomaly": "every person in Lampford dreamed the same dream last night"
+ },
+ "conflicts": [
+  {
+   "name": "the strike",
+   "sides": [
+    "the workers",
+    "the owners"
+   ],
+   "stakes": "wages, and a secret the owners keep in the mill"
+  },
+  {
+   "name": "a hungry winter",
+   "sides": [
+    "the storehouse keepers",
+    "the hungry"
+   ],
+   "stakes": "who eats"
+  }
+ ],
+ "hidden_mysteries": [
+  {
+   "secret": "The Wardens have been the same people for 180 years; they do not age, and they do not want anyone to notice.",
+   "clues": [
+    "an old painting of the Wardens shows faces still seen today",
+    "no member of the Wardens has ever been seen to eat",
+    "their names are in the founding records"
+   ]
+  }
+ ],
+ "creatures": [
+  {
+   "name": "glass-shell snails",
+   "kind": "mollusc",
+   "role": "pest",
+   "habitat": "wetland",
+   "look": "snails with clear glass shells",
+   "sound": "faint chiming"
+  },
+  {
+   "name": "cart-crabs",
+   "kind": "crustacean",
+   "role": "pest",
+   "habitat": "wetland",
+   "look": "crabs as big as carts with salt-crusted shells",
+   "sound": "clattering legs"
+  }
+ ],
+ "archetypes": [
+  {
+   "role": "the one who never knew",
+   "name": "Korn",
+   "occupation": "dye-maker",
+   "want": "to understand what everyone else accepts",
+   "fear": "that the old story is true",
+   "speech": "plain, quick, curious",
+   "look": "adult dye-maker, dark brown hair, violet eyes, tailored jackets and practical work clothes in silk",
+   "voice_suggestion": "bf_alice",
+   "prompt": "1girl, solo, original, mature, dark brown hair, violet eyes, tailored jackets and practical work clothes, silk"
+  },
+  {
+   "role": "the keeper of the secret",
+   "name": "Besterd",
+   "occupation": "a member of the Wardens",
+   "want": "to keep Lampford as it is",
+   "fear": "what happens if the secret gets out",
+   "speech": "slow, formal, never quite answers",
+   "look": "middle-aged a member of the Wardens, red hair, green eyes, tailored jackets and practical work clothes in light cotton",
+   "voice_suggestion": "af_bella",
+   "prompt": "1girl, solo, original, mature, red hair, green eyes, tailored jackets and practical work clothes, light cotton"
+  },
+  {
+   "role": "the one who pushes back",
+   "name": "Barx",
+   "occupation": "net-mender",
+   "want": "to win the strike",
+   "fear": "being forgotten",
+   "speech": "sharp, funny, impatient",
+   "look": "young adult net-mender, black hair, violet eyes, tailored jackets and practical work clothes in silk",
+   "voice_suggestion": "am_onyx",
+   "prompt": "1boy, solo, original, adult, black hair, violet eyes, tailored jackets and practical work clothes, light cotton"
+  },
+  {
+   "role": "the elder who remembers",
+   "name": "Tardosk",
+   "occupation": "elder",
+   "want": "to tell someone before it is too late",
+   "fear": "being right about the past",
+   "speech": "rambling, warm, suddenly precise",
+   "look": "old elder, copper hair, hazel eyes, tailored jackets and practical work clothes in silk",
+   "voice_suggestion": "bm_daniel",
+   "prompt": "1boy, solo, original, mature, copper hair, hazel eyes, tailored jackets and practical work clothes, silk"
+  }
+ ],
+ "palette": [
+  "#0b0d14",
+  "#b8a070",
+  "#3a5a3a",
+  "#f0e0b0",
+  "#7a5ab0"
+ ],
+ "plates": {
+  "lampford-establishing": "mangrove delta, tangled roots over brown water, humid green canopy, a tree older than the city, wooden houses on stilts over water, plank walkways, monsoon downpour, night",
+  "lampford-street": "wooden houses on stilts over water, plank walkways, electric bulbs, street lights, monsoon downpour, wetland town",
+  "lampford-interior": "interior of wooden houses on tall stilts joined by walkways, tarred timber, rope, reed thatch, memory quilts sewn from the clothes of the dead, electric bulbs",
+  "lampford-wilds": "mangrove delta, tangled roots over brown water, humid green canopy, a market built on boats, monsoon downpour",
+  "lampford-secret": "hidden place beneath meeting house on the tallest stilts, tarred timber, darkness, one faint light, dust",
+  "lampford-relic": "close-up of an old object on a worn surface, memory quilts sewn from the clothes of the dead, electric bulbs, dust, depth of field"
+ },
+ "visual": {
+  "style": "anime background, cinematic lighting, detailed, atmospheric, night",
+  "negative": "gore, modern brand logos"
+ },
+ "lotus": {
+  "outfit": "supernatural-investigator",
+  "outfit_reason": "haunting",
+  "arrival": "threshold-door",
+  "departure": "door-closes"
+ },
+ "beyond_episode": "Beyond what Lotus sees: a hungry winter goes on in another district; fishing and smoking fish carries on at every hour; and the Wardens meet in a room nobody else has entered.",
+ "story_seeds": [
+  {
+   "mode": "F",
+   "opening": "relic-first",
+   "premise": "Korn, dye-maker, asks Lotus the question nobody in Lampford is allowed to ask: why every person in Lampford dreamed the same dream last night."
+  },
+  {
+   "mode": "F",
+   "opening": "new-doorway",
+   "premise": "Besterd is the last person who knows the truth about the meeting house on the tallest stilts, and wants Lotus to carry it away before the strike ends it."
+  },
+  {
+   "mode": "F",
+   "opening": "stranger-speaks",
+   "premise": "Lotus arrives in the middle of a hungry winter; Barx hides her, and pays for it."
+  }
+ ],
+ "_gen": {
+  "geography": "mangrove-delta",
+  "tech": 5,
+  "magic": 1,
+  "weather": "monsoon",
+  "architecture": "stilt-town",
+  "governance": "wardens",
+  "economy": [
+   "spice",
+   "fishing"
+  ],
+  "supernatural": "shared-dream",
+  "conflicts": [
+   "strike",
+   "hunger"
+  ],
+  "creatures": [
+   "glass-shell snails",
+   "cart-crabs"
+  ],
+  "tod": "night",
+  "phonology": "hard"
+ }
+}

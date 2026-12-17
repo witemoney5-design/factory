@@ -1,0 +1,327 @@
+{
+ "id": "saltspire",
+ "name": "Saltspire",
+ "status": "generated",
+ "origin": "worldgen",
+ "kind": "world",
+ "genre": "dark-fantasy",
+ "seed": 101,
+ "summary": "Saltspire: pointed arches, buttresses, spires and stained glass in ancient forest. Gunpowder and print technology, high magic. Nobody in Saltspire tells a stranger their real name.",
+ "explain": "a land among ancient forest",
+ "geography": {
+  "terrain": "forest",
+  "climate": "temperate",
+  "water": "black streams under roots",
+  "scale": "a scatter of towns",
+  "landmarks": [
+   "a ring of white mushrooms",
+   "a tree hollow as large as a hall"
+  ]
+ },
+ "architecture": {
+  "style": "pointed arches, buttresses, spires and stained glass",
+  "materials": [
+   "grey stone",
+   "lead",
+   "stained glass"
+  ],
+  "landmark": "a cathedral too large for the town"
+ },
+ "civilization": {
+  "people": "Saltspiri",
+  "governance": "the Readers: scholars who hold the only libraries",
+  "population": "a few thousand",
+  "economy": "pilgrims and the inns that feed them; clockwork and instruments"
+ },
+ "culture": {
+  "values": [
+   "ancestors",
+   "craft"
+  ],
+  "rituals": [
+   "ancestors are asked before any marriage, harvest or war",
+   "every child makes one object that is buried with them"
+  ],
+  "taboos": [
+   "speaking ill of the dead",
+   "buying what you could make"
+  ],
+  "arts": [
+   "ancestor masks",
+   "inlay and carving"
+  ],
+  "language": "hard sounds (k, g, d...)"
+ },
+ "technology": {
+  "level": 3,
+  "level_name": "gunpowder-and-print",
+  "notable": [
+   "pilgrims and the inns that feed them",
+   "clockwork and instruments"
+  ],
+  "light_sources": [
+   "oil street lamps",
+   "candles",
+   "lanterns",
+   "spell-lamps"
+  ]
+ },
+ "clothing": {
+  "materials": [
+   "wool",
+   "linen",
+   "leather"
+  ],
+  "silhouette": "doublets, long skirts, cloaks and wide hats",
+  "palette": [
+   "#c04a3a",
+   "#6a8a5a"
+  ],
+  "accessories": [
+   "tools of the innkeeper",
+   "inlay and carving"
+  ]
+ },
+ "weather": {
+  "pattern": "drizzle",
+  "sky": "low grey",
+  "seasons": "yes"
+ },
+ "history": [
+  {
+   "era": "the founding",
+   "years_ago": 450,
+   "event": "Saltspiri came to ancient forest 450 years ago, following the last of the herds."
+  },
+  {
+   "era": "the long peace",
+   "years_ago": 240,
+   "event": "The Readers kept the peace for centuries, and Saltspire grew proud."
+  },
+  {
+   "era": "the turning",
+   "years_ago": 200,
+   "event": "200 years ago came the beginning of the forbidden archive. The Readers have spoken of it only once since."
+  },
+  {
+   "era": "now",
+   "years_ago": 0,
+   "event": "Nobody in Saltspire tells a stranger their real name. The forbidden archive is coming to a head."
+  }
+ ],
+ "lighting": {
+  "key": "night, deep shadows, practical lights only; soft grey",
+  "practicals": [
+   "oil street lamps",
+   "candles",
+   "lanterns"
+  ],
+  "time_of_day": "night",
+  "mood": "beauty before danger"
+ },
+ "atmosphere": {
+  "particles": [
+   "fine rain"
+  ],
+  "air": "black streams under roots",
+  "mood_words": [
+   "beauty before danger",
+   "drizzle",
+   "gunpowder"
+  ]
+ },
+ "soundscape": {
+  "bed_tags": [
+   "leaves",
+   "owls",
+   "a creek",
+   "light rain",
+   "stone echo"
+  ],
+  "sfx_tags": [
+   "purring",
+   "faint chiming",
+   "ancestors ritual"
+  ],
+  "library": {
+   "bed": [
+    "wind",
+    "drone"
+   ],
+   "sfx": [
+    "sting",
+    "tick"
+   ]
+  },
+  "silence": "before the turn, the bed drops out entirely"
+ },
+ "supernatural": {
+  "magic_level": "high",
+  "rules": [
+   {
+    "rule": "Speaking someone's true name calls them to you across any distance.",
+    "cost": "each calling erases one memory of the caller's own",
+    "visual": "the name hangs in the air as faint light"
+   }
+  ],
+  "anomaly": "nobody in Saltspire tells a stranger their real name"
+ },
+ "conflicts": [
+  {
+   "name": "the forbidden archive",
+   "sides": [
+    "the keepers of the archive",
+    "those who want to read it"
+   ],
+   "stakes": "what really happened at the founding"
+  },
+  {
+   "name": "the broken treaty with the creatures",
+   "sides": [
+    "the people",
+    "the glass-shell snails"
+   ],
+   "stakes": "the border between them"
+  }
+ ],
+ "hidden_mysteries": [
+  {
+   "secret": "There was another city here before Saltspire, and its people never left; they live beneath the ring of white mushrooms.",
+   "clues": [
+    "warm air rises from cracks in the floors",
+    "doors appear on old maps where there are walls today",
+    "some nights, footsteps under the streets"
+   ]
+  }
+ ],
+ "creatures": [
+  {
+   "name": "hearth-cats",
+   "kind": "cat",
+   "role": "omen",
+   "habitat": "forest",
+   "look": "thin cats that sleep curled around warm stones",
+   "sound": "purring"
+  },
+  {
+   "name": "glass-shell snails",
+   "kind": "mollusc",
+   "role": "sacred",
+   "habitat": "forest",
+   "look": "snails with clear glass shells",
+   "sound": "faint chiming"
+  }
+ ],
+ "archetypes": [
+  {
+   "role": "the one who never knew",
+   "name": "Brot",
+   "occupation": "innkeeper",
+   "want": "to understand what everyone else accepts",
+   "fear": "that the old story is true",
+   "speech": "plain, quick, curious",
+   "look": "adult innkeeper, blond hair, dark eyes, doublets in wool",
+   "voice_suggestion": "bm_lewis",
+   "prompt": "1boy, solo, original, mature, blond hair, dark eyes, doublets, wool"
+  },
+  {
+   "role": "the keeper of the secret",
+   "name": "Brardurd",
+   "occupation": "a member of the Readers",
+   "want": "to keep Saltspire as it is",
+   "fear": "what happens if the secret gets out",
+   "speech": "slow, formal, never quite answers",
+   "look": "middle-aged a member of the Readers, grey hair, brown eyes, doublets in wool",
+   "voice_suggestion": "af_jessica",
+   "prompt": "1girl, solo, original, mature, grey hair, brown eyes, doublets, wool"
+  },
+  {
+   "role": "the one who pushes back",
+   "name": "Gredarn",
+   "occupation": "clockmaker",
+   "want": "to win the forbidden archive",
+   "fear": "being forgotten",
+   "speech": "sharp, funny, impatient",
+   "look": "adult clockmaker, silver hair, violet eyes, doublets in linen",
+   "voice_suggestion": "af_sky",
+   "prompt": "1girl, solo, original, mature, silver hair, violet eyes, doublets, leather"
+  },
+  {
+   "role": "the elder who remembers",
+   "name": "Detek",
+   "occupation": "elder",
+   "want": "to tell someone before it is too late",
+   "fear": "being right about the past",
+   "speech": "rambling, warm, suddenly precise",
+   "look": "old elder, blond hair, hazel eyes, doublets in leather",
+   "voice_suggestion": "af_nicole",
+   "prompt": "1girl, solo, original, mature, blond hair, hazel eyes, doublets, leather"
+  }
+ ],
+ "palette": [
+  "#0b0d14",
+  "#6a8a5a",
+  "#1e3a2a",
+  "#e0a050",
+  "#c04a3a"
+ ],
+ "plates": {
+  "saltspire-establishing": "ancient forest, huge mossy trunks, roots over black streams, shafts of light, a ring of white mushrooms, gothic stone buildings, pointed arches, spires, stained glass, light drizzle, night",
+  "saltspire-street": "gothic stone buildings, pointed arches, spires, stained glass, oil street lamps, candles, light drizzle, forest town",
+  "saltspire-interior": "interior of pointed arches, grey stone, lead, stained glass, ancestor masks, oil street lamps",
+  "saltspire-wilds": "ancient forest, huge mossy trunks, roots over black streams, shafts of light, a tree hollow as large as a hall, light drizzle",
+  "saltspire-secret": "hidden place beneath cathedral too large for the town, grey stone, darkness, one faint light, dust",
+  "saltspire-relic": "close-up of an old object on a worn surface, ancestor masks, oil street lamps, dust, depth of field"
+ },
+ "visual": {
+  "style": "anime background, cinematic lighting, detailed, atmospheric, night",
+  "negative": "gore, modern brand logos, modern, car, phone"
+ },
+ "lotus": {
+  "outfit": "medieval-traveler",
+  "outfit_reason": "gunpowder-and-print world",
+  "arrival": "mirror-step",
+  "departure": "lantern-gutter"
+ },
+ "beyond_episode": "Beyond what Lotus sees: the broken treaty with the creatures goes on in another district; clockwork and instruments carries on at every hour; and the Readers meet in a room nobody else has entered.",
+ "story_seeds": [
+  {
+   "mode": "D",
+   "opening": "aftermath",
+   "premise": "Brot, innkeeper, asks Lotus the question nobody in Saltspire is allowed to ask: why nobody in Saltspire tells a stranger their real name."
+  },
+  {
+   "mode": "C",
+   "opening": "new-doorway",
+   "premise": "Brardurd is the last person who knows the truth about the cathedral too large for the town, and wants Lotus to carry it away before the forbidden archive ends it."
+  },
+  {
+   "mode": "C",
+   "opening": "mid-adventure",
+   "premise": "Lotus arrives in the middle of the broken treaty with the creatures; Gredarn hides her, and pays for it."
+  }
+ ],
+ "_gen": {
+  "geography": "old-forest",
+  "tech": 3,
+  "magic": 3,
+  "weather": "drizzle",
+  "architecture": "gothic-stone",
+  "governance": "readers",
+  "economy": [
+   "pilgrims",
+   "clockwork"
+  ],
+  "supernatural": "true-names",
+  "conflicts": [
+   "forbidden-knowledge",
+   "creature-treaty"
+  ],
+  "creatures": [
+   "hearth-cats",
+   "glass-shell snails"
+  ],
+  "tod": "night",
+  "phonology": "hard"
+ }
+}

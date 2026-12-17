@@ -1,0 +1,15 @@
+{
+ "about": "Coherence review of the five example worlds by Claude (WORLD ARCHITECT role), 2026-12-17. Regenerate with: python3 -m prototypes.storyteller.universe.worldgen --seed N --genre G. Earlier drafts failed review (rain-grief in a desert, electric-age tent cities, snails in polar fjords, coral spires in the sky, a founder 'still here as the council tent', a world named 'Babe'); each failure became a constraint in tables.py or a check in worldgen.check_coherence().",
+ "worlds": {
+  "world-101-dark-fantasy.json": {"name": "Saltspire", "verdict": "coherent", "notes": "Gothic stone town in an ancient forest, gunpowder era, high magic; scholars rule and hoard the libraries, so 'the forbidden archive' and the true-names rule fit together. Weak point: the 'Salt' in the name has no reason in a forest (cosmetic)."},
+  "world-202-scifi.json": {"name": "Mistfall", "verdict": "coherent", "notes": "A starfaring colony of insulated domes on alpine peaks, run by a machine Steward; snow and panel light are consistent; lichen-stags and cloud-sheep fit the climate. The 'monastery above the clouds' everyone avoids is a good hook for a Witness or Investigator episode."},
+  "world-303-horror.json": {"name": "Lampford", "verdict": "coherent, strongest of the five", "notes": "Stilt town in a mangrove delta, electric age, monsoon; a shared dream every night; the Wardens have not aged in 180 years; a strike. Every element supports dread."},
+  "world-404-myth-history.json": {"name": "Rookhaven", "verdict": "coherent; promoted to the DB as 'proposed' for outline lotus-outline-02", "notes": "Ice halls on cloud peaks, gunpowder-and-print, high magic, a square full of stone people (spoken promises bind). Treaty with the sky-rays gives a history episode its conflict."},
+  "world-505-emotional.json": {"name": "Kredru", "verdict": "coherent but thin", "notes": "Stilt town in a mangrove delta, electric age, scholars rule, a heresy that turns out to be true, a drowned temple everyone avoids. The emotional core would have to come from the characters; the world itself leans mystery."}
+ },
+ "known_limits": [
+  "Names are syllable-built and sometimes harsh (Brardurd, Drabrart); the WRITER may rename people before locking a world.",
+  "A compound place name (Saltspire) can contradict its geography; cosmetic.",
+  "History lines are templates; the LORE KEEPER should rewrite them when a world becomes canon."
+ ]
+}

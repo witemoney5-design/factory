@@ -1,0 +1,329 @@
+{
+ "id": "kredru",
+ "name": "Kredru",
+ "status": "generated",
+ "origin": "worldgen",
+ "kind": "world",
+ "genre": "emotional",
+ "seed": 505,
+ "summary": "Kredru: wooden houses on tall stilts joined by walkways in mangrove delta. Electric technology, none magic. Everyone in Kredru avoids the temple half under the water, and nobody can say why.",
+ "explain": "a city among mangrove delta",
+ "geography": {
+  "terrain": "wetland, coast",
+  "climate": "tropical",
+  "water": "brown channels through mangroves",
+  "scale": "a scatter of towns",
+  "landmarks": [
+   "a temple half under the water",
+   "a tree older than the city"
+  ]
+ },
+ "architecture": {
+  "style": "wooden houses on tall stilts joined by walkways",
+  "materials": [
+   "tarred timber",
+   "rope",
+   "reed thatch"
+  ],
+  "landmark": "a meeting house on the tallest stilts"
+ },
+ "civilization": {
+  "people": "the people of Kredru",
+  "governance": "the Readers: scholars who hold the only libraries",
+  "population": "tens of thousands",
+  "economy": "mills and factories; clockwork and instruments"
+ },
+ "culture": {
+  "values": [
+   "light",
+   "silence"
+  ],
+  "rituals": [
+   "a lamp is lit for every birth and kept burning for a year",
+   "one day each month when nobody speaks"
+  ],
+  "taboos": [
+   "letting a flame die untended",
+   "shouting under a roof"
+  ],
+  "arts": [
+   "lantern-cutting and shadow plays",
+   "hand-speech poetry"
+  ],
+  "language": "hard sounds (k, g, d...)"
+ },
+ "technology": {
+  "level": 5,
+  "level_name": "electric",
+  "notable": [
+   "mills and factories",
+   "clockwork and instruments"
+  ],
+  "light_sources": [
+   "electric bulbs",
+   "street lights",
+   "neon signs"
+  ]
+ },
+ "clothing": {
+  "materials": [
+   "light cotton",
+   "palm fibre",
+   "silk"
+  ],
+  "silhouette": "tailored jackets and practical work clothes",
+  "palette": [
+   "#e0a050",
+   "#b8a070"
+  ],
+  "accessories": [
+   "tools of the mill-hand",
+   "hand-speech poetry"
+  ]
+ },
+ "weather": {
+  "pattern": "monsoon",
+  "sky": "torrential grey",
+  "seasons": "yes"
+ },
+ "history": [
+  {
+   "era": "the founding",
+   "years_ago": 200,
+   "event": "Kredru was founded 200 years ago by Targarn, who built the first meeting house on the tallest stilts."
+  },
+  {
+   "era": "the long peace",
+   "years_ago": 100,
+   "event": "For two hundred years Kredru grew rich on mills and factories."
+  },
+  {
+   "era": "the turning",
+   "years_ago": 90,
+   "event": "Then, 90 years ago, came the first sign that everyone in Kredru avoids the temple half under the water, and nobody can say why, and the old records stop."
+  },
+  {
+   "era": "now",
+   "years_ago": 0,
+   "event": "Everyone in Kredru avoids the temple half under the water, and nobody can say why. A heresy that turns out to be true is coming to a head."
+  }
+ ],
+ "lighting": {
+  "key": "cool blue shadows warming to pink on the horizon; dim green-grey",
+  "practicals": [
+   "electric bulbs",
+   "street lights",
+   "neon signs"
+  ],
+  "time_of_day": "dawn",
+  "mood": "tenderness"
+ },
+ "atmosphere": {
+  "particles": [
+   "heavy rain"
+  ],
+  "air": "brown channels through mangroves",
+  "mood_words": [
+   "tenderness",
+   "monsoon",
+   "electric"
+  ]
+ },
+ "soundscape": {
+  "bed_tags": [
+   "insects",
+   "water lapping",
+   "frogs",
+   "torrential rain",
+   "creaking planks",
+   "water under the floor"
+  ],
+  "sfx_tags": [
+   "clattering legs",
+   "a call like a horn",
+   "light ritual"
+  ],
+  "library": {
+   "bed": [
+    "rain",
+    "hum"
+   ],
+   "sfx": [
+    "buzz",
+    "static",
+    "sting",
+    "thunder"
+   ]
+  },
+  "silence": "before the turn, the bed drops out entirely"
+ },
+ "supernatural": {
+  "magic_level": "none",
+  "rules": [
+   {
+    "rule": "Nothing here is magic. The uncanny lives in one old story everyone half believes.",
+    "cost": "belief has its own price: people arrange their lives around the story",
+    "visual": "nothing visible; an old mural everyone avoids looking at"
+   }
+  ],
+  "anomaly": "everyone in Kredru avoids the temple half under the water, and nobody can say why"
+ },
+ "conflicts": [
+  {
+   "name": "a heresy that turns out to be true",
+   "sides": [
+    "the keepers of the doctrine",
+    "a young scholar"
+   ],
+   "stakes": "what everyone has believed for centuries"
+  },
+  {
+   "name": "the forbidden archive",
+   "sides": [
+    "the keepers of the archive",
+    "those who want to read it"
+   ],
+   "stakes": "what really happened at the founding"
+  }
+ ],
+ "hidden_mysteries": [
+  {
+   "secret": "The reed-wardens are what is left of the first people who lived here.",
+   "clues": [
+    "the reed-wardens gather at the old graves",
+    "the people of Kredru children can sometimes understand them",
+    "the founding records count two peoples, then one"
+   ]
+  }
+ ],
+ "creatures": [
+  {
+   "name": "cart-crabs",
+   "kind": "crustacean",
+   "role": "beast of burden",
+   "habitat": "wetland",
+   "look": "crabs as big as carts with salt-crusted shells",
+   "sound": "clattering legs"
+  },
+  {
+   "name": "reed-wardens",
+   "kind": "heron-like bird",
+   "role": "sacred",
+   "habitat": "wetland",
+   "look": "tall grey wading birds with crests like crowns",
+   "sound": "a call like a horn"
+  }
+ ],
+ "archetypes": [
+  {
+   "role": "the one who never knew",
+   "name": "Gedrug",
+   "occupation": "mill-hand",
+   "want": "to understand what everyone else accepts",
+   "fear": "that the old story is true",
+   "speech": "plain, quick, curious",
+   "look": "young adult mill-hand, red hair, brown eyes, tailored jackets and practical work clothes in palm fibre",
+   "voice_suggestion": "bf_emma",
+   "prompt": "1girl, solo, original, adult, red hair, brown eyes, tailored jackets and practical work clothes, light cotton"
+  },
+  {
+   "role": "the keeper of the secret",
+   "name": "Star",
+   "occupation": "a member of the Readers",
+   "want": "to keep Kredru as it is",
+   "fear": "what happens if the secret gets out",
+   "speech": "slow, formal, never quite answers",
+   "look": "middle-aged a member of the Readers, red hair, amber eyes, tailored jackets and practical work clothes in silk",
+   "voice_suggestion": "am_fenrir",
+   "prompt": "1boy, solo, original, mature, red hair, amber eyes, tailored jackets and practical work clothes, palm fibre"
+  },
+  {
+   "role": "the one who pushes back",
+   "name": "Drabrart",
+   "occupation": "clockmaker",
+   "want": "to win a heresy that turns out to be true",
+   "fear": "being forgotten",
+   "speech": "sharp, funny, impatient",
+   "look": "adult clockmaker, grey hair, grey eyes, tailored jackets and practical work clothes in silk",
+   "voice_suggestion": "bf_alice",
+   "prompt": "1girl, solo, original, mature, grey hair, grey eyes, tailored jackets and practical work clothes, palm fibre"
+  },
+  {
+   "role": "the elder who remembers",
+   "name": "Bexkask",
+   "occupation": "elder",
+   "want": "to tell someone before it is too late",
+   "fear": "being right about the past",
+   "speech": "rambling, warm, suddenly precise",
+   "look": "old elder, auburn hair, violet eyes, tailored jackets and practical work clothes in palm fibre",
+   "voice_suggestion": "af_sarah",
+   "prompt": "1girl, solo, original, mature, auburn hair, violet eyes, tailored jackets and practical work clothes, silk"
+  }
+ ],
+ "palette": [
+  "#3a3a5a",
+  "#b8a070",
+  "#3a5a3a",
+  "#f0e0b0",
+  "#e0a050"
+ ],
+ "plates": {
+  "kredru-establishing": "mangrove delta, tangled roots over brown water, humid green canopy, a temple half under the water, wooden houses on stilts over water, plank walkways, monsoon downpour, cool blue shadows warming to pink on the horizon",
+  "kredru-street": "wooden houses on stilts over water, plank walkways, electric bulbs, street lights, monsoon downpour, wetland town",
+  "kredru-interior": "interior of wooden houses on tall stilts joined by walkways, tarred timber, rope, reed thatch, lantern-cutting and shadow plays, electric bulbs",
+  "kredru-wilds": "mangrove delta, tangled roots over brown water, humid green canopy, a tree older than the city, monsoon downpour",
+  "kredru-secret": "hidden place beneath meeting house on the tallest stilts, tarred timber, darkness, one faint light, dust",
+  "kredru-relic": "close-up of an old object on a worn surface, lantern-cutting and shadow plays, electric bulbs, dust, depth of field"
+ },
+ "visual": {
+  "style": "anime background, cinematic lighting, detailed, atmospheric, cool blue shadows warming to pink on the horizon",
+  "negative": "gore, modern brand logos"
+ },
+ "lotus": {
+  "outfit": "modern-casual",
+  "outfit_reason": "electric age",
+  "arrival": "ember-trail",
+  "departure": "door-closes"
+ },
+ "beyond_episode": "Beyond what Lotus sees: the forbidden archive goes on in another district; clockwork and instruments carries on at every hour; and the Readers meet in a room nobody else has entered.",
+ "story_seeds": [
+  {
+   "mode": "H",
+   "opening": "relic-first",
+   "premise": "Gedrug, mill-hand, asks Lotus the question nobody in Kredru is allowed to ask: why everyone in Kredru avoids the temple half under the water, and nobody can say why."
+  },
+  {
+   "mode": "E",
+   "opening": "mid-adventure",
+   "premise": "Star is the last person who knows the truth about the meeting house on the tallest stilts, and wants Lotus to carry it away before a heresy that turns out to be true ends it."
+  },
+  {
+   "mode": "E",
+   "opening": "new-doorway",
+   "premise": "Lotus arrives in the middle of the forbidden archive; Drabrart hides her, and pays for it."
+  }
+ ],
+ "_gen": {
+  "geography": "mangrove-delta",
+  "tech": 5,
+  "magic": 0,
+  "weather": "monsoon",
+  "architecture": "stilt-town",
+  "governance": "readers",
+  "economy": [
+   "factory",
+   "clockwork"
+  ],
+  "supernatural": "mundane",
+  "conflicts": [
+   "true-heresy",
+   "forbidden-knowledge"
+  ],
+  "creatures": [
+   "cart-crabs",
+   "reed-wardens"
+  ],
+  "tod": "dawn",
+  "phonology": "hard"
+ }
+}

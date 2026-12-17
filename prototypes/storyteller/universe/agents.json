@@ -1,0 +1,108 @@
+{
+ "about": "The ten Lotus universe agent roles (T-063, owner direction 2026-12-17). Each is a role in the autonomous production chain, not a separate process: the registry (T-051, agents/) imports this file. 'backed_by' names the code that does the work today; 'model_work' says what still needs a model (writing, judging images) and is otherwise empty. All paths are relative to the repo root.",
+ "version": 1,
+ "pipeline_order": ["MYSTERY ARCHITECT", "WORLD ARCHITECT", "LORE KEEPER", "CHARACTER DIRECTOR", "CREATURE DESIGNER", "COSTUME DESIGNER", "ENVIRONMENT DESIGNER", "ADVENTURE WRITER", "CINEMATIC DIRECTOR", "CONTINUITY INSPECTOR"],
+ "chain": "discover -> genre -> MYSTERY ARCHITECT (which thread to pull) -> WORLD ARCHITECT (world) -> LORE KEEPER (fit to canon) -> CHARACTER DIRECTOR + CREATURE DESIGNER (cast) -> COSTUME DESIGNER (Lotus outfit) -> ENVIRONMENT DESIGNER (plates, light, sound) -> ADVENTURE WRITER (story v2: Lotus intro/outro, narration, dialogue) -> CINEMATIC DIRECTOR (shots, transitions, screen time) -> CONTINUITY INSPECTOR (gate) -> compile -> image, voice, performance, edit, inspect, package -> Content Inbox (owner publishes manually) -> analyse -> improve",
+ "roles": {
+  "WORLD ARCHITECT": {
+   "id": "world-architect",
+   "mission": "Create worlds that feel like they exist beyond the episode: geography, architecture, civilisation, culture, technology, weather, history, light, sound, supernatural rules, conflicts and hidden mysteries that agree with each other.",
+   "inputs": ["genre", "seed", "universe DB (names and voices already taken)", "analytics: which genres and worlds perform (prototypes/storyteller/analytics.py)"],
+   "outputs": ["world bible JSON (schema 'world'), status 'generated' or 'proposed'", "plate prompts, palette, lighting, soundscape tags, character archetypes, story seeds"],
+   "backed_by": ["prototypes/storyteller/universe/worldgen.py", "prototypes/storyteller/universe/tables.py"],
+   "command": "python3 -m prototypes.storyteller.universe.worldgen --seed N --genre G [--save]",
+   "model_work": "optional polish of names and history lines before a world becomes canon",
+   "gate": "worldgen.check_coherence() returns no problems; schema 'world' validates"
+  },
+  "LORE KEEPER": {
+   "id": "lore-keeper",
+   "mission": "Keep the canon: decide what becomes canon, merge each episode's consequences into the database, and keep the Lantern Archive lore (embers, the moth, the Hush, the covered eye, the twin lanterns) consistent.",
+   "inputs": ["written or produced v2 stories", "proposed worlds", "lore/universe.json"],
+   "outputs": ["timeline events and story records in universe/data/", "world status proposed -> canon", "lore/universe.json updates"],
+   "backed_by": ["prototypes/storyteller/universe/db.py (apply, validate, state)", "prototypes/storyteller/lore/universe.json"],
+   "command": "python3 -m prototypes.storyteller.universe.db apply stories/<id>.json",
+   "model_work": "",
+   "gate": "db validate: no problems after apply"
+  },
+  "CHARACTER DIRECTOR": {
+   "id": "character-director",
+   "mission": "Cast each story: original main and supporting characters with wants, fears and speech styles; lock one Kokoro voice per recurring character; direct Lotus's behaviour per scene from her canon personality (mannerisms, sarcasm rules, fear, emotional range).",
+   "inputs": ["world archetypes", "canon/lotus.json personality and voice_direction", "universe DB voices"],
+   "outputs": ["character records (schema 'character') with visual prompts and locked voices", "per-shot expressions and gestures for Lotus and the cast"],
+   "backed_by": ["prototypes/storyteller/universe/db.py (voices, free_voices; af_heart is Lotus's only)", "prototypes/storyteller/canon/lotus.json"],
+   "command": "python3 -m prototypes.storyteller.universe.db voices",
+   "model_work": "writing new characters; choosing the voice by listening (Kokoro audition)",
+   "gate": "db validate: unique voices, af_heart only on Lotus, recurring speaking characters locked"
+  },
+  "COSTUME DESIGNER": {
+   "id": "costume-designer",
+   "mission": "Dress Lotus for each world without touching what she is: invariant face, hair, covered eye, green eyes, lantern and a green accent; one outfit per episode; also dress the world's people from its climate and era.",
+   "inputs": ["world record (climate, technology, culture)", "universe/data/outfits.json", "canon/lotus.json outfits section"],
+   "outputs": ["outfit record per world (prompt fragments per framing, negative add/remove, identity-gate profile)", "lotus.outfit in each story"],
+   "backed_by": ["prototypes/storyteller/universe/worldgen.py choose_outfit()", "prototypes/storyteller/compile.py lotus_prompt_v2()"],
+   "command": "",
+   "model_work": "reference sheet per new outfit (image pipeline) and owner approval",
+   "gate": "continuity inspector: one outfit per episode; identity gates per outfit (pending in prototypes/studio/identity.py)"
+  },
+  "ENVIRONMENT DESIGNER": {
+   "id": "environment-designer",
+   "mission": "Turn a world into plates, light and sound: location prompts with no people in them, palette, lighting key and practicals, atmosphere particles and a soundscape mapped to the sound library.",
+   "inputs": ["world record", "story shots (locations, frames)"],
+   "outputs": ["location records (universe/data/locations.json)", "job-plates.json via compile", "episode world block (palette, lighting, soundscape)"],
+   "backed_by": ["prototypes/storyteller/universe/worldgen.py (plates, palette, lighting, soundscape)", "prototypes/storyteller/compile.py compile_v2()"],
+   "command": "python3 prototypes/storyteller/compile.py stories/<id>.json",
+   "model_work": "plate generation and selection (prototypes/studio/gen.py)",
+   "gate": "every shot location resolves; plates pass the 'no humans' check"
+  },
+  "ADVENTURE WRITER": {
+   "id": "adventure-writer",
+   "mission": "Write the story in schema 2: Lotus's intro and outro, her narration, the cast's dialogue, a hook in the first two seconds, a fair turn, and an ending that seeds a thread. Rotate storytelling modes A-H and episode openings; each story belongs to its own characters.",
+   "inputs": ["world bible and story seeds", "open mysteries and hooks (universe/data/mysteries.json, hooks.json)", "genre module (prototypes/storyteller/genres/)", "universe/rules/storytelling.json"],
+   "outputs": ["prototypes/storyteller/stories/<id>.json (schema 2) or an outline"],
+   "backed_by": ["prototypes/storyteller/compile.py lint_v2() (structure, hook, duration, moth, CTA, screen time)"],
+   "command": "python3 prototypes/storyteller/compile.py stories/<id>.json",
+   "model_work": "the writing itself",
+   "gate": "compile: no lint errors; duration inside the genre and the story's target"
+  },
+  "CONTINUITY INSPECTOR": {
+   "id": "continuity-inspector",
+   "mission": "Stop contradictions before production: dead characters speaking, objects Lotus no longer has, outfit changes mid-episode, mysteries opened or closed twice, wrong or shared voices; and make every episode understandable to a first-time viewer.",
+   "inputs": ["story (schema 2) or outline", "universe DB replayed to the story's point on the timeline"],
+   "outputs": ["errors and warnings (part of the compile lint report)"],
+   "backed_by": ["prototypes/storyteller/universe/continuity.py"],
+   "command": "python3 -m prototypes.storyteller.universe.continuity stories/<id>.json",
+   "model_work": "",
+   "gate": "no continuity errors"
+  },
+  "CREATURE DESIGNER": {
+   "id": "creature-designer",
+   "mission": "Populate worlds with original creatures that fit their habitat and have a role in the story (omen, neighbour, guardian, danger), a look and a sound.",
+   "inputs": ["world geography, climate, technology and magic"],
+   "outputs": ["world.creatures entries; character records of kind 'creature' when one recurs or speaks"],
+   "backed_by": ["prototypes/storyteller/universe/tables.py CREATURES", "prototypes/storyteller/universe/worldgen.py (habitat constraints)"],
+   "command": "",
+   "model_work": "creature design sheets (image pipeline)",
+   "gate": "habitat check in worldgen.check_coherence(); no creatures borrowed from existing franchises"
+  },
+  "CINEMATIC DIRECTOR": {
+   "id": "cinematic-director",
+   "mission": "Shoot the story: shot types (establishing, close-up, OTS, tracking, POV, insert, reaction), camera moves from the genre, cinematic travel and into-the-past transitions, and Lotus on screen 10-20% of the runtime.",
+   "inputs": ["story beats and lines", "genre camera", "universe/rules/travel.json transition templates", "universe/rules/storytelling.json shot types"],
+   "outputs": ["per-shot type, frame, move, duration and Lotus presence in the story", "episode.json shots with start times (compile)"],
+   "backed_by": ["prototypes/storyteller/compile.py timeline_v2() and lint_v2() (screen-time budget, frames, moves)"],
+   "command": "python3 prototypes/storyteller/compile.py stories/<id>.json",
+   "model_work": "",
+   "gate": "screen share inside 10-20% (warning otherwise); no unknown transition templates"
+  },
+  "MYSTERY ARCHITECT": {
+   "id": "mystery-architect",
+   "mission": "Own the long threads: open mysteries with secret answers kept in the DB, plant fair clues across worlds, decide when to pay off, and keep recurring symbols (the shut-eye sun) meaningful.",
+   "inputs": ["universe/data/mysteries.json, symbols.json, hooks.json", "analytics: which threads bring viewers back"],
+   "outputs": ["mystery records (answer field is never shown on screen)", "hooks for future episodes", "which mystery each episode advances"],
+   "backed_by": ["prototypes/storyteller/universe/db.py (mystery state replay)", "prototypes/storyteller/universe/continuity.py (opened/closed twice)"],
+   "command": "python3 -m prototypes.storyteller.universe.db state",
+   "model_work": "designing the answers and the payoff episodes",
+   "gate": "each open universe-scope mystery gets a clue at least every five episodes (to be enforced)"
+  }
+ }
+}

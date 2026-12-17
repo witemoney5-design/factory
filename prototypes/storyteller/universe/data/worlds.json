@@ -1,0 +1,935 @@
+{
+ "lantern-archive": {
+  "id": "lantern-archive",
+  "name": "The Lantern Archive",
+  "status": "canon",
+  "origin": "authored",
+  "kind": "hub",
+  "genre": "series",
+  "summary": "An endless library between worlds. Every world that has ever told a story has a shelf here, and every shelf has a door. Lotus lives in the Stillhouse, a narrow tower inside the Archive where her jars of embers are kept.",
+  "explain": "the endless library between worlds, where Lotus keeps the stories she carries home",
+  "geography": {
+   "terrain": "endless stacks",
+   "climate": "none",
+   "water": "rain on the Stillhouse windows, always",
+   "scale": "unmeasured; the stacks have no far wall",
+   "landmarks": [
+    "the Stillhouse",
+    "the threshold",
+    "the dark shelves where the Hush has fed"
+   ]
+  },
+  "architecture": {
+   "style": "towering wooden library stacks, spiral stairs, reading lamps, doors set into the ends of shelves",
+   "materials": [
+    "dark oak",
+    "brass",
+    "glass jars",
+    "paper"
+   ],
+   "landmark": "the Stillhouse, a lighthouse-like tower of shelves"
+  },
+  "civilization": {
+   "people": "none seen; the Archive keeps itself",
+   "governance": "unknown",
+   "population": "Lotus, and whatever made the Archive",
+   "economy": "stories kept as embers"
+  },
+  "culture": {
+   "values": [
+    "remembering",
+    "listening"
+   ],
+   "rituals": [
+    "an ember placed in a jar after every journey"
+   ],
+   "taboos": [
+    "leaving a story untold"
+   ],
+   "arts": [
+    "storytelling"
+   ],
+   "language": "every language; the lantern translates"
+  },
+  "technology": {
+   "level": null,
+   "level_name": "outside technology",
+   "notable": [
+    "the lantern",
+    "the threshold door"
+   ],
+   "light_sources": [
+    "candles",
+    "embers in jars",
+    "the lantern"
+   ]
+  },
+  "clothing": {
+   "materials": [],
+   "silhouette": "Lotus's canonical coat",
+   "palette": [
+    "white",
+    "green",
+    "black"
+   ],
+   "accessories": []
+  },
+  "weather": {
+   "pattern": "always night, rain on the windows",
+   "sky": "none visible inside the stacks",
+   "seasons": "none"
+  },
+  "history": [
+   {
+    "era": "unknown",
+    "years_ago": null,
+    "event": "Nobody remembers who built the Archive. Lotus has been its keeper for at least a thousand stories."
+   }
+  ],
+  "lighting": {
+   "key": "warm candlelight and ember glow",
+   "practicals": [
+    "glass jars with embers",
+    "reading lamps",
+    "the lantern"
+   ],
+   "time_of_day": "night",
+   "mood": "safe, hushed, enormous"
+  },
+  "atmosphere": {
+   "particles": [
+    "dust motes",
+    "drifting embers"
+   ],
+   "air": "paper and rain",
+   "mood_words": [
+    "hushed",
+    "endless",
+    "home"
+   ]
+  },
+  "soundscape": {
+   "bed_tags": [
+    "rain on glass",
+    "deep room tone",
+    "distant page turns"
+   ],
+   "sfx_tags": [
+    "ember chime",
+    "door creak"
+   ],
+   "library": {
+    "bed": [
+     "rain",
+     "room-tone"
+    ],
+    "sfx": [
+     "chime",
+     "ember",
+     "knock"
+    ]
+   },
+   "silence": "the Archive is silent wherever the Hush has fed"
+  },
+  "supernatural": {
+   "magic_level": "high",
+   "rules": [
+    {
+     "rule": "Every story leaves an ember. Lotus carries one home from each world she enters.",
+     "cost": "a story nobody remembers goes dark in its jar",
+     "visual": "glass jars with small glowing embers"
+    },
+    {
+     "rule": "The Hush eats stories that nobody tells any more.",
+     "cost": "blank pages, empty shelves, silence",
+     "visual": "colour draining, blank spines"
+    }
+   ]
+  },
+  "conflicts": [
+   {
+    "name": "the Hush",
+    "sides": [
+     "the Archive and its keeper",
+     "the Hush"
+    ],
+    "stakes": "whether forgotten stories still exist"
+   }
+  ],
+  "hidden_mysteries": [
+   {
+    "secret": "Who built the Archive, and why Lotus was chosen to keep it.",
+    "clues": [
+     "a note in her own handwriting",
+     "another lantern exactly like hers"
+    ]
+   }
+  ],
+  "creatures": [
+   {
+    "name": "the moth",
+    "kind": "insect",
+    "role": "the one thing that crosses worlds with her uninvited",
+    "habitat": "everywhere",
+    "look": "small pale white moth"
+   }
+  ],
+  "archetypes": [],
+  "palette": [
+   "#10161a",
+   "#24323a",
+   "#5fbf7f",
+   "#e9efe9",
+   "#e0a050"
+  ],
+  "plates": {},
+  "visual": {
+   "style": "anime background, cinematic lighting, detailed, atmospheric",
+   "negative": "gore"
+  },
+  "lotus": {
+   "outfit": "archive-keeper",
+   "arrival": null,
+   "departure": null
+  },
+  "beyond_episode": "Shelves keep appearing at the edge of the stacks: worlds Lotus has not visited yet. Some shelves have already gone dark.",
+  "first_story": "series-embers-01"
+ },
+ "halloway": {
+  "id": "halloway",
+  "name": "Halloway",
+  "status": "canon",
+  "origin": "authored",
+  "kind": "world",
+  "genre": "series",
+  "summary": "A small overcast town that stopped telling its own stories. The Hush erased its names, signs and gravestones until a girl named Tamsin read every name aloud. Restored in Embers episode 3.",
+  "explain": "a small town that forgot its own names",
+  "geography": {
+   "terrain": "low hills, a river valley",
+   "climate": "temperate",
+   "water": "a slow river",
+   "scale": "one town of 312 names",
+   "landmarks": [
+    "the square with the old clock",
+    "the graveyard",
+    "Edda Vane's lane"
+   ]
+  },
+  "architecture": {
+   "style": "small stone and brick town houses, iron street lamps, a clock on stone steps",
+   "materials": [
+    "brick",
+    "slate",
+    "iron"
+   ],
+   "landmark": "the clock above the square"
+  },
+  "civilization": {
+   "people": "the people of Halloway",
+   "governance": "town council",
+   "population": "312 names",
+   "economy": "small shops, a market"
+  },
+  "culture": {
+   "values": [
+    "neighbourliness",
+    "keeping to themselves"
+   ],
+   "rituals": [
+    "Tamsin reads the names aloud each night"
+   ],
+   "taboos": [],
+   "arts": [
+    "the lamplighter's stories (lost)"
+   ],
+   "language": "plain, local"
+  },
+  "technology": {
+   "level": 4,
+   "level_name": "steam-and-gaslight",
+   "notable": [
+    "iron street lamps"
+   ],
+   "light_sources": [
+    "oil lamps",
+    "porch lights"
+   ]
+  },
+  "clothing": {
+   "materials": [
+    "wool",
+    "cotton"
+   ],
+   "silhouette": "plain small-town",
+   "palette": [
+    "grey",
+    "brown",
+    "navy"
+   ],
+   "accessories": []
+  },
+  "weather": {
+   "pattern": "overcast, light rain, mist",
+   "sky": "grey",
+   "seasons": "temperate"
+  },
+  "history": [
+   {
+    "era": "forty years ago",
+    "years_ago": 40,
+    "event": "Lotus was here once before, and forgot; she left a note in her own handwriting with Edda Vane."
+   },
+   {
+    "era": "the erasure",
+    "years_ago": 0,
+    "event": "The town stopped listening to Edda's stories; the Hush took Edda first, then the names."
+   }
+  ],
+  "lighting": {
+   "key": "flat overcast daylight, cold lamps at night",
+   "practicals": [
+    "iron street lamps",
+    "porch lights"
+   ],
+   "time_of_day": "dusk to night",
+   "mood": "grey, emptied"
+  },
+  "atmosphere": {
+   "particles": [
+    "mist",
+    "light rain"
+   ],
+   "air": "damp",
+   "mood_words": [
+    "blank",
+    "quiet",
+    "small"
+   ]
+  },
+  "soundscape": {
+   "bed_tags": [
+    "light rain",
+    "distant clock"
+   ],
+   "sfx_tags": [
+    "bell",
+    "whisper"
+   ],
+   "library": {
+    "bed": [
+     "rain",
+     "clock"
+    ],
+    "sfx": [
+     "bell",
+     "sting",
+     "heartbeat"
+    ]
+   },
+   "silence": "where names have been erased"
+  },
+  "supernatural": {
+   "magic_level": "low",
+   "rules": [
+    {
+     "rule": "A name or story stays only when someone else says it to you.",
+     "cost": "ink fades where the Hush feeds",
+     "visual": "blank signs, blank pages"
+    }
+   ]
+  },
+  "conflicts": [
+   {
+    "name": "the erasure",
+    "sides": [
+     "Halloway",
+     "the Hush"
+    ],
+    "stakes": "the town's names (resolved, Embers 3)"
+   }
+  ],
+  "hidden_mysteries": [
+   {
+    "secret": "Why Lotus was in Halloway forty years ago, and what she forgot there.",
+    "clues": [
+     "the note in her handwriting",
+     "Edda's twin lantern"
+    ]
+   }
+  ],
+  "creatures": [],
+  "archetypes": [],
+  "palette": [
+   "#1c2226",
+   "#4a5458",
+   "#8a9496",
+   "#d8dcd8",
+   "#e0a050"
+  ],
+  "plates": {},
+  "visual": {
+   "style": "anime background, cinematic lighting, detailed, atmospheric",
+   "negative": "gore"
+  },
+  "lotus": {
+   "outfit": "archive-keeper",
+   "arrival": "threshold-door",
+   "departure": "lantern-gutter"
+  },
+  "beyond_episode": "Tamsin now carries Edda's lantern and tells Halloway its stories each night. Nobody knows where Edda went.",
+  "first_story": "series-embers-01"
+ },
+ "morrow": {
+  "id": "morrow",
+  "name": "Morrow",
+  "status": "canon",
+  "origin": "authored",
+  "kind": "world",
+  "genre": "mystery",
+  "summary": "A vast old city that has been dark for three hundred years. Thousands of oil lamps burn on every street, tended by lamplighters, and nobody alive has seen a sunrise. The city's name once meant 'morning'. Nobody remembers that either.",
+  "explain": "a city that has been dark for three hundred years",
+  "geography": {
+   "terrain": "a wide bowl of stone hills around a deep river gorge",
+   "climate": "cold temperate (no sun: the warmth comes from underground)",
+   "water": "the river Sill, black and slow, running through the gorge",
+   "scale": "a city of perhaps two hundred thousand, the only one its people know",
+   "landmarks": [
+    "the Lamp Towers on the rim",
+    "the shuttered Hall of Pictures",
+    "the sealed gates of the Undercroft"
+   ]
+  },
+  "architecture": {
+   "style": "tall narrow stone houses leaning over cobbled streets, iron lamp brackets on every wall, chains of lamps strung across alleys, shutters that are never opened",
+   "materials": [
+    "dark granite",
+    "black iron",
+    "smoked glass",
+    "slate"
+   ],
+   "landmark": "the Lamp Towers: stone towers on the city rim that hold the largest lamps, where the sky should be"
+  },
+  "civilization": {
+   "people": "the Morrowfolk",
+   "governance": "the Lampwardens, an old council that keeps the oil, the lamps and the calendar",
+   "population": "about two hundred thousand",
+   "economy": "lamp oil pressed from cave seeds; lamplighters are the most respected trade"
+  },
+  "culture": {
+   "values": [
+    "never let a lamp go out",
+    "obedience to the Wardens",
+    "the comfort of small light"
+   ],
+   "rituals": [
+    "the Trimming: every wick in the city is trimmed at the eleventh bell",
+    "children are given their first lamp at five"
+   ],
+   "taboos": [
+    "opening a shutter onto the sky",
+    "speaking of 'up there'",
+    "letting your lamp go out in the street"
+   ],
+   "arts": [
+    "paper lantern-cutting",
+    "shadow plays on walls"
+   ],
+   "language": "old, soft, full of lamp words; 'morrow' is an old word nobody uses"
+  },
+  "technology": {
+   "level": 3,
+   "level_name": "gunpowder-and-print",
+   "notable": [
+    "oil presses",
+    "lamp chains on pulleys",
+    "printing (lamp schedules)",
+    "no electricity"
+   ],
+   "light_sources": [
+    "oil street lamps",
+    "candles",
+    "lamp towers"
+   ]
+  },
+  "clothing": {
+   "materials": [
+    "dark wool",
+    "oilcloth",
+    "leather"
+   ],
+   "silhouette": "long layered coats, fingerless gloves, soot-dark colours; lamplighters wear brass hooks at the belt",
+   "palette": [
+    "soot black",
+    "ink blue",
+    "oil brown",
+    "brass"
+   ],
+   "accessories": [
+    "hand lamps on poles",
+    "brass wick-trimmers",
+    "soot smudges as a mark of honest work"
+   ]
+  },
+  "weather": {
+   "pattern": "still, cold, dry; low smoke from a hundred thousand lamps hangs over the roofs",
+   "sky": "black and starless (the smoke hides it)",
+   "seasons": "none the people can name; the Wardens' bell calendar marks the 'days'"
+  },
+  "history": [
+   {
+    "era": "the Founding",
+    "years_ago": 900,
+    "event": "Morrow was built around a river gorge 'where the morning rises first'."
+   },
+   {
+    "era": "the Last Morning",
+    "years_ago": 300,
+    "event": "Something happened that the Wardens' records call only 'the Burial'. The sky went dark and the first lamps were lit."
+   },
+   {
+    "era": "the Long Lamp",
+    "years_ago": 0,
+    "event": "Three hundred years of lamps. Nobody alive has seen daylight; the old word for it has dropped out of the language."
+   }
+  ],
+  "lighting": {
+   "key": "warm amber oil lamplight in small pools, deep black between them",
+   "practicals": [
+    "oil street lamps",
+    "chains of lamps across alleys",
+    "lamp towers on the rim"
+   ],
+   "time_of_day": "eternal night",
+   "mood": "cosy at first, then claustrophobic: the light is everywhere and never enough"
+  },
+  "atmosphere": {
+   "particles": [
+    "lamp smoke",
+    "floating soot",
+    "dust"
+   ],
+   "air": "warm oil and cold stone",
+   "mood_words": [
+    "lamplit",
+    "enclosed",
+    "patient",
+    "hiding something"
+   ]
+  },
+  "soundscape": {
+   "bed_tags": [
+    "low city murmur",
+    "oil lamps hissing",
+    "distant bell calendar",
+    "wind in the gorge"
+   ],
+   "sfx_tags": [
+    "lamp chain creak",
+    "wick snip",
+    "bell",
+    "lamps going out in a wave",
+    "voice in the dark"
+   ],
+   "library": {
+    "bed": [
+     "room-tone",
+     "drone"
+    ],
+    "sfx": [
+     "bell",
+     "sting",
+     "heartbeat",
+     "whoosh"
+    ]
+   },
+   "silence": "when the lamps go out, every sound goes with them"
+  },
+  "supernatural": {
+   "magic_level": "low",
+   "rules": [
+    {
+     "rule": "The lamps can all be put out at once, from somewhere below the city.",
+     "cost": "unknown: the Wardens do it only to make a point",
+     "visual": "a wave of darkness running down every street, lamp glass smoking"
+    },
+    {
+     "rule": "The ground of Morrow is warm. Something under the city gives off heat and a faint golden light through the cracks.",
+     "cost": "unknown",
+     "visual": "gold light seeping between cobblestones"
+    }
+   ]
+  },
+  "conflicts": [
+   {
+    "name": "the Burial",
+    "sides": [
+     "the Lampwardens",
+     "anyone who asks about the sky"
+    ],
+    "stakes": "whether Morrow ever sees morning again"
+   }
+  ],
+  "hidden_mysteries": [
+   {
+    "secret": "Three hundred years ago the people of Morrow buried their sun under the city, on purpose, and the Lampwardens have kept the reason secret ever since.",
+    "clues": [
+     "the city's name meant 'morning'",
+     "the oldest painting shows a sunrise over the same towers",
+     "the cobblestones are warm",
+     "a sun with its eye shut is painted in the corner of the sunrise"
+    ]
+   }
+  ],
+  "creatures": [
+   {
+    "name": "wick-cats",
+    "kind": "small animal",
+    "role": "city cats that sleep curled around warm lamp posts",
+    "habitat": "streets",
+    "look": "thin black cats with pale gold eyes"
+   },
+   {
+    "name": "cave-larks",
+    "kind": "bird",
+    "role": "kept in cages; they sing at the eleventh bell, nobody knows why",
+    "habitat": "cages, the Undercroft",
+    "look": "small grey birds with pale throats"
+   }
+  ],
+  "archetypes": [
+   {
+    "role": "lamplighter",
+    "look": "dark wool coat, fingerless gloves, brass hook, soot on the cheek",
+    "note": "the city's most respected trade; Oriel is one"
+   },
+   {
+    "role": "Lampwarden",
+    "look": "never seen in episode 1; only a voice",
+    "note": "keepers of the oil, the lamps and the secret"
+   }
+  ],
+  "palette": [
+   "#0b0a09",
+   "#2a1d12",
+   "#7a4a1c",
+   "#e0a050",
+   "#f4e2b8"
+  ],
+  "plates": {},
+  "visual": {
+   "style": "anime background, cinematic lighting, detailed, atmospheric, warm lamplight, deep shadows",
+   "negative": "sun, daylight, blue sky, gore"
+  },
+  "lotus": {
+   "outfit": "morrow-greatcoat",
+   "arrival": "threshold-door",
+   "departure": "lantern-gutter"
+  },
+  "beyond_episode": "Lamplighters walk their rows every 'night'. The Wardens ring the bell calendar from a tower nobody visits. In the Undercroft below the city, something warm is still rising.",
+  "first_story": "lotus-city-01"
+ },
+ "rookhaven": {
+  "id": "rookhaven",
+  "name": "Rookhaven",
+  "status": "proposed",
+  "origin": "worldgen",
+  "kind": "world",
+  "genre": "myth-history",
+  "seed": 404,
+  "summary": "Rookhaven: halls carved into blue glacier ice, lit from inside in sharp mountain peaks above a sea of clouds. Gunpowder and print technology, high magic. The main square of Rookhaven is crowded with stone people.",
+  "explain": "a land among sharp mountain peaks above a sea of clouds",
+  "geography": {
+   "terrain": "mountain",
+   "climate": "alpine",
+   "water": "glacial streams; a sea of cloud below",
+   "scale": "one city and its hinterland",
+   "landmarks": [
+    "a cave hung with prayer cloths",
+    "a monastery above the clouds"
+   ]
+  },
+  "architecture": {
+   "style": "halls carved into blue glacier ice, lit from inside",
+   "materials": [
+    "ice",
+    "whalebone",
+    "felt"
+   ],
+   "landmark": "a great hall carved inside a glacier"
+  },
+  "civilization": {
+   "people": "Rookhavenians",
+   "governance": "the Temple: priests who keep the calendar and the law",
+   "population": "several hundred thousand",
+   "economy": "clockwork and instruments; ice harvesting and whale-oil"
+  },
+  "culture": {
+   "values": [
+    "patience",
+    "order"
+   ],
+   "rituals": [
+    "trees are planted for grandchildren never met",
+    "every citizen's day is written in a public ledger"
+   ],
+   "taboos": [
+    "harvesting before the elders say",
+    "being late"
+   ],
+   "arts": [
+    "slow-grown living sculpture",
+    "clockwork music boxes"
+   ],
+   "language": "sibilant sounds (s, sh, z...)"
+  },
+  "technology": {
+   "level": 3,
+   "level_name": "gunpowder-and-print",
+   "notable": [
+    "clockwork and instruments",
+    "ice harvesting and whale-oil"
+   ],
+   "light_sources": [
+    "oil street lamps",
+    "candles",
+    "lanterns",
+    "spell-lamps"
+   ]
+  },
+  "clothing": {
+   "materials": [
+    "thick wool",
+    "felt",
+    "sheepskin"
+   ],
+   "silhouette": "doublets, long skirts, cloaks and wide hats",
+   "palette": [
+    "#5a9a5a",
+    "#5a6a8a"
+   ],
+   "accessories": [
+    "tools of the clockmaker",
+    "clockwork music boxes"
+   ]
+  },
+  "weather": {
+   "pattern": "snow",
+   "sky": "low white sky",
+   "seasons": "yes"
+  },
+  "history": [
+   {
+    "era": "the founding",
+    "years_ago": 510,
+    "event": "Rookhavenians came to sharp mountain peaks above a sea of clouds 510 years ago, following the river."
+   },
+   {
+    "era": "the long peace",
+    "years_ago": 330,
+    "event": "The Temple kept the peace for centuries, and Rookhaven grew proud."
+   },
+   {
+    "era": "the turning",
+    "years_ago": 170,
+    "event": "Then, 170 years ago, came the first sign that the main square of Rookhaven is crowded with stone people, and the old records stop."
+   },
+   {
+    "era": "now",
+    "years_ago": 0,
+    "event": "The main square of Rookhaven is crowded with stone people. The broken treaty with the creatures is coming to a head."
+   }
+  ],
+  "lighting": {
+   "key": "low golden sun, long shadows; soft cold bounce light",
+   "practicals": [
+    "oil street lamps",
+    "candles",
+    "lanterns"
+   ],
+   "time_of_day": "golden-hour",
+   "mood": "awe"
+  },
+  "atmosphere": {
+   "particles": [
+    "snow"
+   ],
+   "air": "glacial streams; a sea of cloud below",
+   "mood_words": [
+    "awe",
+    "snow",
+    "gunpowder"
+   ]
+  },
+  "soundscape": {
+   "bed_tags": [
+    "high wind",
+    "distant bells",
+    "muffled wind",
+    "echoing drips"
+   ],
+   "sfx_tags": [
+    "bleating",
+    "whooshing wingbeats",
+    "patience ritual"
+   ],
+   "library": {
+    "bed": [
+     "wind",
+     "choir-pad"
+    ],
+    "sfx": [
+     "bell",
+     "sting",
+     "tick"
+    ]
+   },
+   "silence": "before the turn, the bed drops out entirely"
+  },
+  "supernatural": {
+   "magic_level": "high",
+   "rules": [
+    {
+     "rule": "A promise spoken aloud binds; breaking it turns the breaker to stone.",
+     "cost": "the stone people stand in the square, and their families still visit them",
+     "visual": "a square full of stone figures"
+    }
+   ],
+   "anomaly": "the main square of Rookhaven is crowded with stone people"
+  },
+  "conflicts": [
+   {
+    "name": "the broken treaty with the creatures",
+    "sides": [
+     "the people",
+     "the sky-rays"
+    ],
+    "stakes": "the border between them"
+   },
+   {
+    "name": "a hungry winter",
+    "sides": [
+     "the storehouse keepers",
+     "the hungry"
+    ],
+    "stakes": "who eats"
+   }
+  ],
+  "hidden_mysteries": [
+   {
+    "secret": "The great hall carved inside a glacier was built to keep something in, not out.",
+    "clues": [
+     "the locks on the great hall carved inside a glacier are on the outside",
+     "the oldest songs end on the word 'stay'",
+     "sky-rays will not go near it"
+    ]
+   }
+  ],
+  "creatures": [
+   {
+    "name": "cloud-sheep",
+    "kind": "sheep",
+    "role": "livestock",
+    "habitat": "mountain",
+    "look": "sheep with fleece so light they float on a tether",
+    "sound": "bleating"
+   },
+   {
+    "name": "sky-rays",
+    "kind": "flying ray",
+    "role": "neighbour",
+    "habitat": "mountain",
+    "look": "huge manta-like flyers with translucent wings",
+    "sound": "whooshing wingbeats"
+   }
+  ],
+  "archetypes": [
+   {
+    "role": "the one who never knew",
+    "name": "Chosmesh",
+    "occupation": "clockmaker",
+    "want": "to understand what everyone else accepts",
+    "fear": "that the old story is true",
+    "speech": "plain, quick, curious",
+    "look": "adult clockmaker, silver hair, violet eyes, doublets in felt",
+    "voice_suggestion": "am_onyx",
+    "prompt": "1boy, solo, original, mature, silver hair, violet eyes, doublets, thick wool"
+   },
+   {
+    "role": "the keeper of the secret",
+    "name": "Soshaiz",
+    "occupation": "a member of the Temple",
+    "want": "to keep Rookhaven as it is",
+    "fear": "what happens if the secret gets out",
+    "speech": "slow, formal, never quite answers",
+    "look": "middle-aged official of the Temple, black hair, brown eyes, doublets in felt",
+    "voice_suggestion": "bm_lewis",
+    "prompt": "1boy, solo, original, mature, black hair, brown eyes, doublets, sheepskin"
+   },
+   {
+    "role": "the one who pushes back",
+    "name": "Chish",
+    "occupation": "ice-cutter",
+    "want": "to win the broken treaty with the creatures",
+    "fear": "being forgotten",
+    "speech": "sharp, funny, impatient",
+    "look": "young adult ice-cutter, grey hair, violet eyes, doublets in thick wool",
+    "voice_suggestion": "af_kore",
+    "prompt": "1girl, solo, original, adult, grey hair, violet eyes, doublets, thick wool"
+   },
+   {
+    "role": "the elder who remembers",
+    "name": "Mimoz",
+    "occupation": "elder",
+    "want": "to tell someone before it is too late",
+    "fear": "being right about the past",
+    "speech": "rambling, warm, suddenly precise",
+    "look": "old elder, grey hair, brown eyes, doublets in sheepskin",
+    "voice_suggestion": "af_bella",
+    "prompt": "1girl, solo, original, mature, grey hair, brown eyes, doublets, sheepskin"
+   }
+  ],
+  "palette": [
+   "#4a3020",
+   "#5a6a8a",
+   "#e8eef4",
+   "#e0a050",
+   "#5a9a5a"
+  ],
+  "plates": {
+   "rookhaven-establishing": "sharp mountain peaks above a sea of clouds, thin air, steep stone stairs, a cave hung with prayer cloths, halls carved into blue ice, glowing from within, falling snow, low golden sun",
+   "rookhaven-street": "halls carved into blue ice, glowing from within, oil street lamps, candles, falling snow, mountain town",
+   "rookhaven-interior": "interior of halls carved into blue glacier ice, ice, whalebone, felt, slow-grown living sculpture, oil street lamps",
+   "rookhaven-wilds": "sharp mountain peaks above a sea of clouds, thin air, steep stone stairs, a monastery above the clouds, falling snow",
+   "rookhaven-secret": "hidden place beneath great hall carved inside a glacier, ice, darkness, one faint light, dust",
+   "rookhaven-relic": "close-up of an old object on a worn surface, slow-grown living sculpture, oil street lamps, dust, depth of field"
+  },
+  "visual": {
+   "style": "anime background, cinematic lighting, detailed, atmospheric, low golden sun",
+   "negative": "gore, modern brand logos, modern, car, phone"
+  },
+  "lotus": {
+   "outfit": "winter-traveler",
+   "outfit_reason": "alpine climate",
+   "arrival": "threshold-door",
+   "departure": "door-closes"
+  },
+  "beyond_episode": "Beyond what Lotus sees: a hungry winter goes on in another district; ice harvesting and whale-oil carries on at every hour; and the Temple meet in a room nobody else has entered.",
+  "story_seeds": [
+   {
+    "mode": "G",
+    "opening": "stranger-speaks",
+    "premise": "Chosmesh, clockmaker, asks Lotus the question nobody in Rookhaven is allowed to ask: why the main square of Rookhaven is crowded with stone people."
+   },
+   {
+    "mode": "A",
+    "opening": "relic-first",
+    "premise": "Soshaiz is the last person who knows the truth about the great hall carved inside a glacier, and wants Lotus to carry it away before the broken treaty with the creatures ends it."
+   },
+   {
+    "mode": "A",
+    "opening": "stranger-speaks",
+    "premise": "Lotus arrives in the middle of a hungry winter; Chish hides her, and pays for it."
+   }
+  ]
+ }
+}

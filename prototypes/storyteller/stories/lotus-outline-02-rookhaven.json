@@ -1,0 +1,39 @@
+{
+ "kind": "outline",
+ "id": "lotus-outline-02-rookhaven",
+ "title": "The Square of Stone People",
+ "world": "rookhaven",
+ "order": 5,
+ "mode": "D",
+ "opening": "stranger-speaks",
+ "genre": "myth-history",
+ "structure": "myth-retelling",
+ "target_s": [55, 75],
+ "logline": "In a mountain town where a broken promise turns you to stone, the oldest woman alive tells Lotus why her sister stands in the square, and we go back 170 years to watch the promise being made.",
+ "outfit": "winter-traveler",
+ "cast": {
+  "lotus": {"character": "lotus", "voice": "af_heart"},
+  "mimoz": {"character": "mimoz", "voice": "af_bella"},
+  "ilse": {"character": "ilse", "voice": "af_kore"}
+ },
+ "lotus_screen_share": "about 12%: she opens and closes; the past sequence is entirely Mimoz and Ilse",
+ "beats_outline": [
+  {"act": "hook", "what": "Black screen, snow sound. An old voice: 'You're standing on my sister.' Pull back: Lotus in a snowy square full of stone figures; the nearest is a young woman mid-stride, one hand held out.", "shots": ["pov black", "establishing: the square of stone people in snow", "reaction: Lotus steps back"]},
+  {"act": "world", "what": "Mimoz, the oldest woman in Rookhaven, explains the rule in one line: a promise said aloud binds, and breaking it turns you to stone. Her sister Ilse is one of them.", "shots": ["two-shot Mimoz and Lotus", "insert: stone hand holding a small carved ray-shaped token"]},
+  {"act": "choice", "transition": "into-past: relic-glow (the carved token)", "what": "170 years ago. Ilse, an ice-cutter, promises the sky-rays that the town will never cut the glacier hall's lower ice. The Temple cuts it anyway in a hungry winter; Ilse is the one who said the words.", "shots": ["past: wide of the ice hall", "past: Ilse speaking to a vast sky-ray at the cliff edge", "past: priests with saws"]},
+  {"act": "cost", "what": "Ilse refuses to let the town break her promise. She walks into the square to stop the cutting, and turns to stone mid-stride, hand held out. Young Mimoz watches.", "shots": ["past: Ilse mid-stride, stone creeping up", "past: young Mimoz's face"]},
+  {"act": "legacy", "transition": "out-of-past: return-to-relic", "what": "Present. Mimoz: the Temple says Ilse broke her word. Mimoz has always known she kept it. Lotus kneels and puts the token back into the stone hand.", "shots": ["close-up Mimoz", "insert: token back in the hand"]},
+  {"act": "echo", "what": "Overhead, for the first time in 170 years, a sky-ray circles the square and lands beside the statue. Lotus, off screen: 'Somebody here kept her word.' Travel-out: lantern-gutter.", "shots": ["establishing: sky-ray landing in the square", "wide: Lotus walking away; snow"]}
+ ],
+ "continuity": {
+  "events": [
+   {"type": "world_visited", "world": "rookhaven"},
+   {"type": "outfit_worn", "outfit": "winter-traveler", "world": "rookhaven"},
+   {"type": "character_introduced", "character": "mimoz"},
+   {"type": "character_introduced", "character": "ilse"},
+   {"type": "relationship_changed", "a": "lotus", "b": "mimoz", "kind": "friend"},
+   {"type": "ember_collected", "world": "rookhaven"}
+  ]
+ },
+ "variety_note": "Mode D (Historian) after B; opens with a stranger speaking (after new-doorway); most of the runtime is a past sequence in which Lotus is absent and cannot intervene (travel rule)."
+}

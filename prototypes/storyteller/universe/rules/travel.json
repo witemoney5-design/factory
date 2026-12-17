@@ -1,0 +1,90 @@
+{
+ "about": "How Lotus travels between worlds. Owned by the WORLD ARCHITECT and LORE KEEPER; checked by the CONTINUITY INSPECTOR. Builds on lore/universe.json (Lantern Archive, Stillhouse, threshold, embers, the moth, the Hush).",
+ "summary": [
+  "Lotus travels through the Lantern Archive, an endless library with a door for every world that has a story. Her lantern finds the story that is closest to being forgotten and opens a frame onto it: a door, a mirror, a painting, a book's page, a crack in the world.",
+  "Each crossing burns lantern flame. She can stay only until the flame gutters, carries home only what was given to her freely, and must leave through a frame, never the way she came."
+ ],
+ "mechanism": {
+  "hub": "The Lantern Archive: endless stacks; every world that has ever told a story has a shelf, and every shelf ends in a small door. The Stillhouse is her tower inside it.",
+  "calling": "A forgotten story calls as a glow: a spine lighting up on a shelf, a symbol burning on a page, an ember stirring in an empty jar. Lotus does not choose the world; the lantern answers whatever story is nearest to being lost.",
+  "frames": {
+   "rule": "She can cross only through a frame: anything a story has been kept in or seen through.",
+   "kinds": ["door", "mirror", "painting", "book page", "window", "well or still water", "a memory held by an object", "a glowing symbol", "a reality fracture (a crack where a world is coming apart)"]
+  },
+  "arrival": "She arrives where the story is weakest, not where she would choose: a back alley, a ruin, mid-fall, mid-conversation. This is why episodes can open mid-adventure.",
+  "language": "While her lantern is lit she understands and is understood. When the flame is out, she does not.",
+  "breath": "While her lantern is lit she can breathe and stay warm in any world (deep water, vacuum, ice): no helmets, hoods or masks ever cover her face.",
+  "dress": "The threshold dresses her for the world she enters (her outfit). It cannot touch what she is: her face, hair, eyes and lantern never change. Back in the Stillhouse she is in her white coat again."
+ },
+ "costs": [
+  {"cost": "flame", "rule": "Every crossing burns part of the lantern's flame; it burns lower the longer she stays. When it gutters she must leave through the nearest frame or be stranded. Practical limit: about one local night per world visit.", "screen": "the flame visibly lower in late beats; guttering = travel-out"},
+  {"cost": "memory (suspected)", "rule": "Something she carries out of a world is paid for with something of her own. She suspects it is memory: she has forgotten before. Never stated as fact (open mystery 'forgotten-before').", "screen": "never shown directly"},
+  {"cost": "ember", "rule": "She must carry one ember home from every world, or the story goes dark in its jar. One per video (lore/universe.json ember rule).", "screen": "ember drifts into the lantern in the outro"}
+ ],
+ "limits": [
+  "One world per episode by default; at most two, joined by an on-screen travel transition.",
+  "She cannot cross within the same world: inside a world she walks, rides or climbs like anyone else.",
+  "She cannot change the past. Into-the-past sequences are memories she witnesses (modes D and H); she cannot speak to anyone in them or be seen.",
+  "She can never meet herself: she cannot enter a world at a moment where she already is.",
+  "Nothing alive crosses with her (no companions between worlds). The only exception is the moth, which nobody points out.",
+  "A taken object crumbles to dust at the threshold. Only objects given freely cross with her.",
+  "She cannot carry a world's light into another world. She can light another lantern from her own flame (Embers 3); a flame given is not an ember.",
+  "The lantern cannot open a frame into a world the Hush has fully eaten."
+ ],
+ "carry": {
+  "always": ["her lantern", "the clothes the threshold gives her"],
+  "allowed": ["objects given to her freely (record each with an object_gained event; she keeps it in the Stillhouse unless the story needs it)", "one ember per world"],
+  "never": ["living beings", "stolen or taken objects", "a world's light", "weapons drawn against anyone (she never carries a weapon)"]
+ },
+ "transition_templates": {
+  "threshold-door": {"type": "travel-in", "shots": [
+    {"type": "insert", "frame": "detail", "cam": "slow-push", "s": 1.2, "what": "a door, gate or frame in the new world glows at its edges and opens"},
+    {"type": "establishing", "frame": "wide", "cam": "rise", "s": 2.5, "what": "the world revealed past the doorway"}],
+   "sound": "door creak into the world's bed fading up", "lantern": "flare green, then settle to the episode's mood", "grade": "the Archive's warm grade cross-fades into the world's palette", "compositing": "light spill from the frame is green for one second"},
+  "page-turn": {"type": "travel-in", "shots": [
+    {"type": "insert", "frame": "detail", "cam": "slow-push", "s": 1.4, "what": "a book in the Archive lies open; an illustration glows; the camera pushes into it"},
+    {"type": "establishing", "frame": "wide", "cam": "parallax-glide", "s": 2.5, "what": "the illustration's lines fill with colour and become the world"}],
+   "sound": "page turn, then the world's bed", "lantern": "green", "grade": "from ink-and-paper monochrome to full palette", "compositing": "paper texture overlay fading out"},
+  "mirror-step": {"type": "travel-in", "shots": [
+    {"type": "insert", "frame": "detail", "cam": "slow-push", "s": 1.2, "what": "a mirror shows a room that is not there; its surface ripples"},
+    {"type": "medium", "frame": "cowboy", "cam": "static-hold", "s": 1.5, "what": "Lotus steps out of a mirror in the new world, glass rippling behind her"}],
+   "sound": "glass ring", "lantern": "white flash then mood", "grade": "mirror-flip of the palette", "compositing": "ripple distortion on the frame"},
+  "ember-trail": {"type": "travel-in", "shots": [
+    {"type": "tracking", "frame": "wide", "cam": "parallax-glide", "s": 2.0, "what": "follow a single ember drifting through darkness until it lands on something in the new world"}],
+   "sound": "ember chime, then the world's bed", "lantern": "amber", "grade": "black to palette", "compositing": "particle trail"},
+  "fracture": {"type": "travel-in", "shots": [
+    {"type": "insert", "frame": "detail", "cam": "snap-zoom", "s": 0.8, "what": "a crack runs across the world like broken glass; light pours through"},
+    {"type": "wide", "frame": "wide", "cam": "rise", "s": 2.0, "what": "Lotus lands hard on the other side; the crack seals behind her"}],
+   "sound": "glass crack, rumble", "lantern": "red", "grade": "colour bleeds in from the crack", "compositing": "crack mask, chromatic split for 6 frames"},
+  "symbol-gate": {"type": "travel-in", "shots": [
+    {"type": "insert", "frame": "detail", "cam": "slow-push", "s": 1.4, "what": "a glowing symbol on a wall or page unfolds into an opening"}],
+   "sound": "low chord", "lantern": "violet", "grade": "symbol colour floods the frame, then the palette", "compositing": "line-draw animation of the symbol"},
+  "lantern-gutter": {"type": "travel-out", "shots": [
+    {"type": "close-up", "frame": "upper", "cam": "static-hold", "s": 1.2, "what": "the lantern flame gutters"},
+    {"type": "wide", "frame": "wide", "cam": "rise", "s": 2.0, "what": "the world dissolves into embers that are drawn into the lantern"}],
+   "sound": "flame flutter, ember chime", "lantern": "flame low", "grade": "palette drains to ember-orange then black", "compositing": "ember particles toward the lantern"},
+  "door-closes": {"type": "travel-out", "shots": [
+    {"type": "wide", "frame": "wide", "cam": "static-hold", "s": 1.6, "what": "Lotus steps through a frame; it closes behind her; the world carries on without her"}],
+   "sound": "door shut, world bed continues 1 s then cuts", "lantern": "mood", "grade": "hold", "compositing": "none"},
+  "page-close": {"type": "travel-out", "shots": [
+    {"type": "establishing", "frame": "wide", "cam": "rise", "s": 2.0, "what": "the world flattens into an illustration; the book closes"}],
+   "sound": "book closing", "lantern": "amber", "grade": "palette to ink", "compositing": "paper texture overlay fading in"},
+  "relic-glow": {"type": "into-past", "shots": [
+    {"type": "insert", "frame": "detail", "cam": "slow-push", "s": 1.4, "what": "push into a relic (a crown, a letter, a toy) as it glows faintly"}],
+   "sound": "her voice continues; the present's bed fades; the past's bed fades up", "lantern": "blue (memory)", "grade": "past grade: lower saturation, warmer or cooler by world, soft vignette, light grain", "compositing": "edge glow on the relic"},
+  "memory-ripple": {"type": "into-past", "shots": [
+    {"type": "wide", "frame": "wide", "cam": "static-hold", "s": 1.0, "what": "the present scene ripples like water and settles into the same place long ago"}],
+   "sound": "reverse swell", "lantern": "blue", "grade": "past grade", "compositing": "ripple distortion"},
+  "return-to-relic": {"type": "out-of-past", "shots": [
+    {"type": "insert", "frame": "detail", "cam": "rise", "s": 1.2, "what": "pull back out of the relic to the present; Lotus is holding it"}],
+   "sound": "present bed returns", "lantern": "mood", "grade": "present grade", "compositing": "edge glow fades"}
+ },
+ "lore_ties": {
+  "stillhouse": "her home inside the Archive; the jars of embers",
+  "threshold": "the lone door seen in series episodes is the Archive end of every crossing",
+  "embers": "one per world visit; the outro ember",
+  "moth": "the only thing that crosses with her uninvited",
+  "the_hush": "worlds the Hush has fully eaten cannot be entered; their shelves are dark",
+  "her_eye": "unrelated to travel; it sees endings, not doors"
+ }
+}

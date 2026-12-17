@@ -1,0 +1,284 @@
+[
+ {
+  "id": "series-embers-01#1",
+  "order": 1,
+  "story": "series-embers-01",
+  "type": "world_visited",
+  "world": "halloway",
+  "summary": "Lotus comes through the door into Halloway."
+ },
+ {
+  "id": "series-embers-01#2",
+  "order": 1,
+  "story": "series-embers-01",
+  "type": "outfit_worn",
+  "outfit": "archive-keeper",
+  "world": "halloway"
+ },
+ {
+  "id": "series-embers-01#3",
+  "order": 1,
+  "story": "series-embers-01",
+  "type": "character_introduced",
+  "character": "tamsin",
+  "summary": "Tamsin writes her name on her hand every morning."
+ },
+ {
+  "id": "series-embers-01#4",
+  "order": 1,
+  "story": "series-embers-01",
+  "type": "mystery_opened",
+  "mystery": "the-hush"
+ },
+ {
+  "id": "series-embers-01#5",
+  "order": 1,
+  "story": "series-embers-01",
+  "type": "mystery_opened",
+  "mystery": "her-eye"
+ },
+ {
+  "id": "series-embers-01#6",
+  "order": 1,
+  "story": "series-embers-01",
+  "type": "mystery_opened",
+  "mystery": "halloway-erasure"
+ },
+ {
+  "id": "series-embers-01#7",
+  "order": 1,
+  "story": "series-embers-01",
+  "type": "mystery_opened",
+  "mystery": "tamsin-name"
+ },
+ {
+  "id": "series-embers-01#8",
+  "order": 1,
+  "story": "series-embers-01",
+  "type": "mystery_opened",
+  "mystery": "lotus-name"
+ },
+ {
+  "id": "series-embers-01#9",
+  "order": 1,
+  "story": "series-embers-01",
+  "type": "ember_collected",
+  "world": "halloway"
+ },
+ {
+  "id": "series-embers-02#1",
+  "order": 2,
+  "story": "series-embers-02",
+  "type": "world_visited",
+  "world": "halloway"
+ },
+ {
+  "id": "series-embers-02#2",
+  "order": 2,
+  "story": "series-embers-02",
+  "type": "outfit_worn",
+  "outfit": "archive-keeper",
+  "world": "halloway"
+ },
+ {
+  "id": "series-embers-02#3",
+  "order": 2,
+  "story": "series-embers-02",
+  "type": "character_introduced",
+  "character": "edda-vane",
+  "summary": "Halloway's lamplighter, the first person the Hush took."
+ },
+ {
+  "id": "series-embers-02#4",
+  "order": 2,
+  "story": "series-embers-02",
+  "type": "character_status",
+  "character": "edda-vane",
+  "status": "missing"
+ },
+ {
+  "id": "series-embers-02#5",
+  "order": 2,
+  "story": "series-embers-02",
+  "type": "mystery_closed",
+  "mystery": "lotus-name",
+  "summary": "Tamsin reads Lotus's name back from her notebook."
+ },
+ {
+  "id": "series-embers-02#6",
+  "order": 2,
+  "story": "series-embers-02",
+  "type": "mystery_opened",
+  "mystery": "forgotten-before"
+ },
+ {
+  "id": "series-embers-02#7",
+  "order": 2,
+  "story": "series-embers-02",
+  "type": "mystery_opened",
+  "mystery": "twin-lantern"
+ },
+ {
+  "id": "series-embers-02#8",
+  "order": 2,
+  "story": "series-embers-02",
+  "type": "ember_collected",
+  "world": "halloway"
+ },
+ {
+  "id": "series-embers-03#1",
+  "order": 3,
+  "story": "series-embers-03",
+  "type": "world_visited",
+  "world": "halloway"
+ },
+ {
+  "id": "series-embers-03#2",
+  "order": 3,
+  "story": "series-embers-03",
+  "type": "outfit_worn",
+  "outfit": "archive-keeper",
+  "world": "halloway"
+ },
+ {
+  "id": "series-embers-03#3",
+  "order": 3,
+  "story": "series-embers-03",
+  "type": "object_given",
+  "object": "edda-lantern",
+  "to": "tamsin",
+  "by": "lotus",
+  "summary": "Lotus lights Edda's lantern from her flame and gives it to Tamsin."
+ },
+ {
+  "id": "series-embers-03#4",
+  "order": 3,
+  "story": "series-embers-03",
+  "type": "mystery_closed",
+  "mystery": "halloway-erasure"
+ },
+ {
+  "id": "series-embers-03#5",
+  "order": 3,
+  "story": "series-embers-03",
+  "type": "mystery_closed",
+  "mystery": "tamsin-name"
+ },
+ {
+  "id": "series-embers-03#6",
+  "order": 3,
+  "story": "series-embers-03",
+  "type": "mystery_opened",
+  "mystery": "own-ending"
+ },
+ {
+  "id": "series-embers-03#7",
+  "order": 3,
+  "story": "series-embers-03",
+  "type": "clue_found",
+  "mystery": "her-eye",
+  "clue": "it showed her how Halloway ends, and then her own ending"
+ },
+ {
+  "id": "series-embers-03#8",
+  "order": 3,
+  "story": "series-embers-03",
+  "type": "ember_collected",
+  "world": "halloway"
+ },
+ {
+  "id": "lotus-city-01#1",
+  "order": 4,
+  "story": "lotus-city-01",
+  "type": "world_visited",
+  "world": "morrow",
+  "summary": "Lotus arrives in Morrow through a door in the city wall."
+ },
+ {
+  "id": "lotus-city-01#2",
+  "order": 4,
+  "story": "lotus-city-01",
+  "type": "outfit_worn",
+  "outfit": "morrow-greatcoat",
+  "world": "morrow"
+ },
+ {
+  "id": "lotus-city-01#3",
+  "order": 4,
+  "story": "lotus-city-01",
+  "type": "character_introduced",
+  "character": "oriel",
+  "summary": "Oriel, a young lamplighter, meets Lotus."
+ },
+ {
+  "id": "lotus-city-01#4",
+  "order": 4,
+  "story": "lotus-city-01",
+  "type": "character_introduced",
+  "character": "morrow-voice",
+  "summary": "A voice in the dark answers: 'We buried it.'"
+ },
+ {
+  "id": "lotus-city-01#5",
+  "order": 4,
+  "story": "lotus-city-01",
+  "type": "relationship_changed",
+  "a": "lotus",
+  "b": "oriel",
+  "kind": "ally",
+  "summary": "Oriel shows Lotus the painting."
+ },
+ {
+  "id": "lotus-city-01#6",
+  "order": 4,
+  "story": "lotus-city-01",
+  "type": "symbol_seen",
+  "symbol": "shut-eye-sun",
+  "summary": "A sun with its eye shut, painted in the corner of the sunrise."
+ },
+ {
+  "id": "lotus-city-01#7",
+  "order": 4,
+  "story": "lotus-city-01",
+  "type": "mystery_opened",
+  "mystery": "morrow-buried-sun"
+ },
+ {
+  "id": "lotus-city-01#8",
+  "order": 4,
+  "story": "lotus-city-01",
+  "type": "mystery_opened",
+  "mystery": "shut-eye-sun"
+ },
+ {
+  "id": "lotus-city-01#9",
+  "order": 4,
+  "story": "lotus-city-01",
+  "type": "clue_found",
+  "mystery": "morrow-buried-sun",
+  "clue": "the oldest painting in Morrow shows a sunrise over the same towers"
+ },
+ {
+  "id": "lotus-city-01#10",
+  "order": 4,
+  "story": "lotus-city-01",
+  "type": "clue_found",
+  "mystery": "morrow-buried-sun",
+  "clue": "the voice says 'We buried it'"
+ },
+ {
+  "id": "lotus-city-01#11",
+  "order": 4,
+  "story": "lotus-city-01",
+  "type": "clue_found",
+  "mystery": "morrow-buried-sun",
+  "clue": "the cobblestones are warm and glow gold from below"
+ },
+ {
+  "id": "lotus-city-01#12",
+  "order": 4,
+  "story": "lotus-city-01",
+  "type": "ember_collected",
+  "world": "morrow"
+ }
+]

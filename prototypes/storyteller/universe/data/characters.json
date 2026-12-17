@@ -1,0 +1,226 @@
+{
+ "lotus": {
+  "id": "lotus",
+  "name": "Lotus",
+  "world": "lantern-archive",
+  "kind": "person",
+  "role": "host and narrator; travels between worlds and tells their stories",
+  "status": "alive",
+  "first_story": "series-embers-01",
+  "explain": "the traveller with the green lantern",
+  "description": "The keeper of the Lantern Archive. Canon look, personality and voice: prototypes/storyteller/canon/lotus.json.",
+  "visual": {
+   "drawn": true,
+   "prompt": "see canon/lotus.json prompt.identity plus the episode's outfit (universe/data/outfits.json)",
+   "negative": "see canon/lotus.json prompt.negative"
+  },
+  "voice": {
+   "id": "af_heart",
+   "status": "locked",
+   "speed": null,
+   "delivery": "warm alto, soft, unhurried; speed set by the genre (canon voice)"
+  },
+  "traits": [
+   "curious",
+   "intelligent",
+   "adventurous",
+   "mysterious",
+   "occasionally sarcastic",
+   "compassionate",
+   "capable of fear"
+  ],
+  "secrets": [
+   "she has forgotten before",
+   "her covered eye showed her her own ending"
+  ],
+  "recurring": true
+ },
+ "tamsin": {
+  "id": "tamsin",
+  "name": "Tamsin",
+  "world": "halloway",
+  "kind": "person",
+  "role": "a girl of Halloway who wrote down every name in town; now carries Edda's lantern and tells Halloway its stories",
+  "status": "alive",
+  "first_story": "series-embers-01",
+  "explain": "a girl from Halloway who wrote everyone's name down",
+  "description": "Wrote 312 names in a notebook and read them aloud each night. Wrote her own name on her hand because nobody said it to her.",
+  "visual": {
+   "drawn": false,
+   "prompt": null,
+   "negative": null,
+   "note": "never drawn so far; implied by her notebook, steps and voice in narration"
+  },
+  "voice": {
+   "id": "bf_lily",
+   "status": "reserved",
+   "speed": 1.0,
+   "delivery": "young, quick, careful with names",
+   "note": "reserved, not yet heard in an episode; lock it at her first spoken line"
+  },
+  "traits": [
+   "stubborn",
+   "careful",
+   "kind"
+  ],
+  "recurring": true
+ },
+ "edda-vane": {
+  "id": "edda-vane",
+  "name": "Edda Vane",
+  "world": "halloway",
+  "kind": "person",
+  "role": "Halloway's lamplighter and storyteller; kept Lotus's note for forty years",
+  "status": "missing",
+  "first_story": "series-embers-02",
+  "explain": "Halloway's old lamplighter, the first person the Hush took",
+  "description": "Owned a lantern identical to Lotus's. The first person the Hush took after the town stopped listening. Her fate is open.",
+  "visual": {
+   "drawn": false,
+   "prompt": null,
+   "negative": null,
+   "note": "never drawn; her lane, kitchen and lantern stand in for her"
+  },
+  "voice": {
+   "id": "bf_isabella",
+   "status": "reserved",
+   "speed": 0.9,
+   "delivery": "old, low, steady",
+   "note": "reserved for a possible return"
+  },
+  "traits": [
+   "patient",
+   "faithful"
+  ],
+  "recurring": true
+ },
+ "oriel": {
+  "id": "oriel",
+  "name": "Oriel",
+  "world": "morrow",
+  "kind": "person",
+  "role": "a young lamplighter of Morrow who keeps the lamps lit on one street; has never heard of daylight",
+  "status": "alive",
+  "first_story": "lotus-city-01",
+  "explain": "a young lamplighter of Morrow",
+  "description": "About nineteen. Proud of his trade, quick to laugh, takes everything the Lampwardens say as plain fact until he sees the painting. He has only ever known night, so 'morning' is a word he has never heard. His name is an old Morrow word for a window; nobody in the city opens one.",
+  "visual": {
+   "drawn": true,
+   "prompt": "1boy, solo, original, young man, short messy brown hair, pale skin, soot smudge on cheek, wide grey eyes, patched dark blue wool coat, fingerless gloves, brass hook on belt, holding long lamplighter pole",
+   "negative": "black hair, green eyes, hair over one eye, white coat, lantern, 1girl, multiple boys, child, chibi",
+   "palette": [
+    "#26324a",
+    "#7a4a1c",
+    "#c9a46a",
+    "#e8dcc8"
+   ],
+   "note": "Hair and eye colours are chosen so he can never be confused with Lotus (black hair, green eyes, covered eye)."
+  },
+  "voice": {
+   "id": "am_michael",
+   "status": "locked",
+   "speed": 1.0,
+   "delivery": "young, warm, a little cocky; drops to near-whisper when frightened",
+   "locked_on": "2026-12-17",
+   "locked_in": "lotus-city-01"
+  },
+  "traits": [
+   "proud of his work",
+   "curious once shown something",
+   "loyal to his street"
+  ],
+  "arc": [
+   "lotus-city-01: learns there was once a 'morning' and asks what it was"
+  ],
+  "recurring": true
+ },
+ "morrow-voice": {
+  "id": "morrow-voice",
+  "name": "the voice in the dark",
+  "world": "morrow",
+  "kind": "collective",
+  "role": "the voice that answers from the darkness when Morrow's lamps go out; several voices speaking as one",
+  "status": "unknown",
+  "first_story": "lotus-city-01",
+  "explain": "a voice from the darkness",
+  "description": "Never seen. Speaks in the plural ('We buried it'). Identity is an open mystery (see mysteries.json: morrow-buried-sun).",
+  "visual": {
+   "drawn": false,
+   "prompt": null,
+   "negative": null,
+   "note": "never shown in episode 1: black frame only"
+  },
+  "voice": {
+   "id": "bm_george",
+   "status": "locked",
+   "speed": 0.8,
+   "delivery": "slow, low, calm; layered: the same take doubled and pitched about 3 semitones down at 30% so it sounds like several people speaking as one",
+   "locked_on": "2026-12-17",
+   "locked_in": "lotus-city-01"
+  },
+  "traits": [
+   "patient",
+   "certain"
+  ],
+  "secrets": [
+   "they are the Lampwardens"
+  ],
+  "recurring": true
+ },
+ "mimoz": {
+  "id": "mimoz",
+  "name": "Mimoz",
+  "world": "rookhaven",
+  "kind": "person",
+  "role": "the oldest woman in Rookhaven; her sister is one of the stone people in the square",
+  "status": "alive",
+  "first_story": "lotus-outline-02-rookhaven",
+  "explain": "the oldest woman in Rookhaven",
+  "description": "Generated archetype 'the elder who remembers' (worldgen seed 404), promoted for outline 02. Rambling, warm, suddenly precise.",
+  "visual": {
+   "drawn": true,
+   "prompt": "1girl, solo, original, old woman, grey hair, brown eyes, layered felt doublet, sheepskin shawl",
+   "negative": "black hair, green eyes, hair over one eye, white coat, lantern, young"
+  },
+  "voice": {
+   "id": "af_bella",
+   "status": "reserved",
+   "speed": 0.9,
+   "delivery": "old, warm, slow, then suddenly precise"
+  },
+  "traits": [
+   "warm",
+   "stubborn",
+   "guilty"
+  ],
+  "recurring": false
+ },
+ "ilse": {
+  "id": "ilse",
+  "name": "Ilse",
+  "world": "rookhaven",
+  "kind": "person",
+  "role": "Mimoz's sister; broke a spoken promise 170 years ago and turned to stone",
+  "status": "transformed",
+  "origin_status": "transformed",
+  "first_story": "lotus-outline-02-rookhaven",
+  "explain": "Mimoz's sister, now one of the stone people",
+  "description": "Seen alive only in the past sequence of outline 02.",
+  "visual": {
+   "drawn": true,
+   "prompt": "1girl, solo, original, young woman, grey hair, violet eyes, layered felt doublet, ice-cutter's hook",
+   "negative": "black hair, green eyes, hair over one eye, white coat, lantern"
+  },
+  "voice": {
+   "id": "af_kore",
+   "status": "reserved",
+   "speed": 1.0,
+   "delivery": "young, quick, defiant"
+  },
+  "traits": [
+   "defiant",
+   "brave"
+  ],
+  "recurring": false
+ }
+}

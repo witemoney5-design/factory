@@ -1,0 +1,68 @@
+{
+ "series-embers-01": {
+  "id": "series-embers-01",
+  "title": "Embers, Episode 1: The Town With No Names",
+  "order": 1,
+  "world": "halloway",
+  "mode": "C",
+  "opening": "relic-first",
+  "status": "written",
+  "file": "stories/series-embers-01.json",
+  "outfit": "archive-keeper"
+ },
+ "series-embers-02": {
+  "id": "series-embers-02",
+  "title": "Embers, Episode 2",
+  "order": 2,
+  "world": "halloway",
+  "mode": "B",
+  "opening": "mid-adventure",
+  "status": "written",
+  "file": "stories/series-embers-02.json",
+  "outfit": "archive-keeper"
+ },
+ "series-embers-03": {
+  "id": "series-embers-03",
+  "title": "Embers, Episode 3: What the Eye Sees",
+  "order": 3,
+  "world": "halloway",
+  "mode": "C",
+  "opening": "mid-adventure",
+  "status": "written",
+  "file": "stories/series-embers-03.json",
+  "outfit": "archive-keeper"
+ },
+ "lotus-city-01": {
+  "id": "lotus-city-01",
+  "title": "The City Where Everyone Forgot the Sun",
+  "order": 4,
+  "world": "morrow",
+  "mode": "B",
+  "opening": "new-doorway",
+  "status": "written",
+  "file": "stories/lotus-city-01.json",
+  "outfit": "morrow-greatcoat"
+ },
+ "lotus-outline-03-morrow-below": {
+  "id": "lotus-outline-03-morrow-below",
+  "title": "Morrow, Below",
+  "order": 6,
+  "world": "morrow",
+  "mode": "F",
+  "opening": "mid-adventure",
+  "status": "outlined",
+  "file": "stories/lotus-outline-03-morrow-below.json",
+  "outfit": "morrow-greatcoat"
+ },
+ "lotus-outline-02-rookhaven": {
+  "id": "lotus-outline-02-rookhaven",
+  "title": "The Square of Stone People",
+  "order": 5,
+  "world": "rookhaven",
+  "mode": "D",
+  "opening": "stranger-speaks",
+  "status": "outlined",
+  "file": "stories/lotus-outline-02-rookhaven.json",
+  "outfit": "winter-traveler"
+ }
+}

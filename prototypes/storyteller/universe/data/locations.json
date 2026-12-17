@@ -1,0 +1,170 @@
+{
+ "stillhouse": {
+  "id": "stillhouse",
+  "name": "the Stillhouse",
+  "world": "lantern-archive",
+  "prompt": "lighthouse interior, spiral staircase, shelves of glass jars with small glowing embers, wooden floor, rain on window, night, warm candlelight",
+  "explain": "Lotus's tower of ember jars inside the Archive",
+  "first_story": "series-embers-01"
+ },
+ "threshold": {
+  "id": "threshold",
+  "name": "the threshold",
+  "world": "lantern-archive",
+  "prompt": "old wooden door standing alone, light spilling from the gap, dark void, mist",
+  "explain": "a door standing alone that opens onto the next story",
+  "first_story": "series-embers-01"
+ },
+ "archive-stacks": {
+  "id": "archive-stacks",
+  "name": "the stacks",
+  "world": "lantern-archive",
+  "prompt": "endless library, towering wooden bookshelves vanishing upward into darkness, spiral ladders, small doors set into the ends of shelves, floating dust, warm lamps, night",
+  "explain": "the endless shelves of the Lantern Archive",
+  "first_story": "series-embers-01"
+ },
+ "halloway-street": {
+  "id": "halloway-street",
+  "name": "Halloway main street",
+  "world": "halloway",
+  "prompt": "small town main street, overcast, shop signs completely blank, empty pavement",
+  "explain": null,
+  "first_story": "series-embers-01"
+ },
+ "blank-graves": {
+  "id": "blank-graves",
+  "name": "the graveyard",
+  "world": "halloway",
+  "prompt": "village graveyard, gravestones with no writing, mist, grey sky",
+  "explain": null,
+  "first_story": "series-embers-01"
+ },
+ "tamsin-steps": {
+  "id": "tamsin-steps",
+  "name": "Tamsin's steps",
+  "world": "halloway",
+  "prompt": "front steps of a small house at dusk, open handwritten notebook lying on the step, porch light, blank house number",
+  "explain": null,
+  "first_story": "series-embers-02"
+ },
+ "edda-lane": {
+  "id": "edda-lane",
+  "name": "Edda's lane",
+  "world": "halloway",
+  "prompt": "narrow cobbled lane at night, row of old iron street lamps all unlit, one small cottage at the far end with its door ajar, mist",
+  "explain": null,
+  "first_story": "series-embers-02"
+ },
+ "edda-kitchen": {
+  "id": "edda-kitchen",
+  "name": "Edda Vane's kitchen",
+  "world": "halloway",
+  "prompt": "small old cottage kitchen at night, wooden table, an unlit old lantern on the table, a handwritten paper note pinned to the wall above it, dust, cold moonlight through window",
+  "explain": null,
+  "first_story": "series-embers-02"
+ },
+ "halloway-square": {
+  "id": "halloway-square",
+  "name": "the square",
+  "world": "halloway",
+  "prompt": "small town square at night, stone steps up to an old clock, iron street lamps, shop signs above the square, light rain",
+  "explain": null,
+  "first_story": "series-embers-03"
+ },
+ "morrow-wall-door": {
+  "id": "morrow-wall-door",
+  "name": "a door in the city wall",
+  "world": "morrow",
+  "prompt": "old iron-bound wooden door set into a high dark stone city wall, golden light leaking around its edges, cobblestones, night, smoke",
+  "explain": "the doorway Lotus arrives through",
+  "first_story": "lotus-city-01"
+ },
+ "morrow-skyline": {
+  "id": "morrow-skyline",
+  "name": "Morrow from the rim",
+  "world": "morrow",
+  "prompt": "vast old city in a deep stone gorge at night, thousands of small warm oil lamps along every street, tall narrow stone towers, lamp towers on the rim, black starless sky, smoke haze over the roofs",
+  "explain": null,
+  "first_story": "lotus-city-01"
+ },
+ "morrow-lamp-street": {
+  "id": "morrow-lamp-street",
+  "name": "a lamplit street",
+  "world": "morrow",
+  "prompt": "narrow cobbled street between tall leaning stone houses, iron oil lamps on brackets on every wall, chains of small lamps strung across the street, closed wooden shutters, warm pools of lamplight, deep shadows, night",
+  "explain": null,
+  "first_story": "lotus-city-01"
+ },
+ "morrow-lamp-chain": {
+  "id": "morrow-lamp-chain",
+  "name": "lamp chains",
+  "world": "morrow",
+  "prompt": "close-up of a chain of small iron oil lamps strung across an alley, smoked glass, small flames, soot, night, bokeh",
+  "explain": null,
+  "first_story": "lotus-city-01"
+ },
+ "morrow-lamp-post": {
+  "id": "morrow-lamp-post",
+  "name": "Oriel's lamp post",
+  "world": "morrow",
+  "prompt": "tall black iron lamp post with a wooden ladder leaning on it, small square with cobblestones, a brass oil can on the ground, lamplight, night, smoke",
+  "explain": null,
+  "first_story": "lotus-city-01"
+ },
+ "morrow-gallery": {
+  "id": "morrow-gallery",
+  "name": "the Hall of Pictures",
+  "world": "morrow",
+  "prompt": "abandoned old hall, rows of large paintings covered with grey dust sheets, one dust sheet pulled to the floor, cracked marble floor, high shuttered windows, single warm lamp, dust in the air, night",
+  "explain": "a shuttered hall of old paintings",
+  "first_story": "lotus-city-01"
+ },
+ "morrow-sunrise-painting": {
+  "id": "morrow-sunrise-painting",
+  "name": "the sunrise painting",
+  "world": "morrow",
+  "prompt": "old oil painting in a heavy gilded frame, a golden sunrise over a city of tall stone towers in a gorge, warm light rays, cracked varnish, dust, lamplight",
+  "explain": null,
+  "first_story": "lotus-city-01"
+ },
+ "morrow-painting-corner": {
+  "id": "morrow-painting-corner",
+  "name": "the painting's corner",
+  "world": "morrow",
+  "prompt": "extreme close-up of the corner of an old oil painting, a small painted symbol of a sun with a single closed eye in its centre, cracked varnish, gilded frame edge, lamplight",
+  "explain": null,
+  "first_story": "lotus-city-01"
+ },
+ "morrow-street-dark": {
+  "id": "morrow-street-dark",
+  "name": "the street going dark",
+  "world": "morrow",
+  "prompt": "narrow cobbled street at night, the iron oil lamps going out one after another from the far end toward the viewer, thin smoke rising from lamp glass, darkness swallowing the street",
+  "explain": null,
+  "first_story": "lotus-city-01"
+ },
+ "morrow-dark": {
+  "id": "morrow-dark",
+  "name": "darkness",
+  "world": "morrow",
+  "prompt": "almost completely black frame, faint outline of stone walls, one thin wisp of smoke, starless",
+  "explain": null,
+  "first_story": "lotus-city-01"
+ },
+ "morrow-underglow": {
+  "id": "morrow-underglow",
+  "name": "the warm stones",
+  "world": "morrow",
+  "prompt": "close-up of wet cobblestones at night, faint golden light glowing up through the cracks between the stones, thin steam rising, dark, a pool of green lantern light at the edge",
+  "explain": null,
+  "first_story": "lotus-city-01"
+ },
+ "morrow-from-above": {
+  "id": "morrow-from-above",
+  "name": "Morrow from above, dark",
+  "world": "morrow",
+  "prompt": "aerial view of a vast old city at night with every lamp out, black rooftops, thin lines of golden light glowing beneath the streets like veins, one tiny green point of light in the middle, smoke",
+  "explain": null,
+  "first_story": "lotus-city-01"
+ }
+}

@@ -1,0 +1,439 @@
+{
+ "schema": 2,
+ "id": "lotus-city-01",
+ "genre": "series",
+ "structure": "series-episode",
+ "hook_type": "impossible-fact",
+ "ending_type": "cliffhanger",
+ "format": "series",
+ "title": "The City Where Everyone Forgot the Sun",
+ "series": {
+  "id": "lantern-archive",
+  "title": "The Lantern Archive",
+  "episode": 1,
+  "home_genre": "mystery",
+  "threads_open": [
+   "What did Morrow bury, and who are 'we'?",
+   "the sun with its eye shut, painted in the corner of the sunrise"
+  ],
+  "threads_closed": []
+ },
+ "logline": "Lotus walks into a city that has been dark for three hundred years, shows a young lamplighter a painting of the sun, and asks the one question Morrow is not allowed to answer.",
+ "world": "morrow",
+ "order": 4,
+ "mode": "B",
+ "opening": "new-doorway",
+ "target_s": [
+  45,
+  60
+ ],
+ "lotus": {
+  "outfit": "morrow-greatcoat",
+  "screen_share": [
+   0.1,
+   0.2
+  ]
+ },
+ "cast": {
+  "lotus": {
+   "character": "lotus",
+   "voice": "af_heart"
+  },
+  "oriel": {
+   "character": "oriel",
+   "voice": "am_michael"
+  },
+  "voice": {
+   "character": "morrow-voice",
+   "voice": "bm_george"
+  }
+ },
+ "terms": {
+  "Morrow": "dark for 300 years"
+ },
+ "lore": [
+  "moth",
+  "ember",
+  "lantern"
+ ],
+ "beats": [
+  {
+   "act": "hook",
+   "transition": {
+    "type": "travel-in",
+    "template": "threshold-door"
+   },
+   "lines": [
+    {
+     "who": "lotus",
+     "vo": true,
+     "text": "Morrow has been dark for 300 years. Nobody here remembers why."
+    }
+   ],
+   "shots": [
+    {
+     "type": "insert",
+     "loc": "morrow-wall-door",
+     "frame": "detail",
+     "cam": "slow-push",
+     "lotus": "absent",
+     "s": 1.6,
+     "note": "Travel in: an old door in the city wall glows at its edges and swings open. Green light spills onto the cobbles, then fades."
+    },
+    {
+     "type": "establishing",
+     "loc": "morrow-skyline",
+     "frame": "wide",
+     "cam": "rise",
+     "lotus": "absent",
+     "note": "Rise over the rooftops: thousands of small amber lamps, black sky. Hold on the lamp towers where the sky should be."
+    }
+   ],
+   "sfx": [
+    "bell"
+   ],
+   "lantern": "green"
+  },
+  {
+   "act": "setup",
+   "lines": [
+    {
+     "who": "lotus",
+     "text": "A lamp on every wall. A lamp on every chain. Somebody here is very afraid of the dark.",
+     "delivery": "dry, half to herself"
+    }
+   ],
+   "shots": [
+    {
+     "type": "tracking",
+     "loc": "morrow-lamp-street",
+     "frame": "wide",
+     "cam": "parallax-glide",
+     "lotus": "in_world",
+     "expr": "curious",
+     "gesture": "walk",
+     "s": 2.4,
+     "note": "Lotus walks down the lamplit street, her green lantern the only cold colour in a street of amber."
+    },
+    {
+     "type": "insert",
+     "loc": "morrow-lamp-chain",
+     "frame": "detail",
+     "cam": "slow-push",
+     "lotus": "absent",
+     "note": "Chains of small lamps across the alley; a wick-cat asleep around a warm lamp post below."
+    },
+    {
+     "type": "pov",
+     "loc": "morrow-lamp-street",
+     "frame": "wide",
+     "cam": "static-hold",
+     "lotus": "absent",
+     "note": "Her point of view: every shutter on the street closed; one ladder leaning on a lamp post ahead."
+    }
+   ],
+   "lantern": "green"
+  },
+  {
+   "act": "development",
+   "lines": [
+    {
+     "who": "oriel",
+     "text": "Mind the ladder. I'm Oriel. I keep these lamps lit."
+    },
+    {
+     "who": "lotus",
+     "text": "All night?"
+    },
+    {
+     "who": "oriel",
+     "text": "There's only night."
+    },
+    {
+     "who": "lotus",
+     "text": "And in the morning?"
+    },
+    {
+     "who": "oriel",
+     "text": "The what?"
+    }
+   ],
+   "shots": [
+    {
+     "type": "medium",
+     "loc": "morrow-lamp-post",
+     "frame": "cowboy",
+     "cam": "rise",
+     "lotus": "absent",
+     "chars": [
+      {
+       "id": "oriel",
+       "expr": "friendly grin",
+       "pose": "on a ladder, trimming a lamp wick"
+      }
+     ],
+     "note": "Oriel on his ladder, trimming a wick, looking down at the stranger."
+    },
+    {
+     "type": "ots",
+     "loc": "morrow-lamp-post",
+     "frame": "cowboy",
+     "cam": "static-hold",
+     "lotus": "in_world",
+     "expr": "curious",
+     "gesture": "hold",
+     "s": 1.5,
+     "chars": [
+      {
+       "id": "oriel",
+       "expr": "puzzled",
+       "pose": "climbing down the ladder"
+      }
+     ],
+     "note": "Over Lotus's shoulder onto Oriel as he climbs down."
+    },
+    {
+     "type": "reaction",
+     "loc": "morrow-lamp-post",
+     "frame": "upper",
+     "cam": "slow-push",
+     "lotus": "absent",
+     "chars": [
+      {
+       "id": "oriel",
+       "expr": "honestly confused",
+       "pose": "head tilted"
+      }
+     ],
+     "note": "Oriel's honest confusion on 'The what?'. Hold one beat."
+    }
+   ],
+   "lantern": "green"
+  },
+  {
+   "act": "development",
+   "lines": [
+    {
+     "who": "lotus",
+     "vo": true,
+     "text": "Under a dust sheet, he showed me the oldest painting in the city."
+    },
+    {
+     "who": "oriel",
+     "text": "What's that bright thing, up in the sky?",
+     "delivery": "quiet, almost reverent"
+    }
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "loc": "morrow-gallery",
+     "frame": "wide",
+     "cam": "parallax-glide",
+     "lotus": "absent",
+     "moth": true,
+     "note": "The Hall of Pictures. The dust sheet slides to the floor. A pale moth drifts toward the lamplight (never pointed out)."
+    },
+    {
+     "type": "insert",
+     "loc": "morrow-sunrise-painting",
+     "frame": "detail",
+     "cam": "rise",
+     "lotus": "absent",
+     "note": "Tilt up the painting: the same towers as Morrow, and above them a golden sunrise."
+    },
+    {
+     "type": "insert",
+     "loc": "morrow-painting-corner",
+     "frame": "detail",
+     "cam": "static-hold",
+     "lotus": "absent",
+     "s": 1.0,
+     "symbols": [
+      "shut-eye-sun"
+     ],
+     "note": "Fair clue, never mentioned: in the corner, a small sun with its one eye shut."
+    },
+    {
+     "type": "reaction",
+     "loc": "morrow-gallery",
+     "frame": "upper",
+     "cam": "slow-push",
+     "lotus": "absent",
+     "chars": [
+      {
+       "id": "oriel",
+       "expr": "wonder",
+       "pose": "looking up at the painting, lamp light on his face"
+      }
+     ],
+     "note": "Oriel looks up at the sun for the first time in his life."
+    }
+   ],
+   "lantern": "amber"
+  },
+  {
+   "act": "turn",
+   "lines": [
+    {
+     "who": "lotus",
+     "text": "That's the sun. What happened to yours?",
+     "delivery": "quiet, gentle, looking at the painting"
+    }
+   ],
+   "shots": [
+    {
+     "type": "close-up",
+     "loc": "morrow-gallery",
+     "frame": "upper",
+     "cam": "static-hold",
+     "lotus": "in_world",
+     "expr": "concerned",
+     "gesture": "hold",
+     "s": 3.2,
+     "note": "Lotus in profile, the painting's gold reflected on her face. She says it softly, and lets the question hang."
+    },
+    {
+     "type": "wide",
+     "loc": "morrow-street-dark",
+     "frame": "wide",
+     "cam": "snap-zoom",
+     "lotus": "absent",
+     "s": 2.6,
+     "note": "Silence. Outside, the lamps go out one after another down the street toward us, glass smoking. Every sound goes with them."
+    },
+    {
+     "type": "reaction",
+     "loc": "morrow-gallery",
+     "frame": "cowboy",
+     "cam": "static-hold",
+     "lotus": "in_world",
+     "expr": "afraid",
+     "gesture": "raise",
+     "s": 1.6,
+     "note": "The gallery lamp dies. Lotus raises her lantern; it is now the only light in Morrow."
+    }
+   ],
+   "sfx": [
+    "heartbeat"
+   ],
+   "lantern": "red"
+  },
+  {
+   "act": "cliffhanger",
+   "lines": [
+    {
+     "who": "voice",
+     "vo": true,
+     "text": "We buried it.",
+     "delivery": "slow, calm, many voices as one"
+    },
+    {
+     "who": "lotus",
+     "vo": true,
+     "text": "The stones under my feet were warm. Somewhere under Morrow, something was still rising.",
+     "delivery": "whisper"
+    }
+   ],
+   "shots": [
+    {
+     "type": "pov",
+     "loc": "morrow-dark",
+     "frame": "wide",
+     "cam": "slow-push",
+     "lotus": "absent",
+     "s": 1.8,
+     "note": "Black. Only the voice. Nobody is visible."
+    },
+    {
+     "type": "insert",
+     "loc": "morrow-underglow",
+     "frame": "detail",
+     "cam": "parallax-glide",
+     "lotus": "absent",
+     "note": "At the edge of her lantern's pool, gold light breathes up between the cobblestones."
+    },
+    {
+     "type": "establishing",
+     "loc": "morrow-from-above",
+     "frame": "wide",
+     "cam": "rise",
+     "lotus": "absent",
+     "s": 3.4,
+     "note": "Reveal: rise high over the dark city. Thin lines of gold glow beneath every street like veins, pulsing slowly. One tiny green point of light in the middle: Lotus."
+    }
+   ],
+   "sfx": [
+    "sting"
+   ],
+   "lantern": "white"
+  }
+ ],
+ "continuity": {
+  "events": [
+   {
+    "type": "world_visited",
+    "world": "morrow",
+    "summary": "Lotus arrives in Morrow through a door in the city wall."
+   },
+   {
+    "type": "outfit_worn",
+    "outfit": "morrow-greatcoat",
+    "world": "morrow"
+   },
+   {
+    "type": "character_introduced",
+    "character": "oriel",
+    "summary": "Oriel, a young lamplighter, meets Lotus."
+   },
+   {
+    "type": "character_introduced",
+    "character": "morrow-voice",
+    "summary": "A voice in the dark answers: 'We buried it.'"
+   },
+   {
+    "type": "relationship_changed",
+    "a": "lotus",
+    "b": "oriel",
+    "kind": "ally",
+    "summary": "Oriel shows Lotus the painting."
+   },
+   {
+    "type": "symbol_seen",
+    "symbol": "shut-eye-sun",
+    "summary": "A sun with its eye shut, painted in the corner of the sunrise."
+   },
+   {
+    "type": "mystery_opened",
+    "mystery": "morrow-buried-sun"
+   },
+   {
+    "type": "mystery_opened",
+    "mystery": "shut-eye-sun"
+   },
+   {
+    "type": "clue_found",
+    "mystery": "morrow-buried-sun",
+    "clue": "the oldest painting in Morrow shows a sunrise over the same towers"
+   },
+   {
+    "type": "clue_found",
+    "mystery": "morrow-buried-sun",
+    "clue": "the voice says 'We buried it'"
+   },
+   {
+    "type": "clue_found",
+    "mystery": "morrow-buried-sun",
+    "clue": "the cobblestones are warm and glow gold from below"
+   },
+   {
+    "type": "ember_collected",
+    "world": "morrow"
+   }
+  ]
+ },
+ "next_episodes": [
+  "Morrow, Below (outline: stories/lotus-outline-03-morrow-below.json): Lotus and Oriel go down into the Undercroft to find what is still rising.",
+  "The Square of Stone People (outline: stories/lotus-outline-02-rookhaven.json): a new world, told as history (mode D)."
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "lotus-lantern": {
+  "id": "lotus-lantern",
+  "name": "Lotus's lantern",
+  "kind": "lantern",
+  "world": "lantern-archive",
+  "holder": "lotus",
+  "status": "intact",
+  "permanent": true,
+  "crosses_worlds": true,
+  "first_story": "series-embers-01",
+  "explain": "her lantern",
+  "description": "Carries embers home; its flame follows the mood; opens the way between worlds."
+ },
+ "tamsin-notebook": {
+  "id": "tamsin-notebook",
+  "name": "Tamsin's notebook",
+  "kind": "book",
+  "world": "halloway",
+  "holder": "tamsin",
+  "status": "intact",
+  "permanent": false,
+  "crosses_worlds": false,
+  "first_story": "series-embers-01",
+  "explain": "the notebook where Tamsin wrote every name",
+  "description": "312 names."
+ },
+ "edda-lantern": {
+  "id": "edda-lantern",
+  "name": "Edda Vane's lantern",
+  "kind": "lantern",
+  "world": "halloway",
+  "holder": "tamsin",
+  "status": "intact",
+  "permanent": false,
+  "crosses_worlds": false,
+  "first_story": "series-embers-02",
+  "explain": "another lantern exactly like Lotus's",
+  "description": "Lit from Lotus's flame in ep 3 (amber) and given to Tamsin.",
+  "origin_holder": "edda-kitchen"
+ },
+ "lotus-note": {
+  "id": "lotus-note",
+  "name": "the note in her handwriting",
+  "kind": "paper",
+  "world": "halloway",
+  "holder": "edda-kitchen",
+  "status": "intact",
+  "permanent": false,
+  "crosses_worlds": false,
+  "first_story": "series-embers-02",
+  "explain": "a note she wrote and forgot",
+  "description": "'If you are reading this, you forgot again.'"
+ },
+ "morrow-sunrise": {
+  "id": "morrow-sunrise",
+  "name": "the sunrise painting",
+  "kind": "painting",
+  "world": "morrow",
+  "holder": "morrow-gallery",
+  "status": "intact",
+  "permanent": false,
+  "crosses_worlds": false,
+  "first_story": "lotus-city-01",
+  "explain": "the oldest painting in Morrow",
+  "description": "A golden sunrise over the towers of Morrow; a sun with its eye shut in the corner."
+ },
+ "oriel-trimmer": {
+  "id": "oriel-trimmer",
+  "name": "Oriel's wick-trimmer",
+  "kind": "tool",
+  "world": "morrow",
+  "holder": "oriel",
+  "status": "intact",
+  "permanent": false,
+  "crosses_worlds": true,
+  "first_story": "lotus-city-01",
+  "explain": "a lamplighter's brass wick-trimmer",
+  "description": "Small brass scissors on a chain. In outline 03 Oriel gives it to Lotus freely, so it can cross worlds."
+ }
+}

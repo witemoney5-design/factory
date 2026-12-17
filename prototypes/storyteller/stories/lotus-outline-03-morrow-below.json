@@ -1,0 +1,39 @@
+{
+ "kind": "outline",
+ "id": "lotus-outline-03-morrow-below",
+ "title": "Morrow, Below",
+ "world": "morrow",
+ "order": 6,
+ "mode": "F",
+ "opening": "mid-adventure",
+ "genre": "series",
+ "structure": "series-episode",
+ "target_s": [55, 75],
+ "logline": "Lotus and Oriel run down into the Undercroft beneath Morrow with the Lampwardens behind them, and find what the city buried: not a dead sun, but a sleeping one, chained.",
+ "outfit": "morrow-greatcoat",
+ "cast": {
+  "lotus": {"character": "lotus", "voice": "af_heart"},
+  "oriel": {"character": "oriel", "voice": "am_michael"},
+  "voice": {"character": "morrow-voice", "voice": "bm_george"}
+ },
+ "lotus_screen_share": "about 18%: she is in danger herself (Survivor), but Oriel carries the episode",
+ "beats_outline": [
+  {"act": "hook", "what": "Cold open mid-run: Oriel's hand lamp swinging down a spiral stair, lamps going out above them one by one. Oriel, breathless: 'They've never put the lamps out twice in one night.' (He re-introduces himself to new viewers in the next line: 'I light lamps. I don't run from them.')", "shots": ["tracking down the stair", "insert: lamps dying above"]},
+  {"act": "setup", "what": "One line catches new viewers up: Morrow has been dark for 300 years; a voice said 'We buried it.' They are going down to see what 'it' is.", "shots": ["wide: the Undercroft gates"]},
+  {"act": "development", "what": "The Undercroft is warm. The walls are covered in sunrise paintings, all with the sun's eye shut, painted over and over.", "shots": ["establishing: vault of paintings", "insert: the shut-eye sun, a hundred times"]},
+  {"act": "development", "what": "The voice in the dark follows them, calm: 'You'll let it out.' Lotus's lantern gutters in the heat; she is afraid and says so in three words.", "shots": ["reaction: Lotus afraid", "pov: black corridor"]},
+  {"act": "turn", "what": "They reach the bottom: a great sphere of gold light lying in a pit, wrapped in iron chains, breathing slowly. Oriel gives Lotus his brass wick-trimmer: 'Take something of Morrow with you. In case.'", "shots": ["establishing: the chained sun", "two-shot: Oriel hands her the trimmer"]},
+  {"act": "cliffhanger", "what": "The voice, very close now: 'We didn't bury it to hide it from you. We buried it to hide it from what's coming.' Above them, something knocks on the outside of the sky.", "shots": ["close-up: Oriel", "wide: the city's black sky, a crack of light in it"]}
+ ],
+ "continuity": {
+  "events": [
+   {"type": "world_visited", "world": "morrow"},
+   {"type": "outfit_worn", "outfit": "morrow-greatcoat", "world": "morrow"},
+   {"type": "clue_found", "mystery": "morrow-buried-sun", "clue": "the sun is under the city, alive and chained"},
+   {"type": "clue_found", "mystery": "shut-eye-sun", "clue": "the Undercroft walls are covered in shut-eye suns"},
+   {"type": "object_given", "object": "oriel-trimmer", "by": "oriel", "to": "lotus", "summary": "Oriel gives Lotus his wick-trimmer, freely."},
+   {"type": "ember_collected", "world": "morrow"}
+  ]
+ },
+ "variety_note": "Mode F (Survivor) after D; opens mid-adventure; Oriel returns (recurring character, same locked voice); consequences of lotus-city-01 carry over; Lotus collects an object given freely."
+}

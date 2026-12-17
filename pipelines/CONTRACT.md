@@ -64,3 +64,18 @@ Each subsystem exposes `pipelines/<subsystem>/status.py: status() -> dict`. The 
 | T-057 | `pipelines/business/`, `experiments/registry/` |
 
 Each owns its `tests/test_<prefix>_*.py`. Never edit another task's paths: read them, and say what you need in your report.
+
+## Manual publishing mode (owner, 2026-12-17)
+
+The owner publishes every video personally. FACTORY never uploads anything. Work on the upload integrations (`integrations/`) is paused, and the code written so far stays untouched and unused. FACTORY produces finished, packaged videos into a Content Inbox.
+
+| Table | Written by | Read by | Rows |
+| --- | --- | --- | --- |
+| `grw_packages(item_id, version, platform, video_path, thumbnail_path, title, title_alternatives JSON, description, hashtags JSON, pinned_comment, recommended_time, recommendation_basis, metadata JSON, checks JSON, created)` | T-054 packaging | T-055 inbox | One per item, version and platform (`youtube_shorts`, `tiktok`, `youtube_long`) |
+| `ops_requests(id, item_id, kind, note, actor, ts, status)` | T-055 (owner buttons) | T-054 and the engine | `kind` is `regenerate_package`, `regenerate_thumbnail` or `revise_video`; `status` is `open`, `done` or `failed` |
+| `ops_publications(id, item_id, platform, url, published_at, actor, ts)` | T-055 ("mark as published", pasted link) | T-054 reserve, T-057, analytics | One per platform publication |
+| `ops_manual_stats(id, item_id, platform, observed_at, views, likes, comments, shares, saves, avg_view_duration_s, avg_percent_viewed, followers_gained, note, actor, ts)` | T-055 (owner entry) | analytics, T-057 | Unknown fields are NULL, never 0; source is `owner-entered` |
+
+- Reserve: days of finished, inbox-ready content against the owner's planned cadence, which is a setting. The target is 7 days when capacity permits. Quality is never traded for the reserve.
+- "Recommended posting time" carries its basis. Before real data exists, the basis is a labelled assumption from public platform guidance. After that it comes from the owner's own stats.
+- Notifications on "new video ready" go through a channel the owner chooses. Nothing is sent to a third-party service without the owner's approval.

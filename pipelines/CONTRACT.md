@@ -45,3 +45,22 @@ Each subsystem exposes `pipelines/<subsystem>/status.py: status() -> dict`. The 
 - Never fabricate data: analytics, revenue, views and competitor numbers come from an authorised API or a cited public page, or are `unavailable`.
 - Tests: `tests/test_<subsystem>_*.py`, stdlib `unittest`, each test under 30 s. Tests use a temporary `FACTORY_HOME` and never touch `~/.factory`. Run with `python3 -m unittest discover -s tests -t .`.
 - Secrets never go in Git: tokens live in `HOME/secrets/` (mode 600) or in environment variables.
+
+## Owner decisions (shared by T-054 and T-055)
+
+- Table `ops_approvals(id INTEGER PRIMARY KEY, item_type TEXT, item_id TEXT, decision TEXT CHECK(decision IN ('approve','reject','revise')), note TEXT, actor TEXT, ts TEXT)`. Only the dashboard's owner session writes it (T-055 creates the table); growth and distribution (T-054) read it and never write it.
+- A production may be scheduled for public release only when its latest row is `approve`, `settings()["public_publishing_approved"]` is true and `publishing_paused` is false. Otherwise uploads stay private or draft, or do not happen.
+
+## Package map
+
+| Task | Owns |
+| --- | --- |
+| T-051 | `skills/`, `agents/`, `docs/inventory/` |
+| T-052 | `pipelines/engine/`, `experiments/benchmarks/engine/` |
+| T-053 | `pipelines/render/`, `experiments/benchmarks/render/` |
+| T-054 | `pipelines/growth/`, `integrations/` |
+| T-055 | `pipelines/ops/`, `dashboard/`, `infrastructure/`, `memory/` |
+| T-056 | `docs/research/2026-12-17-platform-docs.md` |
+| T-057 | `pipelines/business/`, `experiments/registry/` |
+
+Each owns its `tests/test_<prefix>_*.py`. Never edit another task's paths: read them, and say what you need in your report.

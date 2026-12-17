@@ -1,0 +1,12 @@
+[Unit]
+Description=Run the FACTORY scheduler every 5 minutes
+
+[Timer]
+OnCalendar=*:0/5
+Persistent=true
+RandomizedDelaySec=20
+AccuracySec=10s
+Unit=factory-scheduler.service
+
+[Install]
+WantedBy=timers.target

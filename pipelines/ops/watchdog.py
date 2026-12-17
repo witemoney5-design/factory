@@ -304,6 +304,11 @@ def tick() -> dict:
             open_incident(con, "watchdog_check", name, "warning", f"check {name} failed: {type(e).__name__}: {e}",
                           "fix pipelines/ops/watchdog.py; other checks still ran")
             found.setdefault("watchdog_check", set()).add(name)
+    try:  # "new video ready" notifications (channels are off unless the owner turned one on)
+        from pipelines.ops import notify
+        out["notify"] = notify.check_and_notify()
+    except Exception as e:
+        common.log("watchdog", "notify_failed", level="warning", error=f"{type(e).__name__}: {e}")
     for kind in ("disk", "memory", "service", "engine_runner", "stuck_task", "stuck_job", "job_failed", "schedule",
                  "backup", "watchdog_check"):
         resolve(con, kind, found.get(kind, set()))
@@ -339,7 +344,7 @@ def main(argv=None):
     ap.add_argument("cmd", choices=["tick", "report"])
     a = ap.parse_args(argv)
     res = tick() if a.cmd == "tick" else report()
-    print(json.dumps(res, indent=1, default=str)[:6000])
+    print(json.dumps(res, indent=1, default=str))
 
 
 if __name__ == "__main__":

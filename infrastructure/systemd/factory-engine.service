@@ -1,0 +1,49 @@
+[Unit]
+Description=FACTORY production engine (task DAG runner: story, voice, image, render)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=factory
+Group=factory
+WorkingDirectory=/home/factory/factory
+EnvironmentFile=/etc/factory/factory.env
+Environment=PATH=/home/factory/venv/bin:/opt/node22/bin:/usr/local/bin:/usr/bin:/bin
+ExecStart=/usr/bin/python3 -m pipelines.engine run
+# The runner stops taking new work on SIGTERM; in-flight tasks get time to finish or are requeued by lease expiry.
+KillSignal=SIGTERM
+TimeoutStopSec=120
+Restart=on-failure
+RestartSec=15
+# 12 GB VM: leave room for the OS, the dashboard and page cache. Chromium (Remotion) needs JIT, so no MemoryDenyWriteExecute.
+MemoryMax=10G
+MemoryHigh=9G
+Nice=10
+IOSchedulingClass=best-effort
+IOSchedulingPriority=6
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=read-only
+ReadWritePaths=/home/factory/.factory
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectKernelLogs=yes
+ProtectControlGroups=yes
+ProtectClock=yes
+ProtectHostname=yes
+RestrictSUIDSGID=yes
+RestrictRealtime=yes
+# RestrictNamespaces is off: Chromium (Remotion) sandboxes itself with user namespaces
+LockPersonality=yes
+SystemCallArchitectures=native
+UMask=0077
+# the engine also writes render outputs and Remotion bundles inside FACTORY_HOME and the repo's prototype build folders
+ReadWritePaths=-/home/factory/factory/prototypes
+CapabilityBoundingSet=
+AmbientCapabilities=
+
+[Install]
+WantedBy=multi-user.target

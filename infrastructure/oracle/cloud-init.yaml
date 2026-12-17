@@ -1,0 +1,43 @@
+#cloud-config
+# FACTORY: Oracle Cloud Always Free Ampere A1 VM, Canonical Ubuntu 24.04 (aarch64). PREPARED, NOT DEPLOYED.
+# Paste into "Show advanced options > Management > Cloud-init script" when creating the instance.
+# It holds NO secrets: instance user data is readable from the instance metadata service, so the Tailscale
+# auth key and every token are entered later, on the VM, by install.sh (hidden prompt).
+package_update: true
+package_upgrade: true
+packages:
+  - git
+  - python3
+  - python3-venv
+  - ffmpeg
+  - curl
+  - ca-certificates
+  - unattended-upgrades
+timezone: UTC
+users:
+  - default
+  - name: factory
+    gecos: FACTORY services
+    shell: /bin/bash
+    lock_passwd: true
+# 4 GB swap: a safety margin for the 12 GB VM when a render and a model overlap (uses the free 200 GB block storage).
+swap:
+  filename: /swapfile
+  size: 4294967296
+write_files:
+  - path: /etc/motd.d/factory  # shown at SSH login
+    permissions: "0644"
+    content: |
+      FACTORY VM. Next steps (infrastructure/README.md):
+        sudo -iu factory git clone <your FACTORY repository URL> ~/factory
+        cd /home/factory/factory && bash infrastructure/oracle/install.sh --check
+        sudo bash infrastructure/oracle/install.sh --apply --tailscale
+  - path: /etc/apt/apt.conf.d/52factory-unattended
+    permissions: "0644"
+    content: |
+      Unattended-Upgrade::Automatic-Reboot "true";
+      Unattended-Upgrade::Automatic-Reboot-Time "04:45";
+runcmd:
+  - [systemctl, enable, --now, unattended-upgrades]
+  # Oracle's Ubuntu image ships iptables rules that allow only SSH (22) inbound; FACTORY opens nothing more.
+  - [sh, -c, "iptables -S INPUT | head -20 > /var/log/factory-firewall-at-boot.txt"]

@@ -1,0 +1,12 @@
+[Unit]
+Description=Run the FACTORY watchdog every 5 minutes
+
+[Timer]
+OnCalendar=*:2/5
+Persistent=true
+RandomizedDelaySec=20
+AccuracySec=10s
+Unit=factory-watchdog.service
+
+[Install]
+WantedBy=timers.target

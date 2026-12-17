@@ -32,11 +32,22 @@ def status() -> dict:
     pending_format = approvals.latest(approvals.FORMAT_ITEM["item_type"], approvals.FORMAT_ITEM["item_id"])
     con.close()
     s = common.settings()
+    try:
+        from pipelines.ops import inbox
+        inbox_state = inbox.reserve()
+        con2 = init_db()
+        inbox_state["publications"] = common.metric(con2.execute("SELECT COUNT(*) FROM ops_publications").fetchone()[0],
+                                                    "measured", "owner-marked publications (ops_publications)")
+        inbox_state["open_requests"] = common.metric(con2.execute("SELECT COUNT(*) FROM ops_requests WHERE status='open'").fetchone()[0],
+                                                     "measured", "ops_requests")
+        con2.close()
+    except Exception as e:
+        inbox_state = {"error": common.metric(None, "unavailable", str(e))}
     return {
         "available": True,
         "stopped": common.stopped(),
-        "publishing_paused": s.get("publishing_paused", True),
-        "public_publishing_approved": s.get("public_publishing_approved", False),
+        "publishing_mode": "manual: the owner publishes; FACTORY never uploads",
+        "content_inbox": inbox_state,
         "services_minutes_since_heartbeat": services,
         "open_incidents": {sev: common.metric(by_sev.get(sev, 0), "measured", "ops_incidents") for sev in ("critical", "warning", "info")},
         "last_backup": {

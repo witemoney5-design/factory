@@ -46,11 +46,22 @@ def validate(changes: dict) -> dict:
             if not isinstance(v, list) or not all(isinstance(g, str) for g in v):
                 raise ValueError("preferred_genres must be a list of genre names")
             out[k] = [g.strip() for g in v if g.strip()][:20]
+        elif k == "cadence_videos_per_day":  # planned publishing cadence (owner publishes manually)
+            try:
+                c = float(v)
+            except (TypeError, ValueError):
+                raise ValueError("cadence must be a number of videos per day, e.g. 1 or 0.5")
+            if not 0 < c <= 20:
+                raise ValueError("cadence must be between 0 and 20 videos per day")
+            out[k] = c
         elif k in common.OWNER_ONLY:
             out[k] = v  # common.update_settings enforces the actor
         elif k == "timezone":
             from zoneinfo import ZoneInfo
-            ZoneInfo(str(v))  # raises if unknown
+            try:
+                ZoneInfo(str(v))
+            except Exception:
+                raise ValueError(f"unknown time zone {v!r}")
             out[k] = str(v)
         else:
             raise ValueError(f"unknown control {k!r}")

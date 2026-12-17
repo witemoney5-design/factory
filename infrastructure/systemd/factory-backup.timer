@@ -1,0 +1,12 @@
+[Unit]
+Description=Daily FACTORY backup
+
+[Timer]
+OnCalendar=*-*-* 03:23:00
+Persistent=true
+RandomizedDelaySec=20
+AccuracySec=10s
+Unit=factory-backup.service
+
+[Install]
+WantedBy=timers.target

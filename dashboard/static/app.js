@@ -12,7 +12,24 @@
       if (note && !note.value.trim()) { e.preventDefault(); note.focus(); note.placeholder = "Write what to change first"; }
     }
   });
-  // Overview refreshes itself every 60 s while visible (data is cheap: local status() calls only).
+  // Copy buttons: navigator.clipboard where allowed (HTTPS / localhost), else select the text so the
+  // iOS "Copy" callout appears.
+  function selectText(el) {
+    var r = document.createRange(); r.selectNodeContents(el);
+    var s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
+  }
+  document.addEventListener("click", function (e) {
+    var b = e.target.closest ? e.target.closest("button.copy") : null;
+    if (!b) return;
+    var el = document.getElementById(b.getAttribute("data-copy"));
+    if (!el) return;
+    var text = el.innerText;
+    function ok() { b.classList.add("done"); b.textContent = "Copied"; setTimeout(function () { b.classList.remove("done"); b.textContent = "Copy"; }, 1600); }
+    function fallback() { selectText(el); b.textContent = "Selected"; setTimeout(function () { b.textContent = "Copy"; }, 2500); }
+    if (navigator.clipboard && window.isSecureContext) { navigator.clipboard.writeText(text).then(ok, fallback); }
+    else { fallback(); }
+  });
+  // Status page refreshes itself every 60 s while visible (data is cheap: local status() calls only).
   var r = document.body.getAttribute("data-refresh");
   if (r) {
     setInterval(function () { if (document.visibilityState === "visible") location.reload(); }, parseInt(r, 10) * 1000);

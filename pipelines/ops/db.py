@@ -95,6 +95,50 @@ CREATE TABLE IF NOT EXISTS ops_heartbeats(
   pid INTEGER,
   detail TEXT
 );
+-- Manual publishing mode (CONTRACT.md): owner buttons in the Content Inbox
+CREATE TABLE IF NOT EXISTS ops_requests(
+  id INTEGER PRIMARY KEY,
+  item_id TEXT NOT NULL,
+  kind TEXT NOT NULL CHECK(kind IN ('regenerate_package','regenerate_thumbnail','revise_video')),
+  note TEXT,
+  actor TEXT NOT NULL,
+  ts TEXT NOT NULL,
+  status TEXT NOT NULL DEFAULT 'open' CHECK(status IN ('open','done','failed'))
+);
+CREATE INDEX IF NOT EXISTS ops_requests_item ON ops_requests(item_id, status);
+
+CREATE TABLE IF NOT EXISTS ops_publications(
+  id INTEGER PRIMARY KEY,
+  item_id TEXT NOT NULL,
+  platform TEXT NOT NULL CHECK(platform IN ('youtube_shorts','tiktok','youtube_long')),
+  url TEXT NOT NULL,
+  published_at TEXT NOT NULL,
+  actor TEXT NOT NULL,
+  ts TEXT NOT NULL
+);
+CREATE INDEX IF NOT EXISTS ops_publications_item ON ops_publications(item_id, platform);
+
+CREATE TABLE IF NOT EXISTS ops_manual_stats(
+  id INTEGER PRIMARY KEY,
+  item_id TEXT NOT NULL,
+  platform TEXT NOT NULL CHECK(platform IN ('youtube_shorts','tiktok','youtube_long')),
+  observed_at TEXT NOT NULL,
+  views INTEGER, likes INTEGER, comments INTEGER, shares INTEGER, saves INTEGER,
+  avg_view_duration_s REAL, avg_percent_viewed REAL, followers_gained INTEGER,
+  note TEXT,
+  actor TEXT NOT NULL,
+  ts TEXT NOT NULL,
+  source TEXT NOT NULL DEFAULT 'owner-entered'
+);
+CREATE INDEX IF NOT EXISTS ops_manual_stats_item ON ops_manual_stats(item_id, platform, observed_at);
+
+-- which inbox items the owner has been notified about / has seen
+CREATE TABLE IF NOT EXISTS ops_inbox_events(
+  item_id TEXT PRIMARY KEY,
+  first_seen TEXT NOT NULL,
+  notified TEXT,
+  opened TEXT
+);
 """
 
 

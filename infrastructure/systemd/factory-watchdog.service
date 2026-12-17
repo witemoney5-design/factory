@@ -1,0 +1,38 @@
+[Unit]
+Description=FACTORY watchdog tick (liveness, leases, disk, stuck jobs, notifications)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=factory
+Group=factory
+WorkingDirectory=/home/factory/factory
+EnvironmentFile=/etc/factory/factory.env
+ExecStart=/usr/bin/python3 -m pipelines.ops.watchdog tick
+TimeoutStartSec=5min
+MemoryMax=256M
+Nice=10
+IOSchedulingClass=idle
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=read-only
+ReadWritePaths=/home/factory/.factory
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectKernelLogs=yes
+ProtectControlGroups=yes
+ProtectClock=yes
+ProtectHostname=yes
+RestrictSUIDSGID=yes
+RestrictRealtime=yes
+RestrictNamespaces=yes
+LockPersonality=yes
+SystemCallArchitectures=native
+UMask=0077
+MemoryDenyWriteExecute=yes
+# reads unit states through systemctl show (no privileges needed)
+CapabilityBoundingSet=
+AmbientCapabilities=

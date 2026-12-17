@@ -38,11 +38,13 @@ function cut(poseId) {
   const cands = [[`${assets}/expr/${poseId}.png`, "expression"], [manifestOk(mPoses, body) ? `${assets}/poses/${body}.png` : null, "body pose (calm face)"],
     ...same.map((b) => [`${assets}/expr/${b}--${expr}.png`, `substitute ${b} with expression`]),
     ...same.map((b) => [`${assets}/poses/${b}.png`, `substitute ${b} (calm face)`]),
+    // a rejected cowboy pose falls back to the same gesture at full body (placed as a full shot) before the generic reference
+    [frame === "cowboy" && manifestOk(mPoses, `lotus--${gesture}--full`) ? `${assets}/poses/lotus--${gesture}--full.png` : null, "same gesture, full body"],
     [`${STUDIO}/characters/lotus/reference.png`, "reference (fallback)"]];
   const [src, kind] = cands.find(([p]) => p && fs.existsSync(p));
   if (kind !== "expression") log.push(`${poseId}: using ${kind}`);
   const meta = JSON.parse(py("cutout.py", path.resolve(src), path.resolve(`${dir}/cut/${poseId}.png`)));
-  return (cutMeta[poseId] = { src: `lotus/${id}/cut/${poseId}.png`, frame: kind.startsWith("reference") ? "full" : frame, kind, ...meta });
+  return (cutMeta[poseId] = { src: `lotus/${id}/cut/${poseId}.png`, frame: (kind.startsWith("reference") || kind.startsWith("same gesture")) ? "full" : frame, kind, ...meta });
 }
 
 // 2. narration (Kokoro, Apache 2.0, CPU)

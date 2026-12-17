@@ -1,0 +1,85 @@
+{
+ "about": "Proposed lore and continuity changes introduced by Embers episodes 2 and 3 (series-embers-02, series-embers-03). Not merged: universe.json is untouched. Merge by hand after the current build finishes.",
+ "continuity_state": {
+  "ember_count": {
+   "change": "+1 at publication of each episode (ep 2: +1, ep 3: +1)",
+   "note": "universe.json still says 0 and the publish order of the standalones is not fixed, so the absolute number is set at publish time. Lotus lighting Edda's lantern in ep 3 is a flame, not an ember: the count does not go down."
+  },
+  "open_threads_after_ep2": [
+   "the Hush is erasing Halloway",
+   "Tamsin's fading name",
+   "Lotus has forgotten before: the note in her own handwriting",
+   "Edda Vane's lantern, the twin of Lotus's"
+  ],
+  "open_threads_after_ep3": [
+   "Lotus has forgotten before: the note in her own handwriting",
+   "Edda Vane's lantern, now lit and carried by Tamsin",
+   "the eye showed Lotus her own ending"
+  ],
+  "series": {
+   "embers": {
+    "episodes_written": 3,
+    "arc": "Halloway (episodes 1-3), closed in ep 3",
+    "threads_closed": {
+     "Lotus cannot remember her own name": "ep 2: Tamsin reads it back from her notebook ('Lotus. Carries a lantern. Kind.')",
+     "the Hush is erasing Halloway": "ep 3: Tamsin reads all 312 names aloud in the square, the town listens, the signs fill in",
+     "Tamsin's fading name": "ep 3: the town says her name back to her"
+    },
+    "threads_opened": {
+     "Lotus has forgotten before": "ep 2 cliffhanger: a note in her handwriting, 'If you are reading this, you forgot again.' Ep 3: she was in Halloway about forty years ago",
+     "Edda Vane's lantern": "ep 2: an exact twin of Lotus's lantern, cold. Ep 3: lit from Lotus's flame and given to Tamsin. Who made it, and why Edda had it, is open",
+     "the eye showed Lotus her own ending": "ep 3: the covered eye showed her how Halloway ends, then her own ending. Not told to anyone"
+    },
+    "teasers": [
+     "Ep 4, Forty Years Ago: Lotus searches the Stillhouse for the ember she carried out of Halloway the first time, and finds its jar empty.",
+     "Ep 5, The Story Nobody Tells: the Hush leaves Halloway and follows the one story Lotus has never told anyone: her own."
+    ]
+   }
+  }
+ },
+ "places": {
+  "halloway": {
+   "what": "Small overcast town erased by the Hush in episodes 1-3, restored in ep 3. Recurring locations below; reuse these prompts so the town looks the same across episodes.",
+   "locations": {
+    "halloway-street": "small town main street, overcast, shop signs completely blank, empty pavement",
+    "blank-graves": "village graveyard, gravestones with no writing, mist, grey sky",
+    "tamsin-steps": "front steps of a small house at dusk, open handwritten notebook lying on the step, porch light, blank house number",
+    "edda-lane": "narrow cobbled lane at night, row of old iron street lamps all unlit, one small cottage at the far end with its door ajar, mist",
+    "edda-kitchen": "small old cottage kitchen at night, wooden table, an unlit old lantern on the table, a handwritten paper note pinned to the wall above it, dust, cold moonlight through window",
+    "halloway-square": "small town square at night, stone steps up to an old clock, iron street lamps, shop signs above the square, light rain"
+   },
+   "note": "Episode 1 defined tamsin-steps with 'girl's hand with writing on it'; plates are 'no humans', so episodes 2-3 use the notebook instead. Suggest adopting the notebook prompt as canonical."
+  }
+ },
+ "characters": {
+  "tamsin": {
+   "what": "A girl of Halloway who wrote everyone's name in a notebook (312 names) and read them all aloud each night. Wrote her own name on her hand because nobody said it to her. Now carries Edda's lantern and tells Halloway its stories.",
+   "on_screen": "never drawn; implied by her notebook, steps and voice in narration (the pipeline only generates Lotus as a character)"
+  },
+  "edda_vane": {
+   "what": "Halloway's lamplighter and storyteller; the first person the Hush took, after the town stopped listening. Kept Lotus's note for about forty years by reading it aloud. Owned a lantern identical to Lotus's. Her fate is open.",
+   "on_screen": "never drawn; her lane, kitchen and lantern stand in for her"
+  }
+ },
+ "recurring_additions": {
+  "the_hush": {
+   "add_rule": "Ink fades where the Hush feeds. A name or story stays only when someone else says it to you: a story needs a listener as well as a teller. A lost name can be given back by someone who heard it.",
+   "visual": "unchanged: blank signs, blank pages, cold lamps, colour draining"
+  },
+  "her_eye": {
+   "used": "ep 3: Lotus lifts her hair once to see how Halloway ends. Shown only as her voice over plates with Lotus absent (beats 4-5); she lets her hair fall before she appears again. The eye is still never shown.",
+   "add_rule": "Looking costs her something she has not named. The eye shows more than she asks for (it showed her own ending)."
+  },
+  "lantern": {
+   "add_rule": "Lotus can light another lantern from her flame. She had never done it before ep 3. A flame given is not an ember: the ember count is unaffected. A lit twin lantern lets its holder keep a place's stories (Tamsin, Halloway)."
+  },
+  "twin_lanterns": {
+   "rule": "At least one other lantern exactly like Lotus's exists (Edda Vane's). Visual: same lantern body as canon, flame unlit until ep 3, then amber. Do not draw anyone else holding it on screen.",
+   "status": "open mystery"
+  }
+ },
+ "moth": {
+  "ep2": "beat 3, tamsin-steps wide",
+  "ep3": "beat 3, edda-kitchen cowboy"
+ }
+}

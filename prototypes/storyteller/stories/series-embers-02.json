@@ -1,0 +1,130 @@
+{
+ "id": "series-embers-02",
+ "genre": "series",
+ "structure": "series-episode",
+ "hook_type": "cold-open",
+ "ending_type": "cliffhanger",
+ "title": "Embers, Episode 2: The Girl Who Wrote Things Down",
+ "series": {
+  "id": "embers",
+  "title": "Embers",
+  "episode": 2,
+  "home_genre": "horror",
+  "threads_open": [
+   "the Hush is erasing Halloway",
+   "Tamsin's fading name",
+   "Lotus has forgotten before: the note in her own handwriting",
+   "Edda Vane's lantern, the twin of Lotus's"
+  ],
+  "threads_closed": [
+   "Lotus cannot remember her own name"
+  ]
+ },
+ "logline": "With no name of her own, Lotus learns Halloway's one rule from the girl who writes everything down, and follows the oldest name in the notebook to a note she wrote and does not remember.",
+ "locations": {
+  "halloway-street": "small town main street, overcast, shop signs completely blank, empty pavement",
+  "tamsin-steps": "front steps of a small house at dusk, open handwritten notebook lying on the step, porch light, blank house number",
+  "edda-lane": "narrow cobbled lane at night, row of old iron street lamps all unlit, one small cottage at the far end with its door ajar, mist",
+  "edda-kitchen": "small old cottage kitchen at night, wooden table, an unlit old lantern on the table, a handwritten paper note pinned to the wall above it, dust, cold moonlight through window"
+ },
+ "lore": [
+  "moth",
+  "ember",
+  "the_hush",
+  "lantern"
+ ],
+ "beats": [
+  {
+   "act": "hook",
+   "line": "Tamsin's notebook held 312 names. Every night she read them all aloud, so Halloway would not lose them.",
+   "loc": "tamsin-steps",
+   "frame": "detail",
+   "lotus": "absent",
+   "cam": "slow-push",
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "act": "recap",
+   "line": "Halloway was forgetting itself. Lotus tried to save one name, and lost her own.",
+   "loc": "halloway-street",
+   "frame": "upper",
+   "lotus": "narrate",
+   "expr": "concerned",
+   "gesture": "shield",
+   "cam": "parallax-glide",
+   "lantern": "blue"
+  },
+  {
+   "act": "setup",
+   "line": "So the lady with the lantern sat on Tamsin's steps, not knowing who she was. Tamsin turned to the last page.",
+   "loc": "tamsin-steps",
+   "frame": "wide",
+   "lotus": "in_world",
+   "expr": "concerned",
+   "gesture": "hold",
+   "cam": "static-hold",
+   "lantern": "blue",
+   "moth": true
+  },
+  {
+   "act": "development",
+   "line": "'You told me on Friday,' she said, and read it out. 'Lotus. Carries a lantern. Kind.' The name came back like warmth into cold hands.",
+   "loc": "tamsin-steps",
+   "frame": "upper",
+   "lotus": "in_world",
+   "expr": "calm",
+   "gesture": "raise",
+   "cam": "rise",
+   "lantern": "amber",
+   "sfx": [
+    "bell"
+   ]
+  },
+  {
+   "act": "development",
+   "line": "Ink fades here, Tamsin said. A name only stays if someone else says it to you. She said everyone's. Nobody said hers.",
+   "loc": "halloway-street",
+   "frame": "cowboy",
+   "lotus": "in_world",
+   "expr": "concerned",
+   "gesture": "kneel",
+   "cam": "static-hold",
+   "lantern": "green"
+  },
+  {
+   "act": "turn",
+   "line": "Page one held the oldest name: Edda Vane, the lamplighter who told Halloway its stories. Her lane was the first to go dark. The Hush had started there.",
+   "loc": "edda-lane",
+   "frame": "wide",
+   "lotus": "in_world",
+   "expr": "determined",
+   "gesture": "walk",
+   "cam": "parallax-glide",
+   "lantern": "red",
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "act": "cliffhanger",
+   "line": "On Edda's table sat a lantern exactly like Lotus's, cold. Pinned above it, a note in Lotus's own handwriting. If you are reading this, you forgot again.",
+   "loc": "edda-kitchen",
+   "frame": "upper",
+   "lotus": "in_world",
+   "expr": "afraid",
+   "gesture": "raise",
+   "cam": "snap-zoom",
+   "lantern": "white",
+   "sfx": [
+    "sting"
+   ]
+  }
+ ],
+ "next_episodes": [
+  "Ep 3, What the Eye Sees: the note has survived forty years because Edda read it aloud; to learn how Halloway ends, Lotus lifts her hair for the first time (never shown: back to camera or off-screen) and gives away a flame.",
+  "Ep 4, Forty Years Ago: Lotus searches the Stillhouse for the ember she carried out of Halloway the first time, and finds its jar empty."
+ ],
+ "format": "series"
+}

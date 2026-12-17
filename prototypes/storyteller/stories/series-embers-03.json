@@ -1,0 +1,126 @@
+{
+ "id": "series-embers-03",
+ "genre": "series",
+ "structure": "series-episode",
+ "hook_type": "impossible-fact",
+ "ending_type": "resolution",
+ "title": "Embers, Episode 3: What the Eye Sees",
+ "series": {
+  "id": "embers",
+  "title": "Embers",
+  "episode": 3,
+  "home_genre": "horror",
+  "threads_open": [
+   "Lotus has forgotten before: the note in her own handwriting",
+   "Edda Vane's lantern, now lit and carried by Tamsin",
+   "the eye showed Lotus her own ending"
+  ],
+  "threads_closed": [
+   "the Hush is erasing Halloway",
+   "Tamsin's fading name"
+  ]
+ },
+ "logline": "To learn how Halloway ends, Lotus looks through her covered eye for the first time, gives away a flame to change the ending, and keeps one thing she saw to herself.",
+ "locations": {
+  "edda-lane": "narrow cobbled lane at night, row of old iron street lamps all unlit, one small cottage at the far end with its door ajar, mist",
+  "edda-kitchen": "small old cottage kitchen at night, wooden table, an unlit old lantern on the table, a handwritten paper note pinned to the wall above it, dust, cold moonlight through window",
+  "halloway-square": "small town square at night, stone steps up to an old clock, iron street lamps, shop signs above the square, light rain"
+ },
+ "lore": [
+  "moth",
+  "ember",
+  "the_hush",
+  "her_eye",
+  "lantern"
+ ],
+ "beats": [
+  {
+   "act": "hook",
+   "line": "In a thousand stories, Lotus never lifted her hair. Tonight, in Edda Vane's kitchen, she would.",
+   "loc": "edda-kitchen",
+   "frame": "detail",
+   "lotus": "absent",
+   "cam": "slow-push",
+   "sfx": [
+    "bell"
+   ]
+  },
+  {
+   "act": "recap",
+   "line": "The note was in her own hand. She had been here before, and forgotten.",
+   "loc": "edda-kitchen",
+   "frame": "upper",
+   "lotus": "narrate",
+   "expr": "concerned",
+   "gesture": "shield",
+   "cam": "parallax-glide",
+   "lantern": "blue"
+  },
+  {
+   "act": "setup",
+   "line": "Edda had kept it for her, reading it aloud for forty years. Then the town stopped listening, and the Hush came in.",
+   "loc": "edda-kitchen",
+   "frame": "cowboy",
+   "lotus": "in_world",
+   "expr": "concerned",
+   "gesture": "hold",
+   "cam": "slow-push",
+   "lantern": "green",
+   "moth": true
+  },
+  {
+   "act": "development",
+   "line": "Only one thing could show her how Halloway ended. Lotus turned her back to Tamsin, and lifted her hair.",
+   "loc": "edda-lane",
+   "frame": "wide",
+   "lotus": "absent",
+   "cam": "static-hold",
+   "lantern": "violet",
+   "sfx": [
+    "whisper"
+   ]
+  },
+  {
+   "act": "development",
+   "line": "Every lamp cold. Every page blank. No one left to say Tamsin's name. Then, faint as breath, a second ending: a lantern in the square, and a crowd, listening.",
+   "loc": "blank-town",
+   "frame": "wide",
+   "lotus": "absent",
+   "cam": "rise",
+   "lantern": "red",
+   "sfx": [
+    "heartbeat"
+   ]
+  },
+  {
+   "act": "turn",
+   "line": "Lotus let her hair fall. She lit Edda's lantern from her own, the first flame she had ever given away, and handed it to Tamsin.",
+   "loc": "halloway-square",
+   "frame": "cowboy",
+   "lotus": "in_world",
+   "expr": "determined",
+   "gesture": "offer",
+   "cam": "parallax-glide",
+   "lantern": "amber"
+  },
+  {
+   "act": "cliffhanger",
+   "line": "Tamsin read all 312 names aloud in the square, and the town said hers back. The signs filled in. Lotus kept one thing to herself. The eye had shown her another ending. Her own.",
+   "loc": "halloway-square",
+   "frame": "wide",
+   "lotus": "in_world",
+   "expr": "concerned",
+   "gesture": "hold",
+   "cam": "slow-push",
+   "lantern": "white",
+   "sfx": [
+    "sting"
+   ]
+  }
+ ],
+ "next_episodes": [
+  "Ep 4, Forty Years Ago: Lotus searches the Stillhouse for the ember she carried out of Halloway the first time, and finds its jar empty.",
+  "Ep 5, The Story Nobody Tells: the Hush leaves Halloway and follows the one story Lotus has never told anyone: her own."
+ ],
+ "format": "series"
+}

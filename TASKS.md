@@ -7,10 +7,15 @@ Types: `research` · `docs` · `prototype` · `build` · `owner-decision`. Statu
 ## Active
 
 | ID | Task | Type | Owner | Status | Claimed | Link |
-| T-047 | Demo episodes for the six remaining genres (dark fantasy, mystery, emotional, history and myth, philosophical, series) with the locked voice; private | prototype | Claude | in progress | 2026-12-17 | |
+| T-047 | Demo episodes for the six remaining genres (dark fantasy, mystery, emotional, history and myth, philosophical, series) with the locked voice; private | prototype | Claude | stopped 2026-12-17: the owner rejected the floating-cutout presentation; generated poses, expressions and plates are kept for reuse | 2026-12-17 | |
 | T-048 | Floor-aware staging on CPU: estimate where the floor is in each generated plate so Lotus stands on it | prototype | Claude (agent) | in progress | 2026-12-17 | |
 | T-049 | Recalibrate the identity gates on calibration set v3 (34 labelled model-sheet renders); report false-reject and false-pass rates with the method used | prototype | Claude (agent) | in progress | 2026-12-17 | |
 | T-050 | Series "Embers": write episodes 2 and 3, advance the lore continuity, lint-clean | prototype | Claude (agent) | in progress | 2026-12-17 | |
+| T-058 | Research character animation and cinematic methods (lip sync, 2D rigs, 3D/VRM, neural talking heads, image-to-video) with licences and CPU/GPU tiers | research | Claude (agent) | in progress | 2026-12-17 | |
+| T-059 | Speech and performance layer: narration, Rhubarb/phoneme visemes, blinks, brows, gaze, head, breathing, expressions, gestures by genre (prototypes/animation/TRACK.md) | prototype | Claude (agent) | in progress | 2026-12-17 | |
+| T-060 | Layered in-scene 2D rig for Lotus (inpainted mouth/eye/brow variants, segmentation, mesh deformation, secondary motion) played in Remotion; Prototype A render | prototype | Claude (agent) | in progress | 2026-12-17 | |
+| T-061 | Neural single-image anime puppet on CPU (licence check, speed, identity), competing with T-060 | prototype | Claude (agent) | in progress | 2026-12-17 | |
+| T-062 | Owner prototypes A (15 s talking to camera), B (20 s seated in a room, interacting with an object), C (60 s cinematic story); playable files with time, hardware, cost and limitations | prototype | Claude | in progress | 2026-12-17 | |
 | T-051 | Repository audit and skill system: 270-skill inventory with honest status (missing/planned/partial/implemented/tested/operational), skill registry with metadata, lazy loader, agent role definitions, validation tests | build | Claude (agent) | in progress | 2026-12-17 | |
 | T-052 | Orchestration engine: persistent SQLite task DAG, resource-aware worker pools, leases and heartbeats, retries with backoff, content-addressed cache; benchmark before and after on real work | build | Claude (agent) | in progress | 2026-12-17 | |
 | T-053 | Scene-level rendering and quality profiles (draft/standard/cinematic): per-scene Remotion renders, cache, ffmpeg concat; render benchmarks; frame, loudness and A/V sync inspection | build | Claude (agent) | in progress | 2026-12-17 | |

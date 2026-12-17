@@ -6,6 +6,8 @@ This file is the single source of instructions for every AI assistant working on
 
 **Building the engine (owner instruction, 2026-12-17).** On 2026-12-17 the owner asked for the skill system, the multi-agent production engine, the growth and distribution engine and the autonomous business mode to be implemented ("Implement actual functionality, not just documentation"). Application code is therefore allowed. The hard rules below still apply in full: no spending, no public publishing, no accounts and no Oracle signup until the owner approves each (T-011 to T-018 stay open). The shared contract for the new code is [pipelines/CONTRACT.md](pipelines/CONTRACT.md).
 
+**Visual format suspended (owner, 2026-12-17).** The floating-cutout presentation (a static Lotus image over changing plates) is rejected. No video in that style may be scheduled or released. Mass production waits until the owner approves the new animated format from prototypes A, B and C (T-062).
+
 ## 2. Hard rules
 
 1. **No spending without approval.** Do not create paid accounts, start trials that convert to paid, buy domains or raise any quota or plan. Propose it in TASKS.md and wait.

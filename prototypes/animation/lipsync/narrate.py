@@ -10,7 +10,6 @@ Writes narration.wav (48 kHz mono 16-bit), narration.timing.json (phones + words
 """
 import argparse
 import json
-import os
 import re
 import subprocess
 import sys

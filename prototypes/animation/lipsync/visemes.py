@@ -248,7 +248,7 @@ def smooth(frames, min_hold=2, anticipate=1):
     f = list(frames)
     if anticipate > 0:
         f = f[anticipate:] + [f[-1]] * anticipate
-    for _ in range(4):
+    for _ in range(4 * len(f) + 10):
         runs = g2p.to_runs(f)
         changed = False
         for i, (a, b, s) in enumerate(runs):

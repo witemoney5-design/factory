@@ -7,6 +7,10 @@ Types: `research` · `docs` · `prototype` · `build` · `owner-decision`. Statu
 ## Active
 
 | ID | Task | Type | Owner | Status | Claimed | Link |
+| T-047 | Demo episodes for the six remaining genres (dark fantasy, mystery, emotional, history and myth, philosophical, series) with the locked voice; private | prototype | Claude | in progress | 2026-12-17 | |
+| T-048 | Floor-aware staging on CPU: estimate where the floor is in each generated plate so Lotus stands on it | prototype | Claude (agent) | in progress | 2026-12-17 | |
+| T-049 | Recalibrate the identity gates on calibration set v3 (34 labelled model-sheet renders); report false-reject and false-pass rates with the method used | prototype | Claude (agent) | in progress | 2026-12-17 | |
+| T-050 | Series "Embers": write episodes 2 and 3, advance the lore continuity, lint-clean | prototype | Claude (agent) | in progress | 2026-12-17 | |
 | --- | --- | --- | --- | --- | --- | --- |
 | T-038 | Image-generation studio pipeline: research models, free and paid compute, identity, image-to-video, automatic QA; prototype generate-assess-regenerate | research / prototype | Claude | in progress | 2026-12-11 | |
 | T-046 | Approve read-only YouTube Analytics access (OAuth, scope yt-analytics.readonly) once the channel exists, so the learning loop can read retention and engagement. No spending, publishes nothing | owner-decision | Claude | blocked: owner signs in once the channel exists (script ready and tested offline) | 2026-12-12 | [note §8](docs/research/2026-12-12-lotus-storyteller.md#8-second-round-voice-three-demos-model-sheet-gpu-preparation-owner-do-all) |
@@ -34,7 +38,7 @@ Types: `research` · `docs` · `prototype` · `build` · `owner-decision`. Statu
 | T-041 | Narrator model sheet (turnaround, expressions, outfit details) and character LoRA; extend the identity lock with the LoRA and CCIP checks | prototype | Claude | in progress: model sheet and dataset done; training waits for T-039 | 2026-12-12 | [note §8](docs/research/2026-12-12-lotus-storyteller.md#8-second-round-voice-three-demos-model-sheet-gpu-preparation-owner-do-all) |
 | T-042 | Image-to-video test: Wan 2.2 I2V with Lightning LoRAs on a GPU; measure time and cost per second; per-frame identity and flicker QA | prototype | unassigned | blocked by T-039 | | |
 | T-043 | Shot-list and prompt builder: beat sheet to keyframe prompts (characters, location bible, lighting and camera vocabulary) | prototype | unassigned | pending | | |
-| T-044 | Vision-language judge for composition and hands (local Qwen-VL on the GPU worker; Claude vision only for final checks) | research | unassigned | pending | | |
+| T-044 | Vision-language judge for composition and hands (local Qwen-VL on the GPU worker; Claude vision only for final checks) | research | Claude (agent) | in progress (CPU feasibility) | 2026-12-17 |  |
 | T-035 | Series bible and continuity file; a beat-sheet validator (hook timing, clues before twist, one target feeling) | prototype | unassigned | pending | | |
 | T-037 | Recorded CC0 sound starter pack (footsteps, doors, cloth, voices) with licence records | research | unassigned | pending | | |
 

@@ -189,6 +189,7 @@ def noise_tex(seed=1, size=512):
 
 
 def mist_layer(t, shape, speed=(18, -4), scale=2.2, seed=1, phase=0.0):
+    speed = (speed[0] * 2.2, speed[1] * 2.2)  # faster drift (v2: the v1 fog was too slow to read as motion)
     """tileable drifting fog density 0..1 in screen space"""
     h, w = shape
     tex = noise_tex(seed)
@@ -202,10 +203,13 @@ def mist_layer(t, shape, speed=(18, -4), scale=2.2, seed=1, phase=0.0):
 
 class Dust:
     """drifting ash/dust motes in screen space (3D positions so near motes are bigger and faster)."""
-    def __init__(self, n=160, seed=3, fall=12.0, wind=6.0):
+    def __init__(self, n=160, seed=3, fall=12.0, wind=6.0, near=16):
         r = np.random.default_rng(seed)
         self.p = np.c_[r.random(n) * W, r.random(n) * H, 0.2 + r.random(n) * 0.8].astype(np.float32)
         self.ph = r.random(n) * 6.28; self.fall, self.wind = fall, wind
+        # a few large out-of-focus ash flakes right in front of the lens: they drift fast and catch the light
+        self.q = np.c_[r.random(near) * W, r.random(near) * H, 1.4 + r.random(near) * 1.6].astype(np.float32)
+        self.qh = r.random(near) * 6.28
 
     def draw(self, t, light_fn, gain=1.0):
         ov = np.zeros((H, W, 3), np.float32)
@@ -216,7 +220,14 @@ class Dust:
             lum = light_fn(x, y) * (0.35 + 0.65 * z) * gain * (0.7 + 0.3 * math.sin(t * 2 + ph))
             if lum <= 0.003: continue
             cv2.circle(ov, (int(x * 4), int(y * 4)), int(rad * 4), (lum, lum * 0.85, lum * 0.65), -1, cv2.LINE_AA, 2)
-        return cv2.GaussianBlur(ov, (0, 0), 1.2)
+        ov = cv2.GaussianBlur(ov, (0, 0), 1.2)
+        nv = np.zeros((H, W, 3), np.float32)
+        for (x0, y0, z), ph in zip(self.q, self.qh):
+            x = (x0 + t * (self.wind * 4 + 25) * z + 40 * z * math.sin(t * 0.9 + ph)) % (W + 200) - 100
+            y = (y0 + t * (self.fall * 3 + 30) * z) % (H + 200) - 100
+            lum = (0.012 + light_fn(x, y) * 1.5) * gain * (0.75 + 0.25 * math.sin(t * 3 + ph))
+            cv2.circle(nv, (int(x * 4), int(y * 4)), int((5 + 6 * z) * 4), (lum, lum * 0.85, lum * 0.65), -1, cv2.LINE_AA, 2)
+        return ov + cv2.GaussianBlur(nv, (0, 0), 3.0)
 
 
 # ------------------------------------------------------------------ character rig
@@ -233,7 +244,9 @@ class Rig:
 
     def frame(self, mouth=None, blink=0.0, roll=0.0, nod=0.0, yaw=0.0, breath=0.0, hair=(0.0, 0.0), lantern=0.0, bob=(0.0, 0.0), coat=0.0):
         rgb = self.rgb
-        if mouth and mouth in self.var:
+        if mouth == "mouth_small" and "mouth_small" not in self.var and "mouth_open" in self.var:
+            m = self.m["mouth"][..., None] * 0.55; rgb = rgb * (1 - m) + self.var["mouth_open"] * m
+        elif mouth and mouth in self.var:
             m = self.m["mouth"][..., None]; rgb = rgb * (1 - m) + self.var[mouth] * m
         if blink > 0 and "eyes_closed" in self.var:
             m = (self.m["eyes"] * blink)[..., None]; rgb = rgb * (1 - m) + self.var["eyes_closed"] * m

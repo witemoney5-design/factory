@@ -23,7 +23,7 @@
    "ip_reference": "characters/lotus/reference.png",
    "ip_scale": 0.55,
    "reference": "characters/lotus/reference.png",
-   "prompt": "1girl, solo, original, adult, black hair, medium hair, long sidelocks, hair over one eye, green streaked hair, green eyes, long ivory greatcoat, short shoulder cape, green trim, black high collar, black gloves, holding lantern, glowing lantern, walking, cowboy shot, three-quarter view, night, cobblestone street, street lamp, warm lamplight, fog, dark",
+   "prompt": "1girl, solo, black hair, medium hair, hair over one eye, green streaked hair, green eyes, ivory greatcoat, shoulder cape, green trim, black high collar, holding lantern, glowing lantern, walking, cowboy shot, night, cobblestone street, street lamp, lamplight, fog",
    "require": [
     "1girl",
     "black hair",
@@ -43,7 +43,7 @@
    "ip_reference": "characters/lotus/portrait.png",
    "ip_scale": 0.6,
    "reference": "characters/lotus/portrait.png",
-   "prompt": "1girl, solo, original, adult, black hair, medium hair, long sidelocks, hair over one eye, green streaked hair, green eyes, ivory greatcoat with short shoulder cape, green trim, black high collar, upper body, looking to the side, looking up, closed mouth, golden light on face, dark room, night, cinematic lighting",
+   "prompt": "1girl, solo, black hair, medium hair, hair over one eye, green streaked hair, green eyes, ivory greatcoat, shoulder cape, green trim, black high collar, upper body, looking to the side, looking up, closed mouth, golden light on face, dark room, night",
    "require": [
     "1girl",
     "black hair",
@@ -63,7 +63,7 @@
    "ip_reference": "characters/lotus/reference.png",
    "ip_scale": 0.55,
    "reference": "characters/lotus/reference.png",
-   "prompt": "1girl, solo, original, adult, black hair, medium hair, long sidelocks, hair over one eye, green streaked hair, green eyes, long ivory greatcoat, short shoulder cape, green trim, black high collar, black gloves, holding lantern up, glowing lantern, green light, cowboy shot, looking up, worried, darkness, dark room, night",
+   "prompt": "1girl, solo, black hair, medium hair, hair over one eye, green streaked hair, green eyes, ivory greatcoat, shoulder cape, green trim, black high collar, holding lantern up, glowing lantern, cowboy shot, looking up, worried, darkness, night",
    "require": [
     "1girl",
     "black hair",
@@ -75,7 +75,8 @@
    "identity": {
     "frame": "cowboy",
     "lantern": true
-   }
+   },
+   "candidates": 1
   }
  ]
 }

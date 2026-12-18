@@ -18,21 +18,9 @@
  },
  "shots": [
   {
-   "id": "o-sheet",
-   "width": 1216,
-   "height": 832,
-   "heads": 3,
-   "prompt": "reference sheet, multiple views, from front, from side, from behind, 1boy, solo, original, young man, short messy brown hair, pale skin, soot smudge on cheek, grey eyes, patched dark blue wool coat, fingerless gloves, brass hook on belt, dark trousers, boots, full body, simple background, white background",
-   "require": [
-    "reference sheet",
-    "1boy",
-    "brown hair"
-   ]
-  },
-  {
    "id": "o-ladder",
-   "candidates": 2,
-   "prompt": "1boy, solo, original, young man, short messy brown hair, pale skin, soot smudge on cheek, grey eyes, patched dark blue wool coat, fingerless gloves, brass hook on belt, standing on wooden ladder, leaning on lamp post, street lamp, trimming lamp wick, looking down, friendly grin, cowboy shot, night, cobblestone street, warm lamplight, dark",
+   "candidates": 1,
+   "prompt": "1boy, solo, young man, short messy brown hair, pale skin, soot on cheek, grey eyes, patched dark blue wool coat, standing on wooden ladder, street lamp, trimming lamp wick, looking down, grin, cowboy shot, night, cobblestone street, lamplight",
    "require": [
     "1boy",
     "brown hair",
@@ -44,7 +32,21 @@
   },
   {
    "id": "o-upper-street",
-   "prompt": "1boy, solo, original, young man, short messy brown hair, pale skin, soot smudge on cheek, grey eyes, patched dark blue wool coat, fingerless gloves, upper body, head tilt, confused, looking at viewer, closed mouth, night, street lamp behind, warm lamplight, dark street, bokeh",
+   "prompt": "1boy, solo, young man, short messy brown hair, pale skin, soot on cheek, grey eyes, patched dark blue wool coat, upper body, head tilt, confused, looking at viewer, closed mouth, night, street lamp, lamplight, dark street",
+   "require": [
+    "1boy",
+    "brown hair",
+    "upper body"
+   ],
+   "must": [
+    "1boy"
+   ],
+   "candidates": 1
+  },
+  {
+   "id": "o-upper-gallery",
+   "candidates": 1,
+   "prompt": "1boy, solo, young man, short messy brown hair, pale skin, soot on cheek, grey eyes, patched dark blue wool coat, upper body, looking up, awe, parted lips, golden light on face, dark room, night, dust",
    "require": [
     "1boy",
     "brown hair",
@@ -55,17 +57,17 @@
    ]
   },
   {
-   "id": "o-upper-gallery",
-   "candidates": 2,
-   "prompt": "1boy, solo, original, young man, short messy brown hair, pale skin, soot smudge on cheek, grey eyes, patched dark blue wool coat, fingerless gloves, upper body, looking up, awe, parted lips, warm golden light on face, dark room, night, dust, cinematic lighting",
+   "id": "o-sheet",
+   "width": 1216,
+   "height": 832,
+   "heads": 3,
+   "prompt": "reference sheet, multiple views, from front, from side, 1boy, solo, young man, short messy brown hair, pale skin, soot on cheek, grey eyes, patched dark blue wool coat, fingerless gloves, boots, full body, white background",
    "require": [
+    "reference sheet",
     "1boy",
-    "brown hair",
-    "upper body"
+    "brown hair"
    ],
-   "must": [
-    "1boy"
-   ]
+   "candidates": 1
   }
  ]
 }

@@ -1,7 +1,11 @@
 {
  "episode": "The City Where Everyone Forgot the Sun",
  "task": "T-064 (Prototype C)",
- "format": {"width": 1080, "height": 1920, "fps": 30},
+ "format": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30
+ },
  "director_notes": [
   "The city is the subject; Lotus is a visitor and a light source. Her lantern is the only moving light in a world of fixed lamps, so wherever she goes the light on the walls moves with her.",
   "Every shot has motion inside the frame (light, mist, dust, cloth, faces); camera moves are slow and always parallax moves over depth-split layers, never a zoom on a flat image.",
@@ -9,5 +13,215 @@
   "Lights out is staged in the street shot: lamps die one by one from the vanishing point toward camera, each taking its pool of light on the cobbles and walls with it, windows follow, then black."
  ],
  "script_source": "Lines adopted from T-063 when prototypes/storyteller/stories/lotus-city-01.json exists; see 'dialogue' and README.",
- "shots": []
+ "shots": [
+  {
+   "id": "S01",
+   "type": "insert",
+   "clip": "door",
+   "duration_s": 2.6,
+   "camera": "slow push toward the door (dolly with parallax)",
+   "motion_in_frame": "the old door's seam and sill glow green and the green spill widens across the wet cobbles, then fades; fog drifts; ash falls; lamps flicker",
+   "lighting": "night street, amber gas lamps; green travel-in light",
+   "on_screen": [],
+   "audio": "l01 (VO)"
+  },
+  {
+   "id": "S02",
+   "type": "establishing",
+   "clip": "skyline",
+   "duration_s": 4.0,
+   "camera": "rise: pedestal up over the rooftops with a slow push (near spires pass faster than far streets)",
+   "motion_in_frame": "thousands of amber lamps flicker independently; fog banks drift between towers; ash",
+   "lighting": "black sky, amber city",
+   "on_screen": [],
+   "audio": "l01 (VO), bell"
+  },
+  {
+   "id": "S03",
+   "type": "tracking",
+   "clip": "lotus-walk",
+   "duration_s": 3.0,
+   "camera": "tracking truck alongside her: the street slides behind her (depth parallax), she stays framed; legs out of frame",
+   "motion_in_frame": "two-step body bob and roll, lantern swinging on its handle with its green light moving over the surroundings, hair and coat lag, blink; street lamp flickers; fog; ash",
+   "lighting": "amber lamp behind, green lantern key",
+   "on_screen": [
+    "lotus"
+   ],
+   "audio": "l02 (VO), footsteps"
+  },
+  {
+   "id": "S04",
+   "type": "insert",
+   "clip": "chain",
+   "duration_s": 2.2,
+   "camera": "slow push with a sideways drift",
+   "motion_in_frame": "strings of lamps flicker; fog; a cat asleep at a lamp post",
+   "lighting": "warm alley",
+   "on_screen": [],
+   "audio": "l02 (VO)"
+  },
+  {
+   "id": "S05",
+   "type": "pov",
+   "clip": "street-pov",
+   "duration_s": 2.0,
+   "camera": "static hold with a breathing drift (handheld feel)",
+   "motion_in_frame": "every lamp and window flickers on its own; fog crawls; ash",
+   "lighting": "amber street",
+   "on_screen": [],
+   "audio": "l02 (VO)"
+  },
+  {
+   "id": "S06",
+   "type": "medium",
+   "clip": "oriel-ladder",
+   "duration_s": 5.4,
+   "camera": "slow rise/push with parallax between Oriel and the street",
+   "motion_in_frame": "Oriel speaks (visemes from the dialogue track), blinks, head and breathing motion; lamps flicker; the green of Lotus's off-screen lantern rises on him when she answers",
+   "lighting": "lamp above him, green fill from off screen",
+   "on_screen": [
+    "oriel"
+   ],
+   "audio": "o03, l04 (off)"
+  },
+  {
+   "id": "S07",
+   "type": "close-up/reaction",
+   "clip": "oriel-street",
+   "duration_s": 5.1,
+   "camera": "slow push",
+   "motion_in_frame": "Oriel: 'There's only night.' listens to 'And in the morning?', then 'The what?' with a head tilt; blinks; lamp bokeh flickers",
+   "lighting": "warm street lamp",
+   "on_screen": [
+    "oriel"
+   ],
+   "audio": "o05, l06 (off), o07"
+  },
+  {
+   "id": "S08",
+   "type": "wide",
+   "clip": "gallery",
+   "duration_s": 3.0,
+   "camera": "parallax glide right to left",
+   "motion_in_frame": "chandeliers flicker; dust thick in the lamp light; a pale moth drifts toward the light; the dust sheet lies where it fell; the sunrise painting in its gilded frame",
+   "lighting": "warm interior",
+   "on_screen": [],
+   "audio": "l08 (VO)"
+  },
+  {
+   "id": "S09",
+   "type": "insert",
+   "clip": "painting",
+   "duration_s": 3.0,
+   "camera": "tilt up the painting: towers, then the golden sunrise",
+   "motion_in_frame": "a lamp's glint slides across the cracked varnish; dust",
+   "lighting": "lamp-lit painting",
+   "on_screen": [],
+   "audio": "l08 (VO)"
+  },
+  {
+   "id": "S10",
+   "type": "insert",
+   "clip": "corner",
+   "duration_s": 1.0,
+   "camera": "static hold with a slight drift",
+   "motion_in_frame": "in the corner, a small sun with its one eye shut (never mentioned); a glint crosses it",
+   "lighting": "lamp-lit painting",
+   "on_screen": [],
+   "audio": "-"
+  },
+  {
+   "id": "S11",
+   "type": "reaction/close-up",
+   "clip": "oriel-gallery",
+   "duration_s": 3.2,
+   "camera": "slow push",
+   "motion_in_frame": "Oriel looks up at the sun for the first time and asks about it (lip sync); blink; lamp light flickers on his face",
+   "lighting": "gold painting light on his face",
+   "on_screen": [
+    "oriel"
+   ],
+   "audio": "o09"
+  },
+  {
+   "id": "S12",
+   "type": "close-up",
+   "clip": "lotus-close",
+   "duration_s": 3.8,
+   "camera": "slow push with a slight arc",
+   "motion_in_frame": "Lotus speaks the line quietly (lip sync), blinks, small head motion, breathing; gold light from the painting flickers on her face; heartbeat starts",
+   "lighting": "gold on her face, green lantern",
+   "on_screen": [
+    "lotus"
+   ],
+   "audio": "l10, heartbeat"
+  },
+  {
+   "id": "S13",
+   "type": "wide",
+   "clip": "lights-out",
+   "duration_s": 4.3,
+   "camera": "slow dolly toward the vanishing point",
+   "motion_in_frame": "the lamps die one by one from the far end toward the camera, each sputtering; their pools of light leave the walls and the wet cobbles, windows follow their stretch of street, the fog loses its glow; then black",
+   "lighting": "amber -> blue-black -> black",
+   "on_screen": [],
+   "audio": "sputters"
+  },
+  {
+   "id": "S14",
+   "type": "reaction",
+   "clip": "lotus-dark",
+   "duration_s": 1.6,
+   "camera": "static hold, tiny drift",
+   "motion_in_frame": "the gallery lamp is gone; only her green lantern lights her face, which breathes and blinks; the gold is gone",
+   "lighting": "green lantern only",
+   "on_screen": [
+    "lotus"
+   ],
+   "audio": "-"
+  },
+  {
+   "id": "S15",
+   "type": "pov",
+   "clip": "black",
+   "duration_s": 2.2,
+   "camera": "none (black)",
+   "motion_in_frame": "black; the faintest breathing green ember",
+   "lighting": "black",
+   "on_screen": [],
+   "audio": "v11 'We buried it.', sting"
+  },
+  {
+   "id": "S16",
+   "type": "insert",
+   "clip": "cobbles",
+   "duration_s": 3.2,
+   "camera": "slow push with a drift",
+   "motion_in_frame": "at the edge of her lantern's pool, gold light breathes up between the cobblestones, pulsing like a heartbeat",
+   "lighting": "green lantern pool, gold from below",
+   "on_screen": [],
+   "audio": "l12 (VO)"
+  },
+  {
+   "id": "S17",
+   "type": "establishing",
+   "clip": "reveal",
+   "duration_s": 4.0,
+   "camera": "rise/pull back over the dark city",
+   "motion_in_frame": "gold veins glow beneath every street, pulsing; one tiny green point in the middle (Lotus); fog drifts; fade out",
+   "lighting": "dark city, gold veins",
+   "on_screen": [],
+   "audio": "l12 (VO), bell"
+  }
+ ],
+ "totals": {
+  "duration_s": 53.6,
+  "lotus_on_screen_s": 8.4,
+  "lotus_share": 0.157
+ },
+ "changes_from_story_shotlist": [
+  "OTS over Lotus's shoulder dropped (would need a second Lotus render); her presence is carried by her lantern light on Oriel.",
+  "Lights-out lengthened to 4.3 s so 'one by one' reads.",
+  "'Lotus raises her lantern' becomes a dark reaction close-up: the rig has no arm motion (T-060 limitation)."
+ ]
 }

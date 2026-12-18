@@ -33,10 +33,37 @@ def load_pipe():
     return pipe
 
 
+def sketch_mouth(img, cx, cy, hw, kind):
+    """Rough mouth drawing at the base mouth position, so the inpainting keeps position and size and
+    only has to render it in style (strength ~0.55). Shapes per Rhubarb viseme; sizes are Assumptions."""
+    from PIL import ImageDraw
+    im = img.copy(); d = ImageDraw.Draw(im)
+    W = hw * 2; inner, lip, teeth, tongue = (88, 34, 40), (120, 60, 62), (238, 232, 228), (196, 100, 108)
+    spec = {"A": (0.75, 0.0), "B": (0.8, 0.22), "C": (0.8, 0.42), "D": (0.85, 0.7), "E": (0.6, 0.55), "F": (0.42, 0.4),
+            "G": (0.75, 0.16), "H": (0.75, 0.48)}
+    if kind in ("A", "rest_ominous"):
+        d.line((cx - W * 0.38, cy, cx + W * 0.38, cy), fill=lip, width=2)
+    elif kind == "rest_knowing":
+        d.line((cx - W * 0.42, cy + 1, cx + W * 0.1, cy + 1), fill=lip, width=2); d.line((cx + W * 0.1, cy + 1, cx + W * 0.45, cy - 4), fill=lip, width=2)
+    else:
+        sw, sh = spec[kind]; w, h = W * sw, max(3, W * sh)
+        box = (cx - w / 2, cy - h * 0.35, cx + w / 2, cy + h * 0.65)
+        d.ellipse(box, fill=inner, outline=lip, width=1)
+        if kind in ("B", "C", "D", "G"):  # upper teeth
+            th = h * (0.55 if kind in ("B", "G") else 0.25)
+            d.chord((box[0] + w * 0.08, box[1], box[2] - w * 0.08, box[1] + th * 2), 180, 360, fill=teeth)
+        if kind in ("D", "H"):  # tongue
+            d.chord((cx - w * 0.3, cy + h * (0.15 if kind == "D" else -0.1), cx + w * 0.3, box[3] + h * 0.2), 180, 360, fill=tongue)
+    return im
+
+
 def run_job(pipe, base, job, seed, res=1024):
     """Inpaint one job; returns the full-size composite (identical to `base` where soft mask == 0)."""
     import torch
     x0, y0, side = job["crop"]
+    src = base
+    if job.get("sketch"):
+        sk = job["sketch"]; base = sketch_mouth(base, sk["cx"], sk["cy"], sk["hw"], sk["kind"])
     hard = Image.open(job["mask"]).convert("L")          # region the model may repaint (base res)
     soft = Image.open(job["soft"]).convert("L")          # feathered paste-back weight, zero outside `hard`
     crop = base.crop((x0, y0, x0 + side, y0 + side))
@@ -48,6 +75,7 @@ def run_job(pipe, base, job, seed, res=1024):
                  guidance_scale=job.get("cfg", 5), generator=g, width=res, height=res).images[0]
     r = r.resize((side, side), Image.LANCZOS)
     a = np.asarray(soft.crop((x0, y0, x0 + side, y0 + side))).astype(np.float32)[..., None] / 255
+    crop = src.crop((x0, y0, x0 + side, y0 + side)); base = src
     c = np.asarray(crop).astype(np.float32); rr = np.asarray(r).astype(np.float32)
     out = np.asarray(base).copy()
     out[y0:y0 + side, x0:x0 + side] = np.where(a > 0, np.clip(c * (1 - a) + rr * a + 0.5, 0, 255), c).astype(np.uint8)

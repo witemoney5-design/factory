@@ -70,8 +70,10 @@ class Tha3Hires:
             self._dec = self.m["eyebrow_decomposer"](self.lo[:, :, 64:192, 192:320])
 
     @torch.no_grad()
-    def pose(self, pose_vec, want_lo=True):
-        """pose_vec: 45 floats. Returns (lo_rgba_tensor, hi_rgba_tensor or None)."""
+    def pose(self, pose_vec, overlay=None):
+        """pose_vec: 45 floats. overlay: optional (RGBA uint8 patch, x0, y0) in hi-canvas px, painted into the
+        face-morphed hi canvas before the rotation warp (used for the drawn mouth).
+        Returns (lo_rgba_tensor, hi_rgba_tensor or None)."""
         p = torch.tensor(pose_vec, dtype=self.dtype).view(1, -1)
         eb, face, rot = p[:, :N_EB], p[:, N_EB:N_EB + N_FACE], p[:, N_EB + N_FACE:]
         lo = self.lo
@@ -120,6 +122,14 @@ class Tha3Hires:
         im1h = apply_color_change(up(a_im, n2), up(c_im, n2), apply_grid_change(up(g_im, n2), S2))
         face_hi = apply_color_change(up(a_eye, n2), up(c_eye, n2), im1h)
         Fh = hi.clone(); Fh[:, :, 32 * k:224 * k, 160 * k:352 * k] = face_hi
+        if overlay is not None:
+            patch, x0, y0 = overlay
+            ph, pw = patch.shape[:2]
+            a = torch.from_numpy(patch[..., 3:].astype(np.float32) / 255).permute(2, 0, 1).unsqueeze(0)
+            rgb = numpy_srgb_to_linear(patch[..., :3].astype(np.float32) / 255)
+            rgb = torch.from_numpy(np.ascontiguousarray(rgb)).permute(2, 0, 1).unsqueeze(0) * 2 - 1
+            reg = Fh[:, 0:3, y0:y0 + ph, x0:x0 + pw]
+            Fh[:, 0:3, y0:y0 + ph, x0:x0 + pw] = reg * (1 - a) + rgb * a
         N = 512 * k
         warped = apply_grid_change(up(ed[4], N), Fh)
         out_hi = apply_color_change(up(ed[1], N), up(ed[2], N), warped)

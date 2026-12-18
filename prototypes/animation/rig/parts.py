@@ -99,9 +99,9 @@ def fill_holes(m):
 
 def mouth_locate(a, face, skin, hair=None):
     """Mouth centre: the darkest compact horizontal stroke in the lower-middle face, away from the hair.
-    Searched in 58-92% of the face box height and the middle 44% of its width; returns (cx, cy, half_width)."""
+    Searched in 60-84% of the face box height (below that is the chin line) and the middle 44% of its width; returns (cx, cy, half_width)."""
     x0, y0, x1, y1 = face; fw, fh = x1 - x0, y1 - y0; fcx = (x0 + x1) / 2
-    ya, yb = int(y0 + 0.58 * fh), int(y0 + 0.92 * fh); xa, xb = int(fcx - 0.22 * fw), int(fcx + 0.22 * fw)
+    ya, yb = int(y0 + 0.60 * fh), int(y0 + 0.84 * fh); xa, xb = int(fcx - 0.22 * fw), int(fcx + 0.22 * fw)
     sub = a[ya:yb, xa:xb]; v = sub.max(-1)
     ok = fill_holes(skin)[ya:yb, xa:xb]
     if hair is not None: ok &= ~(cv2.dilate(hair.astype(np.uint8), np.ones((21, 21), np.uint8)).astype(bool)[ya:yb, xa:xb])
@@ -174,6 +174,8 @@ def segment(img, work):
                 masks[k] = (masks[k] | poly_mask((H, W), d.get("add", []))) & ~poly_mask((H, W), d.get("sub", []))
     mcx, mcy, mhw = mouth_locate(a, det["face"], skin & head, masks["hair"])
     det["mouth"] = [round(mcx), round(mcy), round(mhw)]
+    if ov.exists() and "mouth_point" in json.loads(ov.read_text()):  # manual fallback for the mouth: [cx, cy, half_width]
+        det["mouth"] = json.loads(ov.read_text())["mouth_point"]; det["mouth_manual"] = True
     det["sam_head_iou"] = round(sc_head, 3)
     for k, m in masks.items(): Image.fromarray((m * 255).astype(np.uint8)).save(work / "masks" / f"{k}.png")
     Image.fromarray((mt * 255).astype(np.uint8)).save(work / "masks" / "matte.png")

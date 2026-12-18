@@ -25,8 +25,13 @@ VIS = {  # vowel weights at full openness
     "G": {"mouth_iii": 0.55},
     "H": {"mouth_aaa": 0.45, "mouth_eee": 0.2},
 }
+BROWS_ON_LIDS = True
 VISIBLE = "left"   # her left eye (image right) is the visible one
-SIGN = {"gaze_x": 1.0, "gaze_y": 1.0, "yaw": 1.0, "pitch": 1.0, "roll": 1.0}  # set from bench extremes
+SIGN = {"gaze_x": -1.0, "gaze_y": 1.0, "yaw": -1.0, "pitch": 1.0, "roll": -1.0}
+# Signs measured on bench extremes (sheet_head_hi.png, sheet_eye.png): THA3 head_y+ turns her face to image-left,
+# head_x+ lowers the chin, neck_z+ tilts the head top to image-left, iris_rotation_y+ moves the iris to
+# image-left, iris_rotation_x+ up. Track: yaw+ = image right, pitch+ = chin down, roll+ = tilt to her
+# right, gaze +y up (lipsync README).
 
 
 def held(keys, t, tk="t"):
@@ -114,8 +119,8 @@ def breath(track, t):
     return level
 
 
-EXPR = {"calm": {}, "knowing": {"eye_relaxed_left": 0.5, "mouth_smirk": 0.5},
-        "concerned": {"eyebrow_troubled_left": 0.5, "eyebrow_troubled_right": 0.5, "mouth_lowered_corner_left": 0.4, "mouth_lowered_corner_right": 0.4},
+EXPR = {"calm": {}, "knowing": {"eye_relaxed_left": 0.5},
+        "concerned": {"eyebrow_troubled_left": 0.5, "eyebrow_troubled_right": 0.5},
         "sad": {"eyebrow_troubled_left": 0.6, "eyebrow_troubled_right": 0.6, "eye_relaxed_left": 0.3},
         "afraid": {"eye_surprised_left": 0.6, "eyebrow_troubled_left": 0.6, "eyebrow_troubled_right": 0.6},
         "amused": {"eye_happy_wink_left": 0.6, "mouth_raised_corner_left": 0.4, "mouth_raised_corner_right": 0.4},
@@ -139,11 +144,21 @@ def pose_at(track, t):
     d = {}
     def add(m):
         for n, v in m.items(): d[n] = d.get(n, 0.0) + v
-    add(expression(track, t)); add(mouth(track, t)); add(brows(track, t))
+    add(expression(track, t)); add(brows(track, t))  # mouth: drawn overlay, see mouth_at()
+    # Her brows are under her bangs: THA3's brow morphs paint a ghost brow line across the hair (seen in the
+    # 5 s excerpt). So brow channels drive the visible eye's lids instead: raise -> eye_surprised (lids
+    # widen), furrow/troubled -> eye_raised_lower_eyelid (tense lower lid). BROWS_ON_LIDS = False restores brows.
+    if BROWS_ON_LIDS:
+        up = max(d.pop("eyebrow_raised_left", 0), d.pop("eyebrow_raised_right", 0))
+        fr = max(d.pop("eyebrow_troubled_left", 0), d.pop("eyebrow_troubled_right", 0))
+        for n in [n for n in d if n.startswith("eyebrow_")]: d.pop(n)
+        d["eye_surprised_left"] = d.get("eye_surprised_left", 0) + 0.6 * up
+        d["eye_raised_lower_eyelid_left"] = d.get("eye_raised_lower_eyelid_left", 0) + 0.5 * fr
     c = blink(track, t)
     # blink overrides relaxed lids: closed eye wins
     d[f"eye_wink_{VISIBLE}"] = max(d.get(f"eye_wink_{VISIBLE}", 0), c)
-    if c > 0: d["eye_relaxed_left"] = d.get("eye_relaxed_left", 0) * (1 - c)
+    if c > 0:
+        for n in ("eye_relaxed_left", "eye_surprised_left", "eye_raised_lower_eyelid_left"): d[n] = d.get(n, 0) * (1 - c)
     gx, gy = gaze(track, t)
     d["iris_rotation_y"] = max(-1, min(1, SIGN["gaze_x"] * gx))
     d["iris_rotation_x"] = max(-1, min(1, SIGN["gaze_y"] * gy))
@@ -153,6 +168,12 @@ def pose_at(track, t):
     d["breathing"] = min(1.0, breath(track, t) * 2.5)
     d = {n: max(-1.0, min(1.0, v)) for n, v in d.items()}
     return d
+
+
+def mouth_at(track, t):
+    """Held viseme (TRACK.md / lipsync README: hold, do not tween) -> (shape, amt) for mouth_overlay."""
+    k = held(track["visemes"], t)
+    return k["v"], k.get("amt")
 
 
 def poses(track):

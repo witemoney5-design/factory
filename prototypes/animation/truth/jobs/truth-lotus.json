@@ -1,0 +1,58 @@
+{
+ "model": {
+  "file": "models/animagine-xl-4.0-opt.safetensors",
+  "config": "cagliostrolab/animagine-xl-4.0",
+  "name": "Animagine XL 4.0 Opt",
+  "license": "CreativeML Open RAIL++-M"
+ },
+ "canon": "/home/user/factory/prototypes/storyteller/canon/lotus.json",
+ "defaults": {
+  "quality": "masterpiece, high score, great score, absurdres",
+  "negative": "1boy, multiple girls, child, chibi, long hair, very long hair, short hair, hood, hood up, hat, helmet, dress, skirt, hair ornament, red coat, blonde hair, brown hair, white hair, red eyes, blue eyes, both eyes visible, worst quality, low quality, bad anatomy, bad hands, watermark, text, blood",
+  "width": 768,
+  "height": 1344,
+  "steps": 26,
+  "cfg": 5,
+  "candidates": 2,
+  "max_rounds": 1,
+  "pass": 0.6
+ },
+ "shots": [
+  {
+   "id": "l-trench",
+   "ip_reference": "characters/lotus/portrait.png",
+   "ip_scale": 0.6,
+   "reference": "characters/lotus/portrait.png",
+   "prompt": "1girl, solo, black hair, medium hair, hair over one eye, green streaked hair, green eyes, dark grey greatcoat over white coat, green trim, upper body, holding lantern, glowing lantern, looking to the side, world war i trench, sandbags, night, snow",
+   "require": [
+    "1girl",
+    "black hair"
+   ],
+   "must": [
+    "1girl"
+   ],
+   "identity": {
+    "frame": "upper",
+    "lantern": true
+   }
+  },
+  {
+   "id": "l-dawn",
+   "ip_reference": "characters/lotus/portrait.png",
+   "ip_scale": 0.6,
+   "reference": "characters/lotus/portrait.png",
+   "prompt": "1girl, solo, black hair, medium hair, hair over one eye, green streaked hair, green eyes, dark grey greatcoat over white coat, green trim, upper body, holding lantern, dim lantern, looking down, sad, dawn, mist, barbed wire, mud field",
+   "require": [
+    "1girl",
+    "black hair"
+   ],
+   "must": [
+    "1girl"
+   ],
+   "identity": {
+    "frame": "upper",
+    "lantern": true
+   }
+  }
+ ]
+}

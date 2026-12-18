@@ -1,0 +1,31 @@
+{
+ "model": {
+  "file": "models/animagine-xl-4.0-opt.safetensors",
+  "config": "cagliostrolab/animagine-xl-4.0",
+  "name": "Animagine XL 4.0 Opt",
+  "license": "CreativeML Open RAIL++-M"
+ },
+ "defaults": {
+  "quality": "masterpiece, high score, great score, absurdres",
+  "negative": "lowres, text, error, cropped, worst quality, low quality, low score, bad score, average score, signature, watermark, username, blurry, blood, gore, corpse, injury, modern, helmet with spikes, anime girl, 1girl, close-up face, sun",
+  "width": 768,
+  "height": 1344,
+  "steps": 26,
+  "cfg": 5,
+  "candidates": 1,
+  "max_rounds": 1,
+  "pass": 0.0
+ },
+ "shots": [
+  {
+   "id": "t-meet2",
+   "prompt": "world war i, winter, flat muddy field, no man's land, group of soldiers in greatcoats and caps shaking hands, wide shot, from side, faces not visible, frost, mist, barbed wire, grey sky, cinematic, realistic painting",
+   "require": []
+  },
+  {
+   "id": "t-kick",
+   "prompt": "world war i, winter, flat frozen field, distant small soldiers in greatcoats kicking a football, wide shot, faces not visible, mist, frost, barbed wire posts, grey sky, cinematic, realistic painting",
+   "require": []
+  }
+ ]
+}

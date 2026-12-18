@@ -1,0 +1,44 @@
+{
+ "model": {
+  "file": "models/animagine-xl-4.0-opt.safetensors",
+  "config": "cagliostrolab/animagine-xl-4.0",
+  "name": "Animagine XL 4.0 Opt",
+  "license": "CreativeML Open RAIL++-M"
+ },
+ "defaults": {
+  "quality": "masterpiece, high score, great score, absurdres",
+  "negative": "lowres, text, error, cropped, worst quality, low quality, low score, bad score, average score, signature, watermark, username, blurry, blood, gore, corpse, injury, modern, helmet with spikes, anime girl, 1girl, close-up face, sun",
+  "width": 768,
+  "height": 1344,
+  "steps": 26,
+  "cfg": 5,
+  "candidates": 1,
+  "max_rounds": 1,
+  "pass": 0.0
+ },
+ "shots": [
+  {
+   "id": "t-buttons",
+   "prompt": "close-up, hands only, two gloved hands exchanging a brass uniform button, wool greatcoat sleeves, world war i, winter, frost, mud background, shallow depth of field, cinematic, realistic painting",
+   "require": []
+  },
+  {
+   "id": "t-ball",
+   "prompt": "scenery, no humans, old leather football lying in frozen mud, frost, world war i no man's land, barbed wire, mist, shallow depth of field, winter morning, cinematic, realistic painting",
+   "require": [],
+   "heads": 0
+  },
+  {
+   "id": "t-front",
+   "prompt": "scenery, no humans, night, world war i, distant battlefield, trenches on the horizon, flares in the sky, smoke, fire glow, ruined trees, mud, cinematic, realistic painting",
+   "require": [],
+   "heads": 0
+  },
+  {
+   "id": "t-dawn",
+   "prompt": "scenery, no humans, dawn, world war i, empty no man's land, mud, shell craters filled with water, barbed wire, broken trees, mist, frost, pale pink sky, cinematic, realistic painting",
+   "require": [],
+   "heads": 0
+  }
+ ]
+}

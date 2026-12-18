@@ -1,0 +1,43 @@
+{
+ "model": {
+  "file": "models/animagine-xl-4.0-opt.safetensors",
+  "config": "cagliostrolab/animagine-xl-4.0",
+  "name": "Animagine XL 4.0 Opt",
+  "license": "CreativeML Open RAIL++-M"
+ },
+ "defaults": {
+  "quality": "masterpiece, high score, great score, absurdres",
+  "negative": "lowres, text, error, cropped, worst quality, low quality, low score, bad score, average score, signature, watermark, username, blurry, blood, gore, corpse, injury, modern, helmet with spikes, anime girl, 1girl, close-up face, sun",
+  "width": 768,
+  "height": 1344,
+  "steps": 26,
+  "cfg": 5,
+  "candidates": 1,
+  "max_rounds": 1,
+  "pass": 0.0
+ },
+ "shots": [
+  {
+   "id": "t-parapet",
+   "prompt": "scenery, no humans, night, world war i trench, view across no man's land, enemy parapet of sandbags lined with many small candles and small christmas trees, barbed wire, frost, snow, mud, dark sky, cinematic, realistic painting",
+   "require": [],
+   "heads": 0
+  },
+  {
+   "id": "t-candle",
+   "prompt": "scenery, no humans, night, close-up, one lit candle on a frozen sandbag, small christmas tree beside it, barbed wire, frost, snow falling, world war i trench, dark background, bokeh, cinematic, realistic painting",
+   "require": [],
+   "heads": 0
+  },
+  {
+   "id": "t-climb",
+   "prompt": "world war i, winter morning, soldiers in greatcoats and caps climbing out of a trench over sandbags, from behind, back view, faceless, mist, frost, mud, barbed wire, pale grey sky, cinematic, realistic painting",
+   "require": []
+  },
+  {
+   "id": "t-meet",
+   "prompt": "world war i, winter, no man's land, two groups of soldiers in greatcoats meeting and shaking hands, wide shot, distant, small figures, faces not visible, mist, frost, mud, barbed wire, pale sky, cinematic, realistic painting",
+   "require": []
+  }
+ ]
+}

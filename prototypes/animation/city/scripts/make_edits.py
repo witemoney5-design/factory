@@ -3,10 +3,11 @@ render that has a points.json, plus the painted 'sun with its eye shut' in the p
 
   python make_edits.py > /home/user/anim/city/jobs/edits.json
 """
+import os
 import json
 from pathlib import Path
 
-CH = Path("/home/user/anim/city/chars")
+CH = Path(os.environ.get("CHARS_ROOT", "/home/user/anim/city/chars"))
 MODEL = {"file": "models/animagine-xl-4.0-opt.safetensors", "config": "cagliostrolab/animagine-xl-4.0"}
 WHO = {"lotus": "1girl, solo, black hair, hair over one eye, green streaked hair, green eyes, face focus",
        "oriel": "1boy, solo, young man, short messy brown hair, pale skin, grey eyes, face focus"}

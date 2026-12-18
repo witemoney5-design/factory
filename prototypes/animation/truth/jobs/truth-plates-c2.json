@@ -1,0 +1,32 @@
+{
+ "model": {
+  "file": "models/animagine-xl-4.0-opt.safetensors",
+  "config": "cagliostrolab/animagine-xl-4.0",
+  "name": "Animagine XL 4.0 Opt",
+  "license": "CreativeML Open RAIL++-M"
+ },
+ "defaults": {
+  "quality": "masterpiece, high score, great score, absurdres",
+  "negative": "lowres, text, error, cropped, worst quality, low quality, low score, bad score, average score, signature, watermark, username, blurry, blood, gore, corpse, injury, modern, helmet with spikes, anime girl, 1girl, close-up face, sun",
+  "width": 768,
+  "height": 1344,
+  "steps": 26,
+  "cfg": 5,
+  "candidates": 1,
+  "max_rounds": 1,
+  "pass": 0.0
+ },
+ "shots": [
+  {
+   "id": "t-button2",
+   "prompt": "close-up, one shiny brass military uniform button lying in an open gloved palm, wool greatcoat sleeve, world war i, winter, frost, shallow depth of field, dark background, cinematic, realistic painting",
+   "require": []
+  },
+  {
+   "id": "t-ball2",
+   "prompt": "scenery, no humans, old round leather soccer ball with laces, sphere, lying in frozen mud, frost, world war i no man's land, barbed wire, mist, shallow depth of field, winter morning, cinematic, realistic painting",
+   "require": [],
+   "heads": 0
+  }
+ ]
+}

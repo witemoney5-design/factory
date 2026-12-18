@@ -10,6 +10,7 @@ Writes to the same folder: color.png (plate-res render, upscaled), matte.png (an
 matte), bg.png (the plate with the character removed: OpenCV Telea fill at quarter res, used only where
 parallax uncovers it), masks.npz (soft mouth/eyes/head/torso/lantern masks), var_<k>.png (upscaled variants).
 """
+import os
 import json, sys
 from pathlib import Path
 import numpy as np
@@ -17,7 +18,7 @@ import cv2
 from PIL import Image
 
 sys.path.insert(0, "/home/user/factory")
-d = Path("/home/user/anim/city/chars") / sys.argv[1]
+d = Path(os.environ.get("CHARS_ROOT", "/home/user/anim/city/chars")) / sys.argv[1]
 P = json.loads((d / "points.json").read_text())
 src = Image.open(P["image"]).convert("RGB")
 W = 1350; H = int(round(W * src.height / src.width)); k = W / src.width

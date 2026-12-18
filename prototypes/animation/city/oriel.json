@@ -1,0 +1,17 @@
+{
+ "id": "oriel",
+ "status": "visual lock for T-064 (Prototype C); story record: prototypes/storyteller/universe/data/characters.json (T-063)",
+ "design": "About nineteen, short messy light-brown hair, pale skin, soot smudges on both cheeks, grey eyes, patched dark navy wool coat with a high collar, dark shirt. Androgynous-young face, quick grin.",
+ "prompt": "1boy, solo, young man, short messy brown hair, pale skin, soot on cheek, grey eyes, patched dark blue wool coat",
+ "negative": "black hair, green eyes, hair over one eye, white coat, lantern, 1girl, multiple boys, child, chibi",
+ "model": "Animagine XL 4.0 Opt (CreativeML Open RAIL++-M), studio/gen.py, 768x1344, 26 steps, cfg 5",
+ "renders": {
+  "three_quarter_grin": {"file": "/home/user/anim/city/oriel/o-ladder-r0-s15005332.png", "seed": 15005332, "note": "the tagger missed '1boy' (gen.py total 0): kept after visual review, design matches"},
+  "front_confused": {"file": "/home/user/anim/city/oriel/o-upper-street-r0-s6160005.png", "seed": 6160005},
+  "looking_up_wonder": {"file": "/home/user/anim/city/oriel/o-upper-gallery-r0-s15511181.png", "seed": 15511181}
+ },
+ "model_sheet": "/home/user/anim/city/oriel-model-sheet.jpg (assembled from the three locked renders and their mouth/eye variants; a generated multi-view sheet was dropped for lock time)",
+ "voice": {"id": "am_michael", "engine": "kokoro-js 1.2.1", "speed": [0.88, 1.0], "status": "locked by T-063"},
+ "palette": ["#26324a", "#7a4a1c", "#c9a46a", "#e8dcc8"],
+ "consistency_check": "visual (Claude, 2026-12-18): hair colour and cut, soot pattern, coat colour and collar agree across the three renders; the soot marks move between renders (left cheek vs both)."
+}

@@ -185,9 +185,9 @@
    "type": "pov",
    "clip": "black",
    "duration_s": 2.2,
-   "camera": "none (black)",
-   "motion_in_frame": "black; the faintest breathing green ember",
-   "lighting": "black",
+   "camera": "near-black; imperceptible push down toward the cobbles",
+   "motion_in_frame": "her green lantern ember swinging; a few unlit ash flakes; under the voice, hair-thin gold seams breathe up through the unseen cobbles (foreshadows S16)",
+   "lighting": "black except the ember and the faint gold seams (v2: a dead black hold failed the slideshow QC)",
    "on_screen": [],
    "audio": "v11 'We buried it.', sting"
   },

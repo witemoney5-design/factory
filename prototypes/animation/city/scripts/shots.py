@@ -329,7 +329,7 @@ class Black(Cobbles):
     voice, the first hair-thin gold seams breathe up through the unseen cobbles (v2: v1 was a dead black hold
     that the slideshow QC rightly flagged)."""
     dur = 2.4; mist = 0.0; dust_n = 30; ambient = 0.05
-    def amb(self, t): return 0.03
+    def amb(self, t): return 0.3  # only lights the ash: the plate itself is zeroed in plate_fx
     def cam(self, t):
         return fx.Cam(675, 1560 + 20 * t / self.dur, 0.9, tz=0.03 * t / self.dur, fx=675, fy=1900)
     def plate_fx(self, t, lin, f):
@@ -338,10 +338,10 @@ class Black(Cobbles):
         ex, ey = 675 + 70 * sw, 1250 - 8 * abs(sw)  # plate coords of the ember (her lantern, swinging)
         lin = fx.bloom(lin, ex, ey, 22, GREEN, 0.06 * (0.8 + 0.2 * math.sin(t * 3)))
         lin = fx.bloom(lin, ex, ey, 160, GREEN, 0.006)
-        rise = fx.ease(max(0.0, (t - 0.4) / 1.8))
-        beat = 0.6 + 0.4 * math.sin(t * 2 * math.pi / 1.6) ** 2
-        glow = (self.crack * 0.5 + self.crackglow * 0.8) * rise * beat
-        return lin + glow[..., None] * np.array(GOLD, np.float32) * 0.5
+        rise = fx.ease(max(0.0, (t - 0.2) / 1.2))
+        beat = 0.25 + 0.75 * math.sin(t * 2 * math.pi / 1.6) ** 4  # a heartbeat from under the street
+        glow = (self.crack * 0.9 + self.crackglow * 1.2) * rise * beat
+        return lin + glow[..., None] * np.array(GOLD, np.float32) * 0.9
 
 
 # ------------------------------------------------------------------ characters in scene
@@ -508,6 +508,9 @@ class LotusClose(CharShot):
     def cam(self, t):
         u = fx.ease(t / self.dur)
         return fx.Cam(675, 1050, 0.9 + 0.05 * u, tz=0.03 * u, px=-25 * u, fx=675, fy=700)
+    def more(self):
+        # v2: the generated backdrop (pale crystal shards) read as an abstract studio; sink it into the dark gallery
+        self.bg = self.bg * 0.28 * np.array([0.8, 0.85, 1.0], np.float32)
     def plate_fx(self, t, lin, f):
         return fx.lantern_light(lin, 1250, 500, 700, GOLD, 0.3 + 0.06 * fx.noise1(t, 5, 3), floor=0.002)
 
@@ -515,14 +518,17 @@ class LotusClose(CharShot):
 class LotusDark(LotusClose):
     """The gallery lamp has died: only her green lantern, from below, lights her. She breathes and blinks."""
     dur = 1.6; tracks = []; dust_n = 40
-    def cam(self, t): return fx.Cam(675 + 4 * t, 1050, 0.97, tz=0.0)
+    def cam(self, t):
+        # v2: a slow drift-and-push after the shock (parallax between her and the gallery) instead of a locked frame
+        u = fx.ease(t / self.dur)
+        return fx.Cam(675 + 30 * u, 1050 - 20 * u, 0.95 + 0.06 * u, tz=0.08 * u, px=-80 * u, fx=675, fy=700)
     def intens(self, t): return [0.0 for _ in self.src]
     mist = 0.0
     def amb(self, t): return 0.015
     def plate_fx(self, t, lin, f):
         # v2: the lantern hangs from her hand and still swings after the shock, so its light moves across her face
         sw = math.sin(t * 2.4 + 0.6) * math.exp(-0.25 * t)
-        return fx.lantern_light(lin, 760 + 90 * sw, 1700 - 12 * abs(sw), 620, GREEN, 5.0 + 1.2 * fx.noise1(t, 9, 5), floor=0.002)
+        return fx.lantern_light(lin, 760 + 150 * sw, 1700 - 20 * abs(sw), 620, GREEN, 7.5 + 2.0 * fx.noise1(t, 9, 5), floor=0.002)
 
 
 SHOTS = {"street-pov": StreetPOV, "lights-out": LightsOut, "door": Door, "skyline": Skyline, "chain": Chain,

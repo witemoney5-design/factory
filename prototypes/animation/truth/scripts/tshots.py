@@ -235,34 +235,49 @@ class LotusDawn(LotusShot):
 
 
 class Ball(Recreation):
-    """'Some letters even describe a football match': a ball in the frozen mud; rack focus from soft to sharp."""
-    plate = "ball"; dur = 3.5; mist = 0.25; ambient = 1.0; snow_lum = 0.25
+    """'Some letters even describe a football match': a round leather football in the frost (v2: the v1 plate drew an
+    oval American football; ball_check.py measured this one round, minor/major 0.97); rack focus from soft to sharp."""
+    plate = "ball3"; dur = 3.5; mist = 0.25; ambient = 1.0; snow_lum = 0.25
     def sources(self): return []
     def screen_fx(self, t, scr, cam):
-        sig = 10.0 - 6.5 * fx.smoothstep(0.2, 2.2, t)  # stays soft: the generated ball is oval, a period football was round
+        sig = 8.0 * (1 - fx.smoothstep(0.2, 2.0, t))
         if sig > 0.3: scr = cv2.GaussianBlur(scr, (0, 0), sig)
         return super().screen_fx(t, scr, cam)
     def cam(self, t):
         u = fx.ease(t / self.dur)
-        return fx.Cam(680, 1250, 0.95 + 0.08 * u, tz=0.08 * u, px=50 - 100 * u, fx=680, fy=1300)
+        return fx.Cam(660, 1300, 0.95 + 0.08 * u, tz=0.08 * u, px=50 - 100 * u, fx=650, fy=1340)
 
 
 class Meet(Recreation):
-    """'they shook hands': soldiers meet between the wire; push in toward the handshake; breath in the cold."""
-    plate = "meet2"; dur = 3.3; mist = 0.35; ambient = 1.0; snow_lum = 0.24
-    breaths = ((150, 650, 0.0), (1300, 740, 1.3), (1010, 900, 2.2))
+    """'they shook hands': a British soldier (khaki) and a German (field grey) shake hands between the wire; push in
+    toward the handshake; breath in the cold. v2 plate meet4g: t-meet4 with field_grey.py (v1 meet2 drew a fedora)."""
+    plate = "meet4g"; dur = 3.3; mist = 0.35; ambient = 1.0; snow_lum = 0.24
+    breaths = ((636, 517, 0.0, (30, -40)), (812, 527, 1.4, (-30, -40)))
     def sources(self): return []
+    def plate_fx(self, t, lin, f):
+        for (x, y, ph, dr) in self.breaths:
+            lin = tfx.breath(lin, t, x, y, phase=ph, drift=dr)
+        return lin
     def cam(self, t):
         u = fx.ease(t / self.dur)
-        return fx.Cam(760 + 140 * u, 1250 - 40 * u, 0.86 + 0.12 * u, tz=0.1 * u, px=60 - 120 * u, fx=900, fy=1150)
+        return fx.Cam(700 + 30 * u, 1100 - 60 * u, 0.95 + 0.17 * u, tz=0.1 * u, px=60 - 120 * u, fx=738, fy=985)
+
+
+class Group(Meet):
+    """'swapped buttons, posed for photographs': the same two men, full figure, side by side; slow lateral move."""
+    dur = 3.0; mist = 0.3; breaths = ((636, 517, 0.9, (30, -40)),)
+    def cam(self, t):
+        u = fx.ease(t / self.dur)
+        return fx.Cam(640 + 50 * u, 1250, 0.88 + 0.04 * u, tz=0.05 * u, px=50 - 100 * u, fx=700, fy=1200)
 
 
 class MeetWide(Meet):
-    """'Historians still debate...': the same meeting seen from further off, half lost in drifting fog (uncertain)."""
-    dur = 4.4; mist = 0.9; snow_lum = 0.26; breaths = ((150, 650, 0.5),)
+    """'Historians still debate...': far off in drifting fog, a German in field grey and round cap walks toward two
+    figures (v2 plate crowd3; the plate's giant tree is framed out above)."""
+    plate = "crowd3"; dur = 4.4; mist = 0.6; snow_lum = 0.26; breaths = ()
     def cam(self, t):
         u = fx.ease(t / self.dur)
-        return fx.Cam(560 - 120 * u, 1280, 0.8, tz=-0.04 * u, px=-90 + 180 * u, fx=560, fy=1150)
+        return fx.Cam(640 - 40 * u, 1640, 1.35, tz=-0.04 * u, px=-90 + 180 * u, fx=640, fy=1750)
     def plate_fx(self, t, lin, f):
         lin = super().plate_fx(t, lin, f)
         g = lin.mean(-1, keepdims=True)
@@ -270,19 +285,12 @@ class MeetWide(Meet):
 
 
 class Hands(Meet):
-    """Under the first quote: close on the handshake between the wire; breath; very slow push."""
-    dur = 3.8; mist = 0.25; breaths = ((1300, 740, 0.4),)
+    """Under the first quote: close on a handshake over the frozen ground, a brass cuff button, barbed wire in front;
+    very slow push (v2 plate hands4)."""
+    plate = "hands4"; dur = 3.8; mist = 0.2; breaths = ()
     def cam(self, t):
         u = fx.ease(t / self.dur)
-        return fx.Cam(1010, 1150 - 20 * u, 1.45 + 0.1 * u, tz=0.06 * u, px=-40 + 80 * u, fx=1010, fy=1150)
-
-
-class Group(Meet):
-    """'swapped buttons, posed for photographs': the soldiers standing together in a row; slow lateral move."""
-    dur = 3.0; mist = 0.3; breaths = ((150, 650, 0.9),)
-    def cam(self, t):
-        u = fx.ease(t / self.dur)
-        return fx.Cam(380 + 60 * u, 1060, 1.45 + 0.05 * u, tz=0.05 * u, px=50 - 100 * u, fx=380, fy=1050)
+        return fx.Cam(690 + 10 * u, 1330 - 30 * u, 0.84 + 0.06 * u, tz=0.08 * u, px=-30 + 60 * u, fx=738, fy=1336)  # wide enough for the cuff button
 
 
 SHOTS = {"archival": Archival, "endcard": EndCard, "parapet-tight": ParapetTight, "parapet-wide": ParapetWide,

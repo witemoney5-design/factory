@@ -1,0 +1,31 @@
+{
+ "model": {
+  "file": "models/animagine-xl-4.0-opt.safetensors",
+  "config": "cagliostrolab/animagine-xl-4.0",
+  "name": "Animagine XL 4.0 Opt",
+  "license": "CreativeML Open RAIL++-M"
+ },
+ "defaults": {
+  "quality": "masterpiece, high score, great score, absurdres",
+  "negative": "lowres, worst quality, low quality, text, watermark, blood, gore, corpse, fedora, trench coat, detective, steel helmet, gun, rifle, star, red star, soviet, salute, raised arm, armband, medals, officer, parade, emblem, gift box, nazi, swastika, 1940s",
+  "width": 768,
+  "height": 1344,
+  "steps": 26,
+  "cfg": 5,
+  "candidates": 2,
+  "max_rounds": 1,
+  "pass": 0.0
+ },
+ "shots": [
+  {
+   "id": "t-meet4",
+   "prompt": "world war i, 1914, two soldiers shaking hands in snowy no man's land, british tommy in khaki uniform and khaki cap, german soldier in grey greatcoat and grey round cap, barbed wire, mist, frost, from side, full body, cinematic, realistic painting",
+   "require": []
+  },
+  {
+   "id": "t-group4",
+   "prompt": "world war i, christmas 1914, british and german soldiers standing together in snow, smiling, khaki uniforms, grey uniforms, knitted wool caps, soft caps, greatcoats, barbed wire, mist, posing for a photograph, cinematic, realistic painting",
+   "require": []
+  }
+ ]
+}

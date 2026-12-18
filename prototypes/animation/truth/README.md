@@ -93,3 +93,31 @@ synthesised: see `ASSETS` in [scripts/package.py](scripts/package.py).
   closed-eye edits failed, so she does not blink; mouths are small (S03 lip-sync correlation 0.31 is near the limit).
 - The archival photograph is a static print, so it is kept to 3.4 s and the quote plays over S08b.
 - `lipsync.narrate` (T-059) could not be used (see above).
+
+## v2 (after review, 2026-12-18)
+
+File `/home/user/anim/truth/1914-christmas-truce-v2.mp4`, sheet `/home/user/anim/truth/contact-sheet-v2.jpg`.
+Narration, captions, timing and labels unchanged; only S03, S06, S07, S08b, S09 and S10 re-rendered.
+
+- **S09 ball:** v1 was an oval American football. New plate `ball3` (jobs/truth-v2-ball.json, 3 candidates);
+  [scripts/ball_check.py](scripts/ball_check.py) fits an ellipse to the ball mask and rejects minor/major < 0.85:
+  v1 ball 0.44 (rejected), pick 0.97.
+- **Meeting shots:** v1 reused one plate (meet2, a fedora and long coat) four times. Round 1 (meetA, meetB) and
+  round 2 (meetC, meetD), 2 candidates each: most rejected (caps read Soviet, a raised-arm pose, handcuff-like cuffs,
+  a gift box, figures in furs and beanies, no button drawn). Used: `meet4g` (S06, S07: two framings; t-meet4 with
+  [scripts/field_grey.py](scripts/field_grey.py), left khaki, right field grey), `hands4` (S08b) and `crowd3` (S10, a
+  German in field grey and round cap in fog). Picks and reasons: `/home/user/anim/truth/gen/truth-v2-*/pick.json`.
+- **Lotus S03:** [scripts/retouch_lotus.py](scripts/retouch_lotus.py) brings the pale iris to the canon portrait's green
+  (Measured: hue about 128, saturation 0.27-0.42) and paints out a white glint under the fringe; nothing shows under
+  her hair. Identity gates (studio identity.py, upper frame): pass on the retouched pick (iris green 0.77), the rig
+  colour (0.77) and a rendered frame (0.75); v1 pick 0.0. [scripts/mouth_contrast.py](scripts/mouth_contrast.py)
+  deepens her open mouth shapes (lip-sync QC was borderline).
+- **Cover:** package.py writes the cut's text intervals as FACTORY_HOME/renders/<id>/render.json, so the thumbnail
+  picker skips frames with captions; cover at 5.37 s (S03), no caption.
+- **Results (Measured):** master -14.0 LUFS, -3.5 dBTP. visual_qc full file ok (static 0.138, longest hold 3.0 s,
+  bounce 0.017). S03 with mouth box ok (excess 0.106, corr 0.34, limit 0.10/0.30); S13 ok (0.59, 0.61). Packages
+  version 2: youtube_shorts, tiktok, instagram_reels "ready to publish".
+- **Model time v2:** ball 580 s; meeting rounds 3723 s (4 batches, 62 min); total about 72 min, peak RSS 13.2 GB.
+- **Still weak:** S06 and S07 share a plate; faces in the meeting plates are soft and young; no button is drawn
+  (only a cuff button, framed out); the ball is large and sits in snow, not mud; S03 lip sync passes by a small margin;
+  Lotus S13 (dawn) still fails the automatic iris gate (0.0), and it was not in this review's scope.

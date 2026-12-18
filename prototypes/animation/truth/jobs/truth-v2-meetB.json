@@ -1,0 +1,31 @@
+{
+ "model": {
+  "file": "models/animagine-xl-4.0-opt.safetensors",
+  "config": "cagliostrolab/animagine-xl-4.0",
+  "name": "Animagine XL 4.0 Opt",
+  "license": "CreativeML Open RAIL++-M"
+ },
+ "defaults": {
+  "quality": "masterpiece, high score, great score, absurdres",
+  "negative": "lowres, text, error, cropped, worst quality, low quality, low score, bad score, average score, signature, watermark, username, blurry, blood, gore, corpse, injury, modern, anime girl, 1girl, sun, fedora, hat, trench coat, detective, steel helmet, modern helmet, gun, rifle, weapon, tank, airplane, 1940s, face focus, deformed hands, extra hands",
+  "width": 768,
+  "height": 1344,
+  "steps": 26,
+  "cfg": 5,
+  "candidates": 2,
+  "max_rounds": 1,
+  "pass": 0.0
+ },
+ "shots": [
+  {
+   "id": "t-group3",
+   "prompt": "world war i, christmas 1914, group of soldiers standing together in a row, british soldiers in khaki, peaked caps, knitted caps, german soldiers in field grey, round caps, greatcoats, no man's land, snow, frost, posing, cinematic, realistic painting",
+   "require": []
+  },
+  {
+   "id": "t-crowd3",
+   "prompt": "wide shot, from distance, world war i, christmas 1914, many small soldiers mingling in no man's land between trenches, khaki and field grey uniforms, caps, greatcoats, barbed wire, frost, fog, winter, cinematic, realistic painting",
+   "require": []
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "model": {
+  "file": "models/animagine-xl-4.0-opt.safetensors",
+  "config": "cagliostrolab/animagine-xl-4.0",
+  "name": "Animagine XL 4.0 Opt",
+  "license": "CreativeML Open RAIL++-M"
+ },
+ "defaults": {
+  "quality": "masterpiece, high score, great score, absurdres",
+  "negative": "lowres, text, error, cropped, worst quality, low quality, low score, bad score, average score, signature, watermark, username, blurry, blood, gore, corpse, injury, modern, anime girl, 1girl, sun, fedora, hat, trench coat, detective, steel helmet, modern helmet, gun, rifle, weapon, tank, airplane, 1940s, face focus, deformed hands, extra hands",
+  "width": 768,
+  "height": 1344,
+  "steps": 26,
+  "cfg": 5,
+  "candidates": 2,
+  "max_rounds": 1,
+  "pass": 0.0
+ },
+ "shots": [
+  {
+   "id": "t-meet3",
+   "prompt": "world war i, christmas 1914, two soldiers shaking hands in no man's land, british soldier in khaki uniform and peaked cap, german soldier in field grey uniform and round cap, wool greatcoats, barbed wire, frost, snow, mist, cinematic, realistic painting",
+   "require": []
+  },
+  {
+   "id": "t-hands3",
+   "prompt": "close-up, two hands shaking hands, khaki wool sleeve, grey wool sleeve, brass button in palm, gift exchange, world war i, winter, frost, snow, shallow depth of field, cinematic, realistic painting",
+   "require": [],
+   "heads": 0
+  }
+ ]
+}

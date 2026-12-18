@@ -1,6 +1,6 @@
 """T-069 cut: timeline -> EDL, sound, concat of the rendered shots, burned-in text pass, mux.
 
-    python edit.py [--audio-only] [--no-audio]
+    python edit.py [--audio-only] [--no-audio] [--name 1914-christmas-truce-v2]
 
 Text burned in (Inter, SIL OFL 1.1):
 - word-timed captions of the narration (exact script v2 text, timed from whisper word times per chunk);
@@ -8,7 +8,8 @@ Text burned in (Inter, SIL OFL 1.1):
 - "Bruce Bairnsfather, Bullets & Billets (1916)" during each quote;
 - "Bruce Bairnsfather, St. Yvon, Christmas Day 1914 (archival)" under the archival photograph;
 - end card "Sources in description."
-Writes /home/user/anim/truth/1914-christmas-truce.premaster.mp4 (then run pipelines.render.master).
+Writes /home/user/anim/truth/<name>.premaster.mp4 (default name 1914-christmas-truce; then run pipelines.render.master).
+Only the shot clips in /home/user/anim/truth/shots/ are read: re-render a changed shot with trender.py first.
 """
 import json
 import re
@@ -187,7 +188,8 @@ def main():
     filt.append("".join(f"[v{k}]" for k in range(len(E["shots"]))) + f"concat=n={len(E['shots'])}:v=1:a=0[v]")
     dec = subprocess.Popen(["ffmpeg", "-loglevel", "error"] + inputs + ["-filter_complex", ";".join(filt), "-map", "[v]",
                                                                          "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
-    out = ROOT / "1914-christmas-truce.premaster.mp4"
+    name = sys.argv[sys.argv.index("--name") + 1] if "--name" in sys.argv else "1914-christmas-truce"
+    out = ROOT / f"{name}.premaster.mp4"
     enc_cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-"]
     if "--no-audio" not in sys.argv:
         enc_cmd += ["-i", str(audio), "-map", "0:v", "-map", "1:a", "-c:a", "aac", "-b:a", "320k", "-shortest"]

@@ -1,0 +1,27 @@
+{
+ "model": {
+  "file": "models/animagine-xl-4.0-opt.safetensors",
+  "config": "cagliostrolab/animagine-xl-4.0",
+  "name": "Animagine XL 4.0 Opt",
+  "license": "CreativeML Open RAIL++-M"
+ },
+ "defaults": {
+  "quality": "masterpiece, high score, great score, absurdres",
+  "negative": "lowres, text, error, cropped, worst quality, low quality, low score, bad score, average score, signature, watermark, username, blurry, blood, gore, corpse, injury, modern, anime girl, 1girl, sun, american football, rugby ball, oval, egg, blue, rope, glowing, person",
+  "width": 768,
+  "height": 1344,
+  "steps": 26,
+  "cfg": 5,
+  "candidates": 3,
+  "max_rounds": 1,
+  "pass": 0.0
+ },
+ "shots": [
+  {
+   "id": "t-ball3",
+   "prompt": "scenery, no humans, old brown leather soccer ball, perfectly round sphere, stitched leather panels, laced slit, lying on frosty frozen mud, snow, barbed wire, world war i no man's land, mist, winter morning, realistic painting",
+   "require": [],
+   "heads": 0
+  }
+ ]
+}

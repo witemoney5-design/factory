@@ -1,0 +1,33 @@
+{
+ "model": {
+  "file": "models/animagine-xl-4.0-opt.safetensors",
+  "config": "cagliostrolab/animagine-xl-4.0",
+  "name": "Animagine XL 4.0 Opt",
+  "license": "CreativeML Open RAIL++-M"
+ },
+ "defaults": {
+  "quality": "masterpiece, high score, great score, absurdres",
+  "negative": "lowres, worst quality, low quality, text, watermark, blood, gore, corpse, fedora, trench coat, detective, steel helmet, gun, rifle, star, red star, soviet, salute, raised arm, armband, medals, officer, parade, emblem, gift box, nazi, swastika, 1940s",
+  "width": 768,
+  "height": 1344,
+  "steps": 26,
+  "cfg": 5,
+  "candidates": 2,
+  "max_rounds": 1,
+  "pass": 0.0
+ },
+ "shots": [
+  {
+   "id": "t-hands4",
+   "prompt": "close-up, handshake between two soldiers, two hands only, khaki wool sleeve, grey wool sleeve, brass buttons on cuffs, frost, snow, barbed wire background, world war i, shallow depth of field, cinematic, realistic painting",
+   "require": [],
+   "heads": 0
+  },
+  {
+   "id": "t-button4",
+   "prompt": "close-up, one hand giving a small brass uniform button to another open hand, khaki wool sleeve, grey wool sleeve, frost, snow, world war i, shallow depth of field, cinematic, realistic painting",
+   "require": [],
+   "heads": 0
+  }
+ ]
+}

@@ -27,7 +27,7 @@ def main():
     vid, trp, rigp, outp = sys.argv[1:5]
     tr = json.loads(Path(trp).read_text()); rig = json.loads(Path(rigp).read_text())
     hcx, hcy = rig["pivots"]["head_center"]; hw, hh = rig["pivots"]["head_size"]
-    box = (int(hcx - hw * 0.42), int(hcy - hh * 0.25), int(hcx + hw * 0.42), int(hcy + hh * 0.5))
+    box = (int(hcx - hw * 0.4), int(hcy - hh * 0.1), int(hcx + hw * 0.4), int(hcy + hh * 0.62))
     tiles = []
     with tempfile.TemporaryDirectory() as td:
         for i, (t, lab) in enumerate(pick_times(tr)):

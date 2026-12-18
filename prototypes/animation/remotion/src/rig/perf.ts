@@ -154,7 +154,8 @@ export function evaluate(tr: Track, rig: Rig, fps: number) {
     close = clamp(close);
     eyes.push({ id: rig.eyes.half ?? null, w: clamp(close * 2.2) });
     eyes.push({ id: rig.eyes.closed ?? null, w: clamp((close - 0.5) * 2.5) });
-    const flicker = 0.55 * noise1(t * 5.3 + 1) + 0.3 * noise1(t * 11.7 + 7) + 0.15 * noise1(t * 23.1 + 3);
+    // flame flicker: slow-ish components only (a 23 Hz term read as frame noise on the face in the v2 review)
+    const flicker = 0.6 * noise1(t * 2.3 + 1) + 0.3 * noise1(t * 5.1 + 7) + 0.1 * noise1(t * 11 + 3);
     const glow = 0.5 + 0.5 * Math.sin(t * 2 * Math.PI * 0.25) * 0.6 + 0.2 * noise1(t * 3 + 5);
     out.push({
       t, mouth, jaw, eyes, gaze: interpGaze(tr, t), brow: browAt(tr, t), yaw: s0.yaw, pitch: s0.pitch, roll: s0.roll,

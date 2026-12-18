@@ -11,7 +11,7 @@ Stages (each resumable; heavy model work always runs under the lock, at most --b
             Real-ESRGAN anime, cut layers (plate, body, head), paint weight maps, write sprites + rig.json
 The rig player (Remotion, prototypes/animation/remotion) reads rig.json and a performance track.
 """
-import argparse, json, os, shutil, subprocess, sys, time
+import argparse, json, os, re, shutil, subprocess, sys, time
 from pathlib import Path
 import numpy as np
 import cv2
@@ -167,12 +167,23 @@ def teeth(img, hard):
 
 
 def eye_open_share(img, box):
-    """Visible eyeball (sclera, highlights, any iris colour from yellow to teal) in the eye box. Closed eye: near 0."""
+    """Visible iris of any colour from yellow to teal in the eye box. Closed eye: near 0."""
     x0, y0, x1, y1 = box[:4]
     a = np.asarray(img.convert("RGB").crop((x0, y0, x1, y1))).astype(np.uint8)
     c = cv2.cvtColor(a, cv2.COLOR_RGB2HSV_FULL).astype(np.float32)
     h, s, v = c[..., 0] * 360 / 256, c[..., 1] / 255, c[..., 2] / 255
-    return float((((v > 0.62) & (s < 0.2)) | ((h > 45) & (h < 185) & (s > 0.2) & (v > 0.15))).mean())
+    # sclera is not counted: in a dim scene it is no brighter than the skin (measured 2026-12-18)
+    return float(((h > 28) & (h < 185) & (s > 0.2) & (v > 0.15)).mean())  # yellow drift reads as hue 30-45 here
+
+
+def iris_hue(img, box):
+    """Mean hue (deg) of the coloured iris pixels in the eye box; None if too few."""
+    x0, y0, x1, y1 = box[:4]
+    a = np.asarray(img.convert("RGB").crop((x0, y0, x1, y1))).astype(np.uint8)
+    c = cv2.cvtColor(a, cv2.COLOR_RGB2HSV_FULL).astype(np.float32)
+    h, s, v = c[..., 0] * 360 / 256, c[..., 1] / 255, c[..., 2] / 255
+    m = (h > 40) & (h < 190) & (s > 0.25) & (v > 0.2)
+    return float(np.median(h[m])) if m.sum() > 15 else None
 
 
 def iris_share(img, box):
@@ -204,14 +215,28 @@ def choose(work, det):
         im = Image.open(r["file"]).convert("RGB")
         r = dict(r, key=key)
         if r["group"].startswith("mouth"): r["open"] = round(mouth_open(im, mhard), 4); r["teeth"] = round(teeth(im, mhard), 4)
-        if r["group"] == "eyes" and det["eyes"]: r["iris"] = round(iris_share(im, det["eyes"][0]), 4); r["eyeball"] = round(eye_open_share(im, det["eyes"][0]), 4)
+        if r["group"] == "eyes" and det["eyes"]: r["iris"] = round(iris_share(im, det["eyes"][0]), 4); r["eyeball"] = round(eye_open_share(im, det["eyes"][0]), 4); r["iris_hue"] = iris_hue(im, det["eyes"][0])
         rows.append(r)
     # closed and half-closed eyes hide the iris by design, so the iris-colour gate cannot apply to them;
     # every other gate (face CCIP against the canon close-up included) still must pass
-    closing = lambda r: r["job"] in ("eyes_half", "eyes_closed") and r.get("failed") and all(f.startswith("iris_colour") for f in r["failed"])
+    def closing(r):
+        """Closed and half-closed eyes hide the iris: the iris-colour and eye-colour-tag gates cannot apply. The face
+        gate is then judged against the base frame (studio/expressions.py rule, <= 0.04), every other gate must pass."""
+        if re.fullmatch(r"eyes(sk\d*)?_(half|closed)", r["job"]) is None or not r.get("failed"): return False
+        if not all(f.startswith(("iris_colour", "eyes:", "face:")) for f in r["failed"]): return False
+        if any(f.startswith("face:") for f in r["failed"]):
+            if r.get("face_vs_base") is None:
+                sys.path.insert(0, "/home/user/studio"); import identity
+                from imgutils.metrics import ccip_difference
+                r["face_vs_base"] = round(float(ccip_difference(identity.head_crop(r["file"]), identity.head_crop(str(work / "base.png")))), 3)
+            return r["face_vs_base"] <= 0.04
+        return True
     for r in rows:
         if closing(r): r["pass_note"] = "iris gate not applicable to a closing eye"
-    ok = [r for r in rows if r.get("pass") is not False or closing(r)]
+    rev = json.loads((work / "review.json").read_text()) if (work / "review.json").exists() else {}
+    for r in rows:
+        if r["key"] in rev.get("reject", {}): r["rejected_by_review"] = rev["reject"][r["key"]]
+    ok = [r for r in rows if (r.get("pass") is not False or closing(r)) and not r.get("rejected_by_review")]
     # mouth: target openness ordering (Assumption): A ~ rest < G < B < F < H < E < C < D
     target = {"A": 0.0, "G": 0.15, "B": 0.25, "F": 0.3, "H": 0.5, "E": 0.55, "C": 0.6, "D": 1.0}
     for v in target:
@@ -225,12 +250,13 @@ def choose(work, det):
         c = [r for r in ok if r["job"] == k.replace("rest_", "restsk_")] or [r for r in ok if r["job"] == k]
         if c: pick[k] = min(c, key=lambda r: r["open"])
     for k in ("eyes_half", "eyes_closed", "eyes_knowing", "eyes_ominous"):
-        c = [r for r in ok if r["job"] in (k, k.replace("eyes_", "eyessk_"))]
+        c = [r for r in ok if re.fullmatch(r"eyessk\d*_" + k.split("_")[1], r["job"])] or [r for r in ok if r["job"] == k]
         if k == "eyes_closed" and det["eyes"]:  # a "closed" eye must actually hide the eyeball (measured)
             b_eye = eye_open_share(base, det["eyes"][0])
             c = [r for r in c if r.get("eyeball", 1) < 0.25 * b_eye]
         if not c: continue
         pick[k] = min(c, key=lambda r: r.get("iris", 0)) if k == "eyes_closed" else c[0]
+    if "eyes_knowing" not in pick and "eyes_half" in pick: pick["eyes_knowing"] = pick["eyes_half"]
     if "eyes_closed" not in pick and det["eyes"]:
         r = procedural_closed_eye(work, base, det); jobs[r["job"]] = r["jobdef"]; pick["eyes_closed"] = r; rows.append({k: v for k, v in r.items() if k != "jobdef"})
     rep = {"base_open": round(base_open, 4), "base_iris": base_iris, "candidates": rows, "picked": {k: v["key"] for k, v in pick.items()}}
@@ -238,7 +264,7 @@ def choose(work, det):
     return pick, jobs
 
 
-def procedural_closed_eye(work, base, det):
+def procedural_closed_eye(work, base, det, frac=1.0, name="eyes_closed_proc"):
     """Anime closed eye drawn from the base: the eye opening is filled with the skin tone measured under the eye and
     a lash arc is drawn across it. Used when no inpainted candidate really closes the eye (2026-12-18: the
     inpainted "closed" candidate kept an open, yellow iris)."""
@@ -254,20 +280,29 @@ def procedural_closed_eye(work, base, det):
     skin = np.median(below, 0)
     yy = np.mgrid[0:H, 0:W][0].astype(np.float32)
     shade = 1 - 0.12 * np.clip((cy + eh * 0.2 - yy) / eh, 0, 1)  # lid shadow towards the top
-    out = a.copy(); out[opening] = (skin[None, :] * shade[opening][:, None])
-    im = Image.fromarray(np.clip(out, 0, 255).astype(np.uint8)); d = ImageDraw.Draw(im)
-    ys, xs = np.nonzero(opening); lx0, lx1 = xs.min() + 2, xs.max() - 2; ly = cy + eh * 0.12
-    pts = [(x, ly + eh * 0.16 * (1 - ((x - (lx0 + lx1) / 2) / ((lx1 - lx0) / 2)) ** 2)) for x in np.linspace(lx0, lx1, 24)]
-    d.line(pts, fill=(48, 28, 34), width=3, joint="curve")
-    d.line([pts[-1], (pts[-1][0] + ew * 0.08, pts[-1][1] - eh * 0.1)], fill=(48, 28, 34), width=2)  # outer lash flick
+    ys, xs = np.nonzero(opening)
+    if frac >= 1:
+        out = a.copy(); out[opening] = (skin[None, :] * shade[opening][:, None])
+        im = Image.fromarray(np.clip(out, 0, 255).astype(np.uint8)); d = ImageDraw.Draw(im)
+        lx0, lx1 = xs.min() + 2, xs.max() - 2; ly = cy + eh * 0.12
+        pts = [(x, ly + eh * 0.16 * (1 - ((x - (lx0 + lx1) / 2) / ((lx1 - lx0) / 2)) ** 2)) for x in np.linspace(lx0, lx1, 24)]
+        d.line(pts, fill=(48, 28, 34), width=3, joint="curve")
+        d.line([pts[-1], (pts[-1][0] + ew * 0.08, pts[-1][1] - eh * 0.1)], fill=(48, 28, 34), width=2)  # outer lash flick
+    else:  # upper lid lowered to `frac` of the opening: skin above the cut, a thick lash line on it
+        cut = ys.min() + frac * (ys.max() - ys.min()); lid = opening & (yy < cut)
+        out = a.copy(); out[lid] = skin[None, :] * shade[lid][:, None]
+        im = Image.fromarray(np.clip(out, 0, 255).astype(np.uint8)); d = ImageDraw.Draw(im)
+        row = np.nonzero(opening[int(cut)])[0]
+        if len(row): d.line([(row.min() - 2, cut + 1), ((row.min() + row.max()) / 2, cut - 1), (row.max() + 3, cut - 3)], fill=(40, 24, 30), width=4, joint="curve")
+        opening = cv2.dilate(lid.astype(np.uint8), np.ones((7, 7), np.uint8)).astype(bool)
     hard = cv2.dilate(opening.astype(np.uint8), np.ones((5, 5), np.uint8)).astype(bool)
     soft = soft_from_hard(hard, feather=1.5, erode=1)
     res = np.asarray(im).astype(np.float32); sw = soft.astype(np.float32)[..., None] / 255
     full = np.clip(a * (1 - sw) + res * sw + 0.5, 0, 255).astype(np.uint8)
-    f = work / "variants" / "eyes_closed_proc.png"; Image.fromarray(full).save(f)
-    save_mask(hard.astype(np.uint8) * 255, work / "masks" / "job-eyeproc.png"); save_mask(soft, work / "masks" / "job-eyeproc-soft.png")
-    jd = {"name": "eyes_closed_proc", "group": "eyes", "mask": str(work / "masks" / "job-eyeproc.png"), "soft": str(work / "masks" / "job-eyeproc-soft.png")}
-    return {"job": "eyes_closed_proc", "group": "eyes", "key": "eyes_closed_proc", "file": str(f), "pass": None, "procedural": True,
+    f = work / "variants" / f"{name}.png"; Image.fromarray(full).save(f)
+    save_mask(hard.astype(np.uint8) * 255, work / "masks" / f"job-{name}.png"); save_mask(soft, work / "masks" / f"job-{name}-soft.png")
+    jd = {"name": name, "group": "eyes", "mask": str(work / "masks" / f"job-{name}.png"), "soft": str(work / "masks" / f"job-{name}-soft.png")}
+    return {"job": name, "group": "eyes", "key": name, "file": str(f), "pass": None, "procedural": True,
             "iris": round(iris_share(Image.fromarray(full), det["eyes"][0]), 4), "jobdef": jd}
 
 
@@ -331,11 +366,29 @@ def assemble(work, out, sheet=True):
     support = (yy >= top[None, :]) & (cv2.dilate(char.astype(np.uint8), np.ones((15, 15), np.uint8)) > 0)
     support |= body_only
     # under the chin: the neck/collar continues up to the chin line
-    neck_zone = (np.abs(xx - fcx) < fw * 0.35) & (yy > fy1 - fh * 0.12) & (yy < fy1 + fh * 0.6) & headb
+    neck_zone = (np.abs(xx - fcx) < fw * 0.38) & (yy > fy1 - fh * 0.4) & (yy < fy1 + fh * 0.6) & headb
     support |= neck_zone
     fill_region = support & headb
     img8 = (A * 255).astype(np.uint8)
     body_rgb = cv2.inpaint(img8, cv2.dilate(fill_region.astype(np.uint8), np.ones((5, 5), np.uint8)), 9, cv2.INPAINT_TELEA)
+    # under the chin the neck continues upward: extend each column's top body pixel (neck shadow) instead of a
+    # Telea smear, which copied the jawline and showed as a torn double edge when the head turned (v1 review)
+    xs_n = np.nonzero(np.abs(np.arange(RW) - fcx) < fw * 0.4)[0]
+    tops, srcs = [], []
+    for x in xs_n:
+        col = np.nonzero(body_only[int(fcy):, x])[0]
+        y0_ = int(fcy) + col[0] if len(col) else -1
+        tops.append(y0_); srcs.append(img8[min(RH - 1, y0_ + 4), x] if y0_ >= 0 else np.zeros(3, np.uint8))
+    srcs = np.array(srcs, np.float32)
+    # median across neighbouring columns so one bright collar pixel does not become a streak
+    srcs = np.stack([np.median(srcs[max(0, i - 12):i + 13], 0) for i in range(len(srcs))])
+    for x, y0_, src in zip(xs_n, tops, srcs):
+        if y0_ < 0: continue
+        m = fill_region[:y0_, x]
+        body_rgb[:y0_, x][m] = src.astype(np.uint8)
+    nz = np.zeros((RH, RW), bool); nz[:, xs_n] = True; nz &= fill_region
+    sm = cv2.GaussianBlur(body_rgb, (0, 0), 12)  # a soft shadowed neck: vertical streaks showed at head turns (v2 review)
+    body_rgb = np.where(nz[..., None], sm, body_rgb)
     body_a = np.where(fill_region, 1.0, np.where(body_only, matte, 0))
     body_a = np.maximum(body_a, blur(support & char, 1.0) * (support & char))
     # plate: the room without Lotus (Telea fill at half resolution; only slivers at her silhouette are ever seen)
@@ -438,6 +491,18 @@ def assemble(work, out, sheet=True):
         off = np.median((bfull - vfull)[ring], axis=0) if ring.sum() > 30 else np.zeros(3)
         vfull = np.clip(vfull + off[None, None, :] * (soft[..., None] > 0), 0, 255)
         sprites_off = [round(float(o), 1) for o in off]
+        hue_fix = 0.0
+        if r["group"] == "eyes" and det["eyes"] and not r.get("procedural"):
+            # inpainting drifts the iris toward yellow (median hue 63-87 deg against 163 on the base, measured
+            # 2026-12-18): rotate the iris hue back to the base inside the mask
+            bh_ = iris_hue(base, det["eyes"][0]); vh_ = iris_hue(Image.fromarray(vfull.astype(np.uint8)), det["eyes"][0])
+            if bh_ is not None and vh_ is not None and abs(bh_ - vh_) > 8:
+                hue_fix = bh_ - vh_
+                hsv_ = cv2.cvtColor(vfull.astype(np.uint8), cv2.COLOR_RGB2HSV_FULL).astype(np.float32)
+                hh_ = hsv_[..., 0] * 360 / 256
+                irisy = (hh_ > 35) & (hh_ < 190) & (hsv_[..., 1] > 50) & (soft > 0)
+                hsv_[..., 0] = np.where(irisy, ((hh_ + hue_fix) % 360) * 256 / 360, hsv_[..., 0])
+                vfull = cv2.cvtColor(np.clip(hsv_, 0, 255).astype(np.uint8), cv2.COLOR_HSV2RGB_FULL).astype(np.float32)
         var = Image.fromarray(vfull.astype(np.uint8)).crop((bx0, by0, bx1, by1))
         u = up4(var)
         # place the crop in rig space: rig = base*s - ox
@@ -451,7 +516,7 @@ def assemble(work, out, sheet=True):
         ix0, iy0 = int(round(rx0)), int(round(ry0))
         spr = np.dstack([u, a]); fn = f"sprites/{name}.png"
         Image.fromarray((np.clip(spr, 0, 1) * 255 + 0.5).astype(np.uint8), "RGBA").save(out / fn)
-        sprites[name] = {"file": fn, "rect": [ix0, iy0, w_, h_], "candidate": r["key"], "identity_pass": r.get("pass"), "face_vs_base": r.get("face_vs_base"), "face": r.get("face"), "tone_offset": sprites_off}
+        sprites[name] = {"file": fn, "rect": [ix0, iy0, w_, h_], "candidate": r["key"], "identity_pass": r.get("pass"), "face_vs_base": r.get("face_vs_base"), "face": r.get("face"), "tone_offset": sprites_off, "iris_hue_fix": round(hue_fix, 1)}
         if name.startswith("mouth_"): mouth[name[6:]] = name
         elif name.startswith("rest_"): rest[name[5:]] = name
         elif name.startswith("eyes_"): eyes[name[5:]] = name
@@ -474,10 +539,10 @@ def assemble(work, out, sheet=True):
         "pivots": {"neck": neck, "head_center": [(hx0 + hx1) / 2, (hy0 + hy1) / 2], "head_size": [hw, hh],
                    "lantern": list(P(*lp)) if lp else None, "eye": eye_rect},
         "sclera": sclera,
-        "params": {"depth_px": round(fw * 0.42, 1), "head_h": round(hh, 1), "breath_px": round(fh * 0.035, 1), "jaw_px": round(fh * 0.03, 1),
+        "params": {"depth_px": round(fw * 0.42, 1), "head_h": round(hh, 1), "breath_px": round(fh * 0.05, 1), "jaw_px": round(fh * 0.03, 1),
                    "brow_px": round(fh * 0.035, 1), "gaze_px": round((eye_rect[2] if eye_rect else fw * 0.25) * 0.14, 1), "lantern_px": round(fh * 0.08, 1),
-                   "hair_idle_px": round(fh * 0.006, 2), "coat_idle_px": round(fh * 0.003, 2), "hair_k": 70, "hair_damp": 5, "coat_k": 40, "coat_damp": 6,
-                   "viseme_xfade_frames": 2, "rain": 0.55, "flicker": 1.0, "glow": 1.0, "dust": 1, "dust_n": 90},
+                   "hair_idle_px": round(fh * 0.012, 2), "coat_idle_px": round(fh * 0.003, 2), "hair_k": 70, "hair_damp": 5, "coat_k": 40, "coat_damp": 6,
+                   "viseme_xfade_frames": 2, "rain": 0.55, "flicker": 0.7, "glow": 1.0, "dust": 1, "dust_n": 90},
     }
     (out / "rig.json").write_text(json.dumps(rig, indent=1))
     if sheet: variant_sheet(out, rig)

@@ -62,7 +62,9 @@ def run_job(pipe, base, job, seed, res=1024):
     import torch
     x0, y0, side = job["crop"]
     src = base
-    if job.get("sketch"):
+    if job.get("init"):  # a drawn guide (e.g. a procedural closed eye) that the model renders in style
+        base = Image.open(job["init"]).convert("RGB")
+    elif job.get("sketch"):
         sk = job["sketch"]; base = sketch_mouth(base, sk["cx"], sk["cy"], sk["hw"], sk["kind"])
     hard = Image.open(job["mask"]).convert("L")          # region the model may repaint (base res)
     soft = Image.open(job["soft"]).convert("L")          # feathered paste-back weight, zero outside `hard`

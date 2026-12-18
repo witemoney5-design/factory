@@ -1,0 +1,17 @@
+{
+ "about": "T-064 dialogue, taken verbatim from prototypes/storyteller/stories/lotus-city-01.json (T-063). Numbers are spelled out for the TTS only. Voices are the locked ones from universe/data/characters.json.",
+ "lines": [
+  {"id": "l01-hook", "who": "lotus", "vo": true, "text": "Morrow has been dark for three hundred years. Nobody here remembers why.", "speed": 0.95},
+  {"id": "l02-lamps", "who": "lotus", "vo": true, "text": "A lamp on every wall. A lamp on every chain. Somebody here is very afraid of the dark.", "speed": 0.97},
+  {"id": "o03-ladder", "who": "oriel", "text": "Mind the ladder. I'm Oriel. I keep these lamps lit.", "voice": "am_michael", "speed": 1.0},
+  {"id": "l04-allnight", "who": "lotus", "offscreen": true, "text": "All night?", "speed": 0.95},
+  {"id": "o05-onlynight", "who": "oriel", "text": "There's only night.", "voice": "am_michael", "speed": 1.0},
+  {"id": "l06-morning", "who": "lotus", "offscreen": true, "text": "And in the morning?", "speed": 0.93},
+  {"id": "o07-thewhat", "who": "oriel", "text": "The what?", "voice": "am_michael", "speed": 0.95},
+  {"id": "l08-painting", "who": "lotus", "vo": true, "text": "Under a dust sheet, he showed me the oldest painting in the city.", "speed": 0.95},
+  {"id": "o09-bright", "who": "oriel", "text": "What's that bright thing, up in the sky?", "voice": "am_michael", "speed": 0.88},
+  {"id": "l10-sun", "who": "lotus", "text": "That's the sun. What happened to yours?", "speed": 0.86},
+  {"id": "v11-buried", "who": "voice", "vo": true, "text": "We buried it.", "voice": "bm_george", "speed": 0.8},
+  {"id": "l12-warm", "who": "lotus", "vo": true, "text": "The stones under my feet were warm. Somewhere under Morrow, something was still rising.", "speed": 0.88}
+ ]
+}

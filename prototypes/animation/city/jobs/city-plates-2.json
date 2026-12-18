@@ -1,0 +1,82 @@
+{
+ "model": {
+  "file": "models/animagine-xl-4.0-opt.safetensors",
+  "config": "cagliostrolab/animagine-xl-4.0",
+  "name": "Animagine XL 4.0 Opt",
+  "license": "CreativeML Open RAIL++-M"
+ },
+ "defaults": {
+  "quality": "masterpiece, high score, great score, absurdres",
+  "negative": "lowres, text, error, cropped, worst quality, low quality, low score, bad score, average score, signature, watermark, username, blurry, 1girl, 1boy, people, sun, daylight, blue sky, moon, stars",
+  "width": 768,
+  "height": 1344,
+  "steps": 26,
+  "cfg": 5,
+  "candidates": 1,
+  "max_rounds": 1,
+  "pass": 0.5
+ },
+ "shots": [
+  {
+   "id": "p-door",
+   "prompt": "scenery, no humans, night, old wooden door in a massive stone city wall, arched doorway, iron studs, cobblestone ground, street lamp beside the door, dark, fog, pitch black sky, cinematic lighting, dark fantasy",
+   "require": [
+    "scenery",
+    "no humans",
+    "door"
+   ],
+   "heads": 0
+  },
+  {
+   "id": "p-skyline",
+   "prompt": "scenery, no humans, from above, aerial view, vast old city at night, pitch black sky, thousands of tiny warm street lamps, lit windows, tall lamp towers, rooftops, chimneys, narrow winding streets, fog, dark fantasy, cinematic",
+   "require": [
+    "scenery",
+    "no humans",
+    "city",
+    "night"
+   ],
+   "heads": 0
+  },
+  {
+   "id": "p-gallery",
+   "prompt": "scenery, no humans, indoors, long old gallery hall, paintings in gilded frames on the walls, white dust sheets draped over picture frames, huge framed painting on the far wall, oil lamp, warm lamplight, dust, wooden floor, dark, night, cinematic lighting",
+   "require": [
+    "scenery",
+    "no humans",
+    "indoors",
+    "painting (object)"
+   ],
+   "heads": 0
+  },
+  {
+   "id": "p-painting",
+   "prompt": "traditional media, oil painting, sunrise over a city of tall towers, golden sun rising above gothic towers and rooftops, sun rays, orange and gold morning sky, clouds, old cracked paint, craquelure, faded, weathered, no humans, scenery",
+   "negative": "lowres, text, error, worst quality, low quality, low score, bad score, average score, signature, watermark, username, blurry, 1girl, 1boy, people, frame, wall",
+   "require": [
+    "no humans",
+    "sun"
+   ],
+   "heads": 0
+  },
+  {
+   "id": "p-cobbles",
+   "prompt": "scenery, no humans, close-up, cobblestone street at night, ground level view, wet cobblestones, cracks between stones, dark, faint warm light from the side, depth of field, texture, dark fantasy",
+   "require": [
+    "scenery",
+    "no humans"
+   ],
+   "heads": 0
+  },
+  {
+   "id": "p-chain",
+   "prompt": "scenery, no humans, night, narrow alley, strings of small hanging lamps across the alley, chains, many small warm lamps overhead, black cat sleeping curled at the base of a lamp post, cobblestones, dark, fog, cinematic lighting",
+   "require": [
+    "scenery",
+    "no humans",
+    "alley"
+   ],
+   "heads": 0
+  }
+ ]
+}

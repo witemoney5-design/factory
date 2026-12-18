@@ -1,0 +1,71 @@
+{
+ "model": {
+  "file": "models/animagine-xl-4.0-opt.safetensors",
+  "config": "cagliostrolab/animagine-xl-4.0",
+  "name": "Animagine XL 4.0 Opt",
+  "license": "CreativeML Open RAIL++-M"
+ },
+ "defaults": {
+  "quality": "masterpiece, high score, great score, absurdres",
+  "negative": "black hair, green eyes, hair over one eye, white coat, lantern, 1girl, multiple boys, child, chibi, worst quality, low quality, bad anatomy, bad hands, watermark, text",
+  "width": 768,
+  "height": 1344,
+  "steps": 26,
+  "cfg": 5,
+  "candidates": 1,
+  "max_rounds": 1,
+  "pass": 0.55
+ },
+ "shots": [
+  {
+   "id": "o-sheet",
+   "width": 1216,
+   "height": 832,
+   "heads": 3,
+   "prompt": "reference sheet, multiple views, from front, from side, from behind, 1boy, solo, original, young man, short messy brown hair, pale skin, soot smudge on cheek, grey eyes, patched dark blue wool coat, fingerless gloves, brass hook on belt, dark trousers, boots, full body, simple background, white background",
+   "require": [
+    "reference sheet",
+    "1boy",
+    "brown hair"
+   ]
+  },
+  {
+   "id": "o-ladder",
+   "candidates": 2,
+   "prompt": "1boy, solo, original, young man, short messy brown hair, pale skin, soot smudge on cheek, grey eyes, patched dark blue wool coat, fingerless gloves, brass hook on belt, standing on wooden ladder, leaning on lamp post, street lamp, trimming lamp wick, looking down, friendly grin, cowboy shot, night, cobblestone street, warm lamplight, dark",
+   "require": [
+    "1boy",
+    "brown hair",
+    "ladder"
+   ],
+   "must": [
+    "1boy"
+   ]
+  },
+  {
+   "id": "o-upper-street",
+   "prompt": "1boy, solo, original, young man, short messy brown hair, pale skin, soot smudge on cheek, grey eyes, patched dark blue wool coat, fingerless gloves, upper body, head tilt, confused, looking at viewer, closed mouth, night, street lamp behind, warm lamplight, dark street, bokeh",
+   "require": [
+    "1boy",
+    "brown hair",
+    "upper body"
+   ],
+   "must": [
+    "1boy"
+   ]
+  },
+  {
+   "id": "o-upper-gallery",
+   "candidates": 2,
+   "prompt": "1boy, solo, original, young man, short messy brown hair, pale skin, soot smudge on cheek, grey eyes, patched dark blue wool coat, fingerless gloves, upper body, looking up, awe, parted lips, warm golden light on face, dark room, night, dust, cinematic lighting",
+   "require": [
+    "1boy",
+    "brown hair",
+    "upper body"
+   ],
+   "must": [
+    "1boy"
+   ]
+  }
+ ]
+}

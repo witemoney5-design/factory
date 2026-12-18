@@ -1,0 +1,81 @@
+{
+ "model": {
+  "file": "models/animagine-xl-4.0-opt.safetensors",
+  "config": "cagliostrolab/animagine-xl-4.0",
+  "name": "Animagine XL 4.0 Opt",
+  "license": "CreativeML Open RAIL++-M"
+ },
+ "canon": "/home/user/factory/prototypes/storyteller/canon/lotus.json",
+ "defaults": {
+  "quality": "masterpiece, high score, great score, absurdres",
+  "negative": "1boy, multiple girls, child, chibi, long hair, very long hair, short hair, hood, hood up, hat, dress, skirt, hair ornament, red coat, black coat, blonde hair, brown hair, white hair, red eyes, blue eyes, both eyes visible, worst quality, low quality, bad anatomy, bad hands, watermark, text",
+  "width": 768,
+  "height": 1344,
+  "steps": 26,
+  "cfg": 5,
+  "candidates": 2,
+  "max_rounds": 1,
+  "pass": 0.6
+ },
+ "shots": [
+  {
+   "id": "l-walk",
+   "ip_reference": "characters/lotus/reference.png",
+   "ip_scale": 0.55,
+   "reference": "characters/lotus/reference.png",
+   "prompt": "1girl, solo, original, adult, black hair, medium hair, long sidelocks, hair over one eye, green streaked hair, green eyes, long ivory greatcoat, short shoulder cape, green trim, black high collar, black gloves, holding lantern, glowing lantern, walking, cowboy shot, three-quarter view, night, cobblestone street, street lamp, warm lamplight, fog, dark",
+   "require": [
+    "1girl",
+    "black hair",
+    "lantern",
+    "coat"
+   ],
+   "must": [
+    "1girl"
+   ],
+   "identity": {
+    "frame": "cowboy",
+    "lantern": true
+   }
+  },
+  {
+   "id": "l-close",
+   "ip_reference": "characters/lotus/portrait.png",
+   "ip_scale": 0.6,
+   "reference": "characters/lotus/portrait.png",
+   "prompt": "1girl, solo, original, adult, black hair, medium hair, long sidelocks, hair over one eye, green streaked hair, green eyes, ivory greatcoat with short shoulder cape, green trim, black high collar, upper body, looking to the side, looking up, closed mouth, golden light on face, dark room, night, cinematic lighting",
+   "require": [
+    "1girl",
+    "black hair",
+    "green eyes",
+    "upper body"
+   ],
+   "must": [
+    "1girl"
+   ],
+   "identity": {
+    "frame": "upper",
+    "lantern": false
+   }
+  },
+  {
+   "id": "l-raise",
+   "ip_reference": "characters/lotus/reference.png",
+   "ip_scale": 0.55,
+   "reference": "characters/lotus/reference.png",
+   "prompt": "1girl, solo, original, adult, black hair, medium hair, long sidelocks, hair over one eye, green streaked hair, green eyes, long ivory greatcoat, short shoulder cape, green trim, black high collar, black gloves, holding lantern up, glowing lantern, green light, cowboy shot, looking up, worried, darkness, dark room, night",
+   "require": [
+    "1girl",
+    "black hair",
+    "lantern"
+   ],
+   "must": [
+    "1girl"
+   ],
+   "identity": {
+    "frame": "cowboy",
+    "lantern": true
+   }
+  }
+ ]
+}

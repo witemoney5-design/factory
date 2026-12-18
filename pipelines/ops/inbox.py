@@ -157,7 +157,8 @@ def items() -> dict:
         it["requests"] = reqs.get(iid, [])
         it["stats"] = {p: stats.get((iid, p), []) for p in PLATFORMS}
         it["new"] = not (seen.get(iid) or {}).get("opened")
-        it["ready"] = bool(it["packages"])
+        # ready only when every platform package passed inspection and text checks (T-054 writes checks.ok)
+        it["ready"] = bool(it["packages"]) and all((pk.get("checks") or {}).get("ok", True) for pk in it["packages"].values())
         it["published_all"] = bool(it["packages"]) and all(p in it["publications"] for p in it["packages"])
         out.append(it)
     # ready and unpublished first, then not packaged yet, then published everywhere; newest first in each group

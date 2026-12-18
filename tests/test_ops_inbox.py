@@ -176,6 +176,20 @@ class InboxUnitTest(OpsCase):
         self.assertEqual(r["target_days"]["value"], 7)
 
 
+    def test_package_that_failed_checks_is_not_ready(self):
+        video, _ = _media(common.HOME)
+        con = init_db()
+        make_package_table(con, [
+            {"item_id": "good", "platform": "tiktok", "video_path": str(video), "checks": {"ok": True}},
+            {"item_id": "loud", "platform": "tiktok", "video_path": str(video), "checks": {"ok": False}},
+        ])
+        con.close()
+        data = inbox.items()
+        ready = {i["item_id"]: i["ready"] for i in data["items"]}
+        self.assertEqual(ready, {"good": True, "loud": False})
+        self.assertEqual(inbox.reserve(data)["ready_items"]["value"], 1)
+
+
 class NotifyTest(OpsCase):
     def test_channels_off_by_default_and_third_party_needs_approval(self):
         from pipelines.ops import notify

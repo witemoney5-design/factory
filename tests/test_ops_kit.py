@@ -97,5 +97,5 @@ def make_package_table(con, rows: list[dict]):
             r["item_id"], r.get("version", 1), r["platform"], r.get("video_path"), r.get("thumbnail_path"),
             r.get("title", "A title"), json.dumps(r.get("title_alternatives", ["Alt one"])), r.get("description", "Desc"),
             json.dumps(r.get("hashtags", ["#a"])), r.get("pinned_comment", "Pin"), r.get("recommended_time", "18:00"),
-            r.get("recommendation_basis", "Assumption: test"), json.dumps(r.get("metadata", {})), json.dumps({}),
+            r.get("recommendation_basis", "Assumption: test"), json.dumps(r.get("metadata", {})), json.dumps(r.get("checks", {})),
             common.now()))

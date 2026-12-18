@@ -58,7 +58,18 @@ THA3 network only (512 px), median of 21 poses, 4 threads (`tha3_bench.py`):
 | standard_half | 0.377 | 0.545 | **output is NaN on CPU**: unusable |
 | separable_half | 1.069 | 0.919 | **NaN on CPU**: unusable |
 
-FULL_RENDER_TABLE
+Full Prototype A render (`render.py`, standard_float, 464 frames, `work/frames_full/times.jsonl`):
+
+| Measure | Value |
+| --- | --- |
+| THA3 + 4× flow transfer + drawn mouth, median | **1.01 s/frame** |
+| Composite (plate, lantern light, flicker) + RGBA layer PNG, median | 0.57 s/frame |
+| Total, median | **1.62 s/frame**, about 49 s of compute per second of video |
+| Whole clip | 932 s of compute for 15.45 s. It was split into lock holds under 15 min, because the rig agent shares `heavy.lock` |
+| Peak RSS | **1.66 GB** (render). The benchmark, with two variants loaded, peaked at 2.74 GB |
+| Model size on disk | standard_float 518 MB, separable_float 56 MB (the whole zip is 835 MB, all four variants) |
+
+**Oracle 2-OCPU Arm VM (Assumption, not measured):** 2 Ampere cores instead of 4 vCPU (×2), with an unmeasured per-core penalty for PyTorch conv on Arm of ×1.0–1.5. That gives about 3.2–4.9 s/frame, or **25–38 min for a 15 s clip**. Using separable_float (0.62 vs 0.92 s for the network part) would save about a third of the network time. RAM (1.7 GB) is not a constraint. Measure on the VM before relying on this.
 
 Output resolution and the need to upscale: the network works at 512 px with Lotus's head about 128 px high. Flow transfer brings the warped art back to the portrait's native resolution (head about 590 px high), and the composite scales that by 1.3 to fill 1080 px across: a mild upscale with Lanczos, no super-resolution model needed. Pixels the network paints itself are 4× upsampled from 512 and stay soft: the closed eyelid, and the sclera when the iris moves far.
 
@@ -73,7 +84,19 @@ Output resolution and the need to upscale: the network works at 512 px with Lotu
 - **No whole-image motion:** the frame and background never move; only her head, eye, mouth and chest deform. Lantern flicker is a light modulation only.
 - **Not covered:** the lantern gestures, hair sway as physics (hair moves only with the head warp), and coat motion beyond breathing.
 
-IDENTITY_SECTION
+## 5. Identity (Measured, studio gates, `identity_eval.py` → `identity.json`)
+
+43 frames: every 15th frame, plus the frames of maximum yaw, pitch and roll, the widest mouth, every blink and the largest look-away. Framing is "upper": the CCIP head reference is `portrait.png`, limit 0.045.
+
+| Check | Result |
+| --- | --- |
+| CCIP head distance vs portrait.png | min 0.006, median 0.006, **max 0.026** (limit 0.045). The portrait against itself scores 0.0 |
+| Overall CCIP | 0.058–0.087 (limit 0.178) |
+| iris_green (visible eye) | **min 0.854** (limit 0.20). Not measurable on 8 frames: the 7 closed-eye blink frames plus one more where the detector found no eye |
+| Hidden eye | **never appeared**: at most 1 eye detection (score ≥ 0.35) in every frame, and I saw none in the frames I reviewed |
+| All gates | 36/43 pass. The 7 failures are exactly the mid-blink frames ("green eyes" tag 0.00 because the eye is closed), which is expected; every open-eye frame passes every gate |
+
+Contact sheet reviewed: `/home/user/anim/neural/contact-sheet.png`. Each tile shows the full frame and a face close-up for the extremes, the blinks, the look-away and E/F/G mouths, plus every 45th frame.
 
 ## 6. Scene integration (the rig agent's job): what it would need
 
@@ -84,7 +107,23 @@ IDENTITY_SECTION
 
 ## 7. Verdict
 
-VERDICT
+What the owner asked for, and what this delivers:
+
+| Asked | Delivered by THA3 here |
+| --- | --- |
+| Real speech (lip sync) | **Yes, but drawn, not neural.** THA3's mouth does not work on Lotus's art. Drawn viseme shapes, carried by THA3's warp, sync with the track. They read clearly but are bolder than her line art |
+| Blinking | Yes (neural); the closed lid is a little soft |
+| Brows | **No.** Her brows are hidden by her bangs, and THA3 paints ghost brows on the hair. The brow channel is shown through the eyelids instead |
+| Gaze | Yes, for small moves; large moves leave a soft sclera patch |
+| Head yaw, pitch and roll | Yes, and clean within the track's ±5°. Artefacts (hair ghosting, neck smear) appear only near ±15° |
+| Breathing | Yes (chest and shoulders) |
+| No whole-image bouncing | Yes. Only head, eye, mouth and chest deform; the flicker is light only |
+| Lantern gestures, hair physics | **No** (THA3 has no arms; hair moves only with the head) |
+
+- **Close-ups: usable, with caveats.** Identity holds (head CCIP ≤ 0.026, hidden eye never appears), and the face motion is the most natural thing the CPU can do here. The quality ceiling: a mouth that is a drawn overlay rather than part of the art, soft network-painted lids, no brows and no gestures. For a talking close-up of about 15 s it is watchable. Whether it beats the layered rig depends on the rig's mouth and its hair and coat motion; compare side by side.
+- **In-scene shots: limited.** It works only as a chest-up layer (the RGBA layer is provided). She cannot gesture, walk or change body pose. The relighting is a flat multiply plus green spill, and wider framings make her face tiny, which leaves less benefit from the neural part.
+- **Speed: fine for production on this box** (1.62 s/frame, 15.5 min for 15 s). On Oracle's 2-OCPU Arm VM: about 25–38 min per 15 s clip (Assumption).
+- **Recommendation:** treat THA3 as a *face engine*, not a whole-character solution. The best hybrid is likely the rig's body, hair, coat and lantern layers, with THA3's head (blink, gaze, head turn) from `layer/` or a head-only crop, and the rig's mouth set used for both.
 
 ## Reproduce
 

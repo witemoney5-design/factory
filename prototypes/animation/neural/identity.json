@@ -1,0 +1,569 @@
+{
+ "summary": {
+  "n": 43,
+  "pass": 36,
+  "head_ccip_min": 0.006,
+  "head_ccip_median": 0.006,
+  "head_ccip_max": 0.026,
+  "head_ccip_limit_upper": 0.045,
+  "iris_green_min": 0.854,
+  "iris_green_limit": 0.2,
+  "frames_with_2plus_eyes": [],
+  "portrait_self": {
+   "frame": "portrait.png",
+   "pass": true,
+   "failed": [],
+   "overall_ccip": 0.064,
+   "head_ccip": 0.0,
+   "iris_green": 0.844,
+   "eye_detections": [
+    0.77
+   ],
+   "eyes_over_0.35": 1
+  }
+ },
+ "rows": [
+  {
+   "frame": "portrait.png",
+   "pass": true,
+   "failed": [],
+   "overall_ccip": 0.064,
+   "head_ccip": 0.0,
+   "iris_green": 0.844,
+   "eye_detections": [
+    0.77
+   ],
+   "eyes_over_0.35": 1
+  },
+  {
+   "frame": "f_00000.jpg",
+   "pass": true,
+   "failed": [],
+   "overall_ccip": 0.059,
+   "head_ccip": 0.006,
+   "iris_green": 0.878,
+   "eye_detections": [
+    0.79
+   ],
+   "eyes_over_0.35": 1
+  },
+  {
+   "frame": "f_00015.jpg",
+   "pass": true,
+   "failed": [],
+   "overall_ccip": 0.06,
+   "head_ccip": 0.006,
+   "iris_green": 0.884,
+   "eye_detections": [
+    0.79
+   ],
+   "eyes_over_0.35": 1
+  },
+  {
+   "frame": "f_00030.jpg",
+   "pass": true,
+   "failed": [],
+   "overall_ccip": 0.058,
+   "head_ccip": 0.006,
+   "iris_green": 0.878,
+   "eye_detections": [
+    0.79
+   ],
+   "eyes_over_0.35": 1
+  },
+  {
+   "frame": "f_00045.jpg",
+   "pass": false,
+   "failed": [
+    "eyes: none of ['green eyes'] (best green eyes 0.00 < 0.35)"
+   ],
+   "overall_ccip": 0.083,
+   "head_ccip": 0.025,
+   "iris_green": null,
+   "eye_detections": [
+    0.57
+   ],
+   "eyes_over_0.35": 1
+  },
+  {
+   "frame": "f_00060.jpg",
+   "pass": true,
+   "failed": [],
+   "overall_ccip": 0.06,
+   "head_ccip": 0.006,
+   "iris_green": 0.887,
+   "eye_detections": [
+    0.79
+   ],
+   "eyes_over_0.35": 1
+  },
+  {
+   "frame": "f_00075.jpg",
+   "pass": true,
+   "failed": [],
+   "overall_ccip": 0.061,
+   "head_ccip": 0.006,
+   "iris_green": 0.875,
+   "eye_detections": [
+    0.79
+   ],
+   "eyes_over_0.35": 1
+  },
+  {
+   "frame": "f_00079.jpg",
+   "pass": false,
+   "failed": [
+    "eyes: none of ['green eyes'] (best green eyes 0.00 < 0.35)"
+   ],
+   "overall_ccip": 0.083,
+   "head_ccip": 0.026,
+   "iris_green": null,
+   "eye_detections": [
+    0.56
+   ],
+   "eyes_over_0.35": 1
+  },
+  {
+   "frame": "f_00090.jpg",
+   "pass": true,
+   "failed": [],
+   "overall_ccip": 0.061,
+   "head_ccip": 0.006,
+   "iris_green": 0.888,
+   "eye_detections": [
+    0.79
+   ],
+   "eyes_over_0.35": 1
+  },
+  {
+   "frame": "f_00105.jpg",
+   "pass": true,
+   "failed": [],
+   "overall_ccip": 0.059,
+   "head_ccip": 0.006,
+   "iris_green": 0.883,
+   "eye_detections": [
+    0.79
+   ],
+   "eyes_over_0.35": 1
+  },
+  {
+   "frame": "f_00120.jpg",
+   "pass": true,
+   "failed": [],
+   "overall_ccip": 0.059,
+   "head_ccip": 0.006,
+   "iris_green": 0.88,
+   "eye_detections": [
+    0.79
+   ],
+   "eyes_over_0.35": 1
+  },
+  {
+   "frame": "f_00126.jpg",
+   "pass": false,
+   "failed": [
+    "eyes: none of ['green eyes'] (best green eyes 0.00 < 0.35)"
+   ],
+   "overall_ccip": 0.083,
+   "head_ccip": 0.025,
+   "iris_green": null,
+   "eye_detections": [
+    0.56
+   ],
+   "eyes_over_0.35": 1
+  },
+  {
+   "frame": "f_00135.jpg",
+   "pass": true,
+   "failed": [],
+   "overall_ccip": 0.059,
+   "head_ccip": 0.006,
+   "iris_green": 0.867,
+   "eye_detections": [
+    0.79
+   ],
+   "eyes_over_0.35": 1
+  },
+  {
+   "frame": "f_00139.jpg",
+   "pass": true,
+   "failed": [],
+   "overall_ccip": 0.06,
+   "head_ccip": 0.006,
+   "iris_green": 0.874,
+   "eye_detections": [
+    0.79
+   ],
+   "eyes_over_0.35": 1
+  },
+  {
+   "frame": "f_00150.jpg",
+   "pass": true,
+   "failed": [],
+   "overall_ccip": 0.061,
+   "head_ccip": 0.006,
+   "iris_green": 0.873,
+   "eye_detections": [
+    0.79
+   ],
+   "eyes_over_0.35": 1
+  },
+  {
+   "frame": "f_00165.jpg",
+   "pass": true,
+   "failed": [],
+   "overall_ccip": 0.059,
+   "head_ccip": 0.006,
+   "iris_green": 0.872,
+   "eye_detections": [
+    0.79
+   ],
+   "eyes_over_0.35": 1
+  },
+  {
+   "frame": "f_00180.jpg",
+   "pass": true,
+   "failed": [],
+   "overall_ccip": 0.063,
+   "head_ccip": 0.007,
+   "iris_green": 0.901,
+   "eye_detections": [
+    0.8
+   ],
+   "eyes_over_0.35": 1
+  },
+  {
+   "frame": "f_00195.jpg",
+   "pass": true,
+   "failed": [],
+   "overall_ccip": 0.06,
+   "head_ccip": 0.006,
+   "iris_green": 0.907,
+   "eye_detections": [
+    0.8
+   ],
+   "eyes_over_0.35": 1
+  },
+  {
+   "frame": "f_00197.jpg",
+   "pass": false,
+   "failed": [
+    "eyes: none of ['green eyes'] (best green eyes 0.00 < 0.35)"
+   ],
+   "overall_ccip": 0.086,
+   "head_ccip": 0.025,
+   "iris_green": null,
+   "eye_detections": [
+    0.55
+   ],
+   "eyes_over_0.35": 1
+  },
+  {
+   "frame": "f_00210.jpg",
+   "pass": true,
+   "failed": [],
+   "overall_ccip": 0.063,
+   "head_ccip": 0.007,
+   "iris_green": 0.885,
+   "eye_detections": [
+    0.76
+   ],
+   "eyes_over_0.35": 1
+  },
+  {
+   "frame": "f_00225.jpg",
+   "pass": true,
+   "failed": [],
+   "overall_ccip": 0.064,
+   "head_ccip": 0.006,
+   "iris_green": 0.886,
+   "eye_detections": [
+    0.76
+   ],
+   "eyes_over_0.35": 1
+  },
+  {
+   "frame": "f_00240.jpg",
+   "pass": true,
+   "failed": [],
+   "overall_ccip": 0.064,
+   "head_ccip": 0.006,
+   "iris_green": 0.888,
+   "eye_detections": [
+    0.76
+   ],
+   "eyes_over_0.35": 1
+  },
+  {
+   "frame": "f_00255.jpg",
+   "pass": true,
+   "failed": [],
+   "overall_ccip": 0.065,
+   "head_ccip": 0.007,
+   "iris_green": 0.876,
+   "eye_detections": [
+    0.76
+   ],
+   "eyes_over_0.35": 1
+  },
+  {
+   "frame": "f_00260.jpg",
+   "pass": false,
+   "failed": [
+    "eyes: none of ['green eyes'] (best green eyes 0.00 < 0.35)"
+   ],
+   "overall_ccip": 0.087,
+   "head_ccip": 0.024,
+   "iris_green": null,
+   "eye_detections": [
+    0.57
+   ],
+   "eyes_over_0.35": 1
+  },
+  {
+   "frame": "f_00268.jpg",
+   "pass": true,
+   "failed": [],
+   "overall_ccip": 0.067,
+   "head_ccip": 0.007,
+   "iris_green": 0.876,
+   "eye_detections": [
+    0.75
+   ],
+   "eyes_over_0.35": 1
+  },
+  {
+   "frame": "f_00270.jpg",
+   "pass": true,
+   "failed": [],
+   "overall_ccip": 0.066,
+   "head_ccip": 0.007,
+   "iris_green": 0.88,
+   "eye_detections": [
+    0.75
+   ],
+   "eyes_over_0.35": 1
+  },
+  {
+   "frame": "f_00285.jpg",
+   "pass": true,
+   "failed": [],
+   "overall_ccip": 0.064,
+   "head_ccip": 0.007,
+   "iris_green": 0.874,
+   "eye_detections": [
+    0.76
+   ],
+   "eyes_over_0.35": 1
+  },
+  {
+   "frame": "f_00299.jpg",
+   "pass": true,
+   "failed": [],
+   "overall_ccip": 0.062,
+   "head_ccip": 0.006,
+   "iris_green": 0.854,
+   "eye_detections": [
+    0.78
+   ],
+   "eyes_over_0.35": 1
+  },
+  {
+   "frame": "f_00300.jpg",
+   "pass": true,
+   "failed": [],
+   "overall_ccip": 0.061,
+   "head_ccip": 0.006,
+   "iris_green": 0.867,
+   "eye_detections": [
+    0.78
+   ],
+   "eyes_over_0.35": 1
+  },
+  {
+   "frame": "f_00315.jpg",
+   "pass": true,
+   "failed": [],
+   "overall_ccip": 0.061,
+   "head_ccip": 0.006,
+   "iris_green": 0.86,
+   "eye_detections": [
+    0.79
+   ],
+   "eyes_over_0.35": 1
+  },
+  {
+   "frame": "f_00321.jpg",
+   "pass": false,
+   "failed": [
+    "eyes: none of ['green eyes'] (best green eyes 0.00 < 0.35)"
+   ],
+   "overall_ccip": 0.083,
+   "head_ccip": 0.025,
+   "iris_green": null,
+   "eye_detections": [
+    0.57
+   ],
+   "eyes_over_0.35": 1
+  },
+  {
+   "frame": "f_00326.jpg",
+   "pass": true,
+   "failed": [],
+   "overall_ccip": 0.061,
+   "head_ccip": 0.006,
+   "iris_green": 0.866,
+   "eye_detections": [
+    0.79
+   ],
+   "eyes_over_0.35": 1
+  },
+  {
+   "frame": "f_00330.jpg",
+   "pass": true,
+   "failed": [],
+   "overall_ccip": 0.061,
+   "head_ccip": 0.007,
+   "iris_green": 0.865,
+   "eye_detections": [
+    0.78
+   ],
+   "eyes_over_0.35": 1
+  },
+  {
+   "frame": "f_00338.jpg",
+   "pass": true,
+   "failed": [],
+   "overall_ccip": 0.061,
+   "head_ccip": 0.006,
+   "iris_green": 0.875,
+   "eye_detections": [
+    0.79
+   ],
+   "eyes_over_0.35": 1
+  },
+  {
+   "frame": "f_00345.jpg",
+   "pass": true,
+   "failed": [],
+   "overall_ccip": 0.062,
+   "head_ccip": 0.006,
+   "iris_green": 0.881,
+   "eye_detections": [
+    0.8
+   ],
+   "eyes_over_0.35": 1
+  },
+  {
+   "frame": "f_00360.jpg",
+   "pass": true,
+   "failed": [],
+   "overall_ccip": 0.065,
+   "head_ccip": 0.007,
+   "iris_green": 0.883,
+   "eye_detections": [
+    0.76
+   ],
+   "eyes_over_0.35": 1
+  },
+  {
+   "frame": "f_00375.jpg",
+   "pass": true,
+   "failed": [],
+   "overall_ccip": 0.067,
+   "head_ccip": 0.009,
+   "iris_green": 0.878,
+   "eye_detections": [
+    0.75
+   ],
+   "eyes_over_0.35": 1
+  },
+  {
+   "frame": "f_00389.jpg",
+   "pass": false,
+   "failed": [
+    "eyes: none of ['green eyes'] (best green eyes 0.00 < 0.35)"
+   ],
+   "overall_ccip": 0.086,
+   "head_ccip": 0.024,
+   "iris_green": null,
+   "eye_detections": [
+    0.58
+   ],
+   "eyes_over_0.35": 1
+  },
+  {
+   "frame": "f_00390.jpg",
+   "pass": true,
+   "failed": [],
+   "overall_ccip": 0.059,
+   "head_ccip": 0.006,
+   "iris_green": 0.995,
+   "eye_detections": [
+    0.72
+   ],
+   "eyes_over_0.35": 1
+  },
+  {
+   "frame": "f_00405.jpg",
+   "pass": true,
+   "failed": [],
+   "overall_ccip": 0.065,
+   "head_ccip": 0.007,
+   "iris_green": 0.88,
+   "eye_detections": [
+    0.76
+   ],
+   "eyes_over_0.35": 1
+  },
+  {
+   "frame": "f_00420.jpg",
+   "pass": true,
+   "failed": [],
+   "overall_ccip": 0.063,
+   "head_ccip": 0.007,
+   "iris_green": 0.882,
+   "eye_detections": [
+    0.76
+   ],
+   "eyes_over_0.35": 1
+  },
+  {
+   "frame": "f_00435.jpg",
+   "pass": true,
+   "failed": [],
+   "overall_ccip": 0.064,
+   "head_ccip": 0.008,
+   "iris_green": 0.869,
+   "eye_detections": [
+    0.76
+   ],
+   "eyes_over_0.35": 1
+  },
+  {
+   "frame": "f_00450.jpg",
+   "pass": true,
+   "failed": [],
+   "overall_ccip": 0.064,
+   "head_ccip": 0.007,
+   "iris_green": 0.868,
+   "eye_detections": [
+    0.77
+   ],
+   "eyes_over_0.35": 1
+  },
+  {
+   "frame": "f_00455.jpg",
+   "pass": true,
+   "failed": [],
+   "overall_ccip": 0.068,
+   "head_ccip": 0.009,
+   "iris_green": null,
+   "eye_detections": [
+    0.56
+   ],
+   "eyes_over_0.35": 1
+  }
+ ]
+}

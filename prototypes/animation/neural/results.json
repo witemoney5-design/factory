@@ -1,0 +1,83 @@
+{
+ "task": "T-061",
+ "date": "2026-12-18",
+ "machine": "4 vCPU x86, 15 GB RAM, no GPU; torch 2.15.0+cpu, 4 threads",
+ "model": "Talking Head Anime 3 standard_float (code MIT, models CC BY 4.0)",
+ "bench_s_per_frame_median_21_poses": {
+  "standard_float": {
+   "512": 0.737,
+   "512_plus_hires": 0.922
+  },
+  "separable_float": {
+   "512": 0.424,
+   "512_plus_hires": 0.619
+  },
+  "standard_half": {
+   "512": 0.377,
+   "note": "NaN output on CPU"
+  },
+  "separable_half": {
+   "512": 1.069,
+   "note": "NaN output on CPU"
+  }
+ },
+ "equivalence_vs_official_poser": {
+  "crypko_neutral_maxdiff_vs_official": 0.0,
+  "crypko_aaa_maxdiff_vs_official": 0.0,
+  "crypko_ooo_maxdiff_vs_official": 0.0,
+  "lotus_neutral_maxdiff_vs_official": 0.0,
+  "lotus_aaa_maxdiff_vs_official": 0.0,
+  "lotus_ooo_maxdiff_vs_official": 0.0
+ },
+ "full_render": {
+  "frames": 464,
+  "fps": 30,
+  "duration_s": 15.451,
+  "output": "/home/user/anim/neural/protoA-neural.mp4",
+  "resolution": [
+   1080,
+   1920
+  ],
+  "median_s_per_frame": {
+   "tha3_plus_hires": 1.014,
+   "composite_and_layer_png": 0.565,
+   "total": 1.622
+  },
+  "sum_compute_s": 932.1,
+  "peak_rss_mb": 1658.9,
+  "network_resolution": 512,
+  "hires_canvas": 2048,
+  "composite_scale_from_native": 1.3
+ },
+ "excerpt": {
+  "output": "/home/user/anim/neural/protoA-neural-excerpt.mp4",
+  "frames": 150,
+  "median_total_s_per_frame": 1.41,
+  "peak_rss_mb": 1594.7,
+  "note": "flat placeholder background, brow params on (ghost line on bangs)"
+ },
+ "mouth_probe_mean_abs_change_in_mouth_box_0_255": {
+  "orig mouth, aaa 1.0": 0.28,
+  "orig, iii/ooo/uuu": "0.01-0.03",
+  "bold 5px line, any vowel": "0.04-0.20",
+  "face +20%, any vowel": "0.01-0.10"
+ },
+ "identity_sampled_frames": {
+  "n": 43,
+  "pass": 36,
+  "head_ccip_min": 0.006,
+  "head_ccip_median": 0.006,
+  "head_ccip_max": 0.026,
+  "head_ccip_limit_upper": 0.045,
+  "iris_green_min": 0.854,
+  "iris_green_limit": 0.2,
+  "frames_with_2plus_eyes": []
+ },
+ "identity_note": "7 failures are all mid-blink frames (eye closed, so the 'green eyes' tag gate cannot pass); all 36 open-eye frames pass every gate",
+ "oracle_2ocpu_arm_estimate": {
+  "label": "Assumption",
+  "s_per_frame": "3.2-4.9",
+  "clip_15s_min": "25-38",
+  "basis": "measured 1.62 s/frame on 4 x86 vCPU, x2 for 2 cores, x1.0-1.5 per-core Arm penalty (unmeasured)"
+ }
+}

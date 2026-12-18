@@ -8,19 +8,26 @@ Updated 2026-12-18.
 - The new visual format waits for the owner's approval.
 
 **Delivered to the owner**
-- Prototype A: rig final (`/home/user/anim/protoA/protoA-rig.mp4`), rig v1, and the neural-face version.
-- Content Inbox screenshot with a sample package.
+- Prototype A: rig final, mastered (`/home/user/anim/protoA/protoA-rig-mastered.mp4`).
+- Prototype B v1 (`/home/user/anim/protoB/protoB.mp4`).
+- Prototype C: City v2 (`/home/user/anim/city/city-proto.mp4`).
+- Content Inbox screenshot. Live-dashboard setup steps (Oracle + Tailscale); waiting for the owner.
 
-**Running, or resume with SendMessage**
-- T-064: City episode render.
-- T-062: Prototype B v1 rendered (`/home/user/anim/protoB/protoB.mp4`); QC av_sync open (see protoB README).
-- T-053: render QC and loudness mastering.
+**True-story engine**
+- T-067: `pipelines/research`, 2,766 real Wikidata leads, heuristic scores.
+- T-068: three pilot dossiers in `data/research/pilot`.
 
 **Open issues**
-- All test videos are too quiet (-18 to -22 LUFS against -14). T-053 is adding mastering.
-- `tests/test_registry_lazy` fails only in the full suite, because of import order (T-051).
+- The pilot scripts fail the script validator (hook words, 3 s window, hedging).
+- The dedupe misses near-duplicates (for example, the Columbus voyages).
+- `master` quietens inputs that peak near 0 dB.
+- The av_sync check is unreliable on Prototype B.
+- `tests/test_registry_lazy` fails only in the full suite (T-051).
 - Revision requests need an engine handler (T-052).
-- Rig limits: no real arm motion; brows hidden under the bangs.
+- Rig: hands are stiff fists; brows are hidden.
+- Wikipedia returns 429 from this IP.
+- The Meta (Reels) limits are an Assumption.
+- Repo subagents in `.claude/agents` load only in sessions started inside the repo.
 
 **Paused, WIP in snapshots**
 - T-051 (registry), T-052 (engine), T-057 (business).

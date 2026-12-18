@@ -1,0 +1,57 @@
+#!/usr/bin/env python3
+"""q: run a command, keep the full output in a log, print only what matters.
+
+usage: tools/q [-n LINES] -- command args...   (or: tools/q "shell string")
+Prints exit code, line count, deduplicated error/warning lines (max 15), the last
+LINES lines with repeated lines collapsed, and the path of the full log. Exit code
+is passed through. Full evidence stays on disk: read the log when correctness needs it.
+"""
+import os, re, subprocess, sys, time
+from pathlib import Path
+
+ERR = re.compile(r"(error|fail|exception|traceback|warning|denied|not found|fatal|assert)", re.I)
+NUM = re.compile(r"0x[0-9a-fA-F]+|\d+")
+
+
+def main(argv):
+    n = 15
+    if argv[:1] == ["-n"]:
+        n, argv = int(argv[1]), argv[2:]
+    if argv[:1] == ["--"]:
+        argv = argv[1:]
+    if not argv:
+        print(__doc__); return 2
+    cmd = argv[0] if len(argv) == 1 else argv
+    logdir = Path(os.environ.get("FACTORY_HOME", Path.home() / ".factory")) / "logs" / "cmd"
+    logdir.mkdir(parents=True, exist_ok=True)
+    log = logdir / time.strftime("%Y%m%d-%H%M%S.log")
+    t0 = time.time()
+    p = subprocess.run(cmd, shell=isinstance(cmd, str), stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
+                       executable="/bin/bash" if isinstance(cmd, str) else None)
+    out = p.stdout.decode(errors="replace")
+    log.write_text(out)
+    lines = out.splitlines()
+    seen, errs = set(), []
+    for l in lines:  # dedupe errors by fingerprint (digits masked)
+        if ERR.search(l):
+            fp = NUM.sub("#", l.strip())[:160]
+            if fp not in seen:
+                seen.add(fp); errs.append(l.strip()[:300])
+    tail, prev, rep = [], None, 0
+    for l in lines[-n * 4:]:  # collapse consecutive repeats
+        if l == prev:
+            rep += 1; continue
+        if rep:
+            tail.append(f"  [x{rep + 1}]")
+        tail.append(l[:300]); prev, rep = l, 0
+    if rep:
+        tail.append(f"  [x{rep + 1}]")
+    print(f"exit={p.returncode} lines={len(lines)} {time.time() - t0:.1f}s log={log}")
+    if errs and p.returncode:
+        print(f"errors ({len(errs)} unique):"); print("\n".join(errs[:15]))
+    print("\n".join(tail[-n:]))
+    return p.returncode
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))

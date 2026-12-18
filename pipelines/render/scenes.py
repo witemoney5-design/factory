@@ -77,10 +77,10 @@ def scene_slice(d: dict, scene: dict) -> dict:
     shots = []
     for i, (s, (fa, fe)) in enumerate(zip(d["shots"], shot_frames(d))):
         overlaps = fa <= b and fe > a
-        transition_in = t0 - TRANSITION_S - 1 / fps <= s["start"] <= t1
+        transition_in = t0 - TRANSITION_S - 1 / fps <= s["start"] < t1 - 1e-9
         if overlaps or transition_in:
             shots.append({"i": i, "from": fa, "end": fe, **s})
-    caps = [c for c in d.get("captions", []) if c["start"] <= t1 and c["end"] + CAPTION_TAIL_S + 1 / fps >= t0]
+    caps = [c for c in d.get("captions", []) if c["start"] < t1 and c["end"] + CAPTION_TAIL_S + 1 / fps >= t0]
     out = {
         "global": {k: v for k, v in d.items() if k not in PER_TIME | NOT_VISUAL},
         "range": [a, b],

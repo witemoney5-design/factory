@@ -72,19 +72,33 @@ def slideshow_clip(out, *, w=1080, h=1920, fps=30, per=3.0, n=3) -> Path:
 
 
 def mouth_clip(out, *, talking: bool, w=540, h=960, fps=30, dur=6.0, speech=((1.0, 2.5), (3.5, 5.0))) -> tuple[Path, dict, list]:
-    """A face-like box whose mouth opens and closes during speech (talking=True) or stays still (talking=False).
-    Returns (file, mouth track {frame: [x,y,w,h]}, speech intervals). Audio: tone bursts during speech."""
+    """A face-like box with a mouth that opens and closes during speech (talking=True) or stays shut (talking=False).
+    A dark mouth interior is covered by a skin-coloured lip box whose offset follows the speech.
+    Returns (file, mouth track {frame: [x,y,w,h]}, speech intervals). Audio: voiced tone bursts during speech."""
     on = "+".join(f"between(t,{a},{b})" for a, b in speech)
-    mx, my, mw = w // 2 - w // 10, int(h * 0.42), w // 5
-    mh = f"if({on},{max(4, h // 60)}+{h // 40}*abs(sin(t*14)),{max(3, h // 120)})" if talking else str(max(3, h // 120))
+    mx, my, mw, A = w // 2 - w // 10, int(h * 0.42), w // 5, max(6, h // 30)
+    off = f"if({on},{A}*abs(sin(t*11)),0)" if talking else "0"
     fc = (f"color=c=0x3a4a5a:s={w}x{h}:r={fps}:d={dur},"
           f"drawbox=x={w // 4}:y={int(h * 0.25)}:w={w // 2}:h={int(h * 0.25)}:color=0xd8b090:t=fill,"
-          f"drawbox=x={mx}:y={my}:w={mw}:h='{mh}':color=0x401010:t=fill,format=yuv420p[v];"
-          f"sine=f=180:r=48000:d={dur},volume='if({on},1,0)':eval=frame[a]")
+          f"drawbox=x={mx}:y={my}:w={mw}:h={A}:color=0x401010:t=fill[base];"
+          f"color=c=0xd8b090:s={mw}x{A}:r={fps}:d={dur}[lip];"
+          f"[base][lip]overlay=x={mx}:y='{my}+{off}':eval=frame,format=yuv420p[v];"
+          f"sine=f=180:r=48000:d={dur},volume='if({on},0.5+0.5*abs(sin(t*11)),0)':eval=frame[a]")
     _run(["-filter_complex", fc, "-map", "[v]", "-map", "[a]", *_ENC, "-c:a", "aac", "-b:a", "96k", "-t", f"{dur}", str(out)])
-    pad = h // 40
-    track = {str(f): [mx - pad, my - pad, mw + 2 * pad, h // 20 + 2 * pad] for f in range(int(dur * fps))}
+    track = {str(f): [mx, my - A // 2, mw, 2 * A] for f in range(int(dur * fps))}
     return Path(out), track, [list(s) for s in speech]
+
+
+def grounded_clip(out, *, shadow: bool, w=540, h=960, fps=30, dur=3.0) -> tuple[Path, list]:
+    """A figure standing on a lit floor with its feet in frame, with or without a contact shadow under the feet.
+    Returns (file, character box [x,y,w,h])."""
+    cx, cw, ch, bottom = w // 2 - w // 10, w // 5, int(h * 0.45), int(h * 0.8)
+    sh = f"drawbox=x={cx - cw // 8}:y={bottom - h // 100}:w={cw + 2 * (cw // 8)}:h={h // 30}:color=black@0.6:t=fill," if shadow else ""
+    fc = (f"color=c=0x30384a:s={w}x{h}:r={fps}:d={dur},drawbox=x=0:y={int(h * 0.55)}:w={w}:h={h}:color=0x9a8a70:t=fill,{sh}"
+          f"drawbox=x={cx}:y={bottom - ch}:w={cw}:h={ch}:color=0xe0e0f0:t=fill,noise=alls=4:allf=t,format=yuv420p[v];"
+          f"sine=f=220:r=48000:d={dur}[a]")
+    _run(["-filter_complex", fc, "-map", "[v]", "-map", "[a]", *_ENC, "-c:a", "aac", "-b:a", "64k", "-t", f"{dur}", str(out)])
+    return Path(out), [cx, bottom - ch, cw, ch]
 
 
 def write_json(obj, path) -> Path:

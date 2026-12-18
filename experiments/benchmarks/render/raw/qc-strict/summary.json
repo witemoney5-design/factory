@@ -1,0 +1,788 @@
+{
+ "protoA-rig": {
+  "expect": "pass",
+  "ok": false,
+  "failed": [
+   "loudness"
+  ],
+  "subject": "face",
+  "median_window_peak_residual": 22.369999999999997,
+  "subject_residual_p50": 6.27,
+  "subject_residual_p90": 21.34,
+  "global_px_p50": 0.035,
+  "bounce_time_share": 0.0,
+  "moving_time_share": 0.062,
+  "static_time_share": 0.125,
+  "longest_static_s": 1.0,
+  "cuts_per_min": 0.0,
+  "still_image_time_share": 0.0,
+  "mouth": {
+   "excess_change_speech": 0.377,
+   "excess_change_silence": 0.015,
+   "energy_corr": 0.327,
+   "energy_corr_lag_ms": 67,
+   "viseme_change_excess": 0.497,
+   "no_change_excess": 0.267,
+   "skipped": null
+  },
+  "sync": {
+   "lipsync_lag_ms": 33,
+   "lipsync_corr": 0.332,
+   "lipsync_measured": true,
+   "start_offset_s": 0.0,
+   "duration_diff_s": 0.0
+  },
+  "floating": {
+   "ok": true,
+   "feet_visible_share": 0.0,
+   "note": "feet not in frame: no ground contact expected"
+  },
+  "loudness": {
+   "integrated_lufs": -22.3,
+   "true_peak_dbtp": -6.3
+  }
+ },
+ "protoA-rig-v2": {
+  "expect": "pass",
+  "ok": false,
+  "failed": [
+   "loudness"
+  ],
+  "subject": "face",
+  "median_window_peak_residual": 22.314999999999998,
+  "subject_residual_p50": 6.6,
+  "subject_residual_p90": 20.92,
+  "global_px_p50": 0.042,
+  "bounce_time_share": 0.0,
+  "moving_time_share": 0.062,
+  "static_time_share": 0.125,
+  "longest_static_s": 1.0,
+  "cuts_per_min": 0.0,
+  "still_image_time_share": 0.0,
+  "mouth": {
+   "excess_change_speech": 0.401,
+   "excess_change_silence": 0.04,
+   "energy_corr": 0.331,
+   "energy_corr_lag_ms": 67,
+   "viseme_change_excess": 0.523,
+   "no_change_excess": 0.286,
+   "skipped": null
+  },
+  "sync": {
+   "lipsync_lag_ms": 33,
+   "lipsync_corr": 0.335,
+   "lipsync_measured": true,
+   "start_offset_s": 0.0,
+   "duration_diff_s": 0.0
+  },
+  "floating": {
+   "ok": true,
+   "feet_visible_share": 0.0,
+   "note": "feet not in frame: no ground contact expected"
+  },
+  "loudness": {
+   "integrated_lufs": -22.3,
+   "true_peak_dbtp": -6.3
+  }
+ },
+ "protoA-rig-v1": {
+  "expect": "weaker",
+  "ok": false,
+  "failed": [
+   "loudness"
+  ],
+  "subject": "face",
+  "median_window_peak_residual": 24.424999999999997,
+  "subject_residual_p50": 6.82,
+  "subject_residual_p90": 21.29,
+  "global_px_p50": 0.042,
+  "bounce_time_share": 0.0,
+  "moving_time_share": 0.062,
+  "static_time_share": 0.125,
+  "longest_static_s": 1.0,
+  "cuts_per_min": 0.0,
+  "still_image_time_share": 0.0,
+  "mouth": {
+   "excess_change_speech": 0.737,
+   "excess_change_silence": 0.035,
+   "energy_corr": 0.468,
+   "energy_corr_lag_ms": 33,
+   "viseme_change_excess": 0.948,
+   "no_change_excess": 0.516,
+   "skipped": null
+  },
+  "sync": {
+   "lipsync_lag_ms": 0,
+   "lipsync_corr": 0.471,
+   "lipsync_measured": true,
+   "start_offset_s": 0.0,
+   "duration_diff_s": 0.0
+  },
+  "floating": {
+   "ok": true,
+   "feet_visible_share": 0.0,
+   "note": "feet not in frame: no ground contact expected"
+  },
+  "loudness": {
+   "integrated_lufs": -22.3,
+   "true_peak_dbtp": -6.3
+  }
+ },
+ "protoA-rig-mastered": {
+  "expect": "pass+loudness",
+  "ok": true,
+  "failed": [],
+  "subject": "face",
+  "median_window_peak_residual": 22.369999999999997,
+  "subject_residual_p50": 6.27,
+  "subject_residual_p90": 21.34,
+  "global_px_p50": 0.035,
+  "bounce_time_share": 0.0,
+  "moving_time_share": 0.062,
+  "static_time_share": 0.125,
+  "longest_static_s": 1.0,
+  "cuts_per_min": 0.0,
+  "still_image_time_share": 0.0,
+  "mouth": {
+   "excess_change_speech": 0.377,
+   "excess_change_silence": 0.015,
+   "energy_corr": 0.327,
+   "energy_corr_lag_ms": 67,
+   "viseme_change_excess": 0.497,
+   "no_change_excess": 0.267,
+   "skipped": null
+  },
+  "sync": {
+   "lipsync_lag_ms": 33,
+   "lipsync_corr": 0.321,
+   "lipsync_measured": true,
+   "start_offset_s": 0.0,
+   "duration_diff_s": 0.01
+  },
+  "floating": {
+   "ok": true,
+   "feet_visible_share": 0.0,
+   "note": "feet not in frame: no ground contact expected"
+  },
+  "loudness": {
+   "integrated_lufs": -14.0,
+   "true_peak_dbtp": -1.5
+  }
+ },
+ "protoA-rig-audio-late200": {
+  "expect": "fail:av_sync",
+  "ok": false,
+  "failed": [
+   "av_sync",
+   "loudness"
+  ],
+  "subject": "face",
+  "median_window_peak_residual": 22.369999999999997,
+  "subject_residual_p50": 6.27,
+  "subject_residual_p90": 21.34,
+  "global_px_p50": 0.035,
+  "bounce_time_share": 0.0,
+  "moving_time_share": 0.062,
+  "static_time_share": 0.125,
+  "longest_static_s": 1.0,
+  "cuts_per_min": 0.0,
+  "still_image_time_share": 0.0,
+  "mouth": {
+   "excess_change_speech": 0.377,
+   "excess_change_silence": 0.015,
+   "energy_corr": 0.327,
+   "energy_corr_lag_ms": 67,
+   "viseme_change_excess": 0.497,
+   "no_change_excess": 0.267,
+   "skipped": null
+  },
+  "sync": {
+   "lipsync_lag_ms": -167,
+   "lipsync_corr": 0.331,
+   "lipsync_measured": true,
+   "start_offset_s": 0.0,
+   "duration_diff_s": 0.0
+  },
+  "floating": {
+   "ok": true,
+   "feet_visible_share": 0.0,
+   "note": "feet not in frame: no ground contact expected"
+  },
+  "loudness": {
+   "integrated_lufs": -22.3,
+   "true_peak_dbtp": -6.4
+  }
+ },
+ "protoA-rig-audio-early200": {
+  "expect": "fail:av_sync",
+  "ok": false,
+  "failed": [
+   "av_sync",
+   "loudness"
+  ],
+  "subject": "face",
+  "median_window_peak_residual": 22.369999999999997,
+  "subject_residual_p50": 6.27,
+  "subject_residual_p90": 21.34,
+  "global_px_p50": 0.035,
+  "bounce_time_share": 0.0,
+  "moving_time_share": 0.062,
+  "static_time_share": 0.125,
+  "longest_static_s": 1.0,
+  "cuts_per_min": 0.0,
+  "still_image_time_share": 0.0,
+  "mouth": {
+   "excess_change_speech": 0.377,
+   "excess_change_silence": 0.015,
+   "energy_corr": 0.327,
+   "energy_corr_lag_ms": 67,
+   "viseme_change_excess": 0.497,
+   "no_change_excess": 0.267,
+   "skipped": null
+  },
+  "sync": {
+   "lipsync_lag_ms": 233,
+   "lipsync_corr": 0.34,
+   "lipsync_measured": true,
+   "start_offset_s": 0.0,
+   "duration_diff_s": 0.0
+  },
+  "floating": {
+   "ok": true,
+   "feet_visible_share": 0.0,
+   "note": "feet not in frame: no ground contact expected"
+  },
+  "loudness": {
+   "integrated_lufs": -22.3,
+   "true_peak_dbtp": -6.4
+  }
+ },
+ "demo-comedy-01-ghost-cafe": {
+  "expect": "fail",
+  "ok": false,
+  "failed": [
+   "slideshow_static",
+   "still_image_cuts",
+   "static_mouth",
+   "loudness"
+  ],
+  "subject": "face",
+  "median_window_peak_residual": 6.64,
+  "subject_residual_p50": 5.59,
+  "subject_residual_p90": 9.44,
+  "global_px_p50": 0.025,
+  "bounce_time_share": 0.231,
+  "moving_time_share": 0.231,
+  "static_time_share": 1.0,
+  "longest_static_s": 39.0,
+  "cuts_per_min": 15.62,
+  "still_image_time_share": 1.0,
+  "mouth": {
+   "excess_change_speech": -3.086,
+   "excess_change_silence": -2.278,
+   "energy_corr": -0.04,
+   "energy_corr_lag_ms": -333,
+   "viseme_change_excess": null,
+   "no_change_excess": null,
+   "skipped": null
+  },
+  "sync": {
+   "lipsync_lag_ms": -33,
+   "lipsync_corr": -0.03,
+   "lipsync_measured": false,
+   "start_offset_s": 0.0,
+   "duration_diff_s": 0.0
+  },
+  "floating": {
+   "ok": true,
+   "feet_visible_share": 0.0,
+   "note": "feet not in frame: no ground contact expected"
+  },
+  "loudness": {
+   "integrated_lufs": -19.7,
+   "true_peak_dbtp": -3.1
+  }
+ },
+ "demo-horror-01-knocks": {
+  "expect": "fail",
+  "ok": false,
+  "failed": [
+   "whole_frame_bounce",
+   "slideshow_static",
+   "still_image_cuts",
+   "static_mouth",
+   "loudness"
+  ],
+  "subject": "face",
+  "median_window_peak_residual": 8.26,
+  "subject_residual_p50": 5.23,
+  "subject_residual_p90": 8.67,
+  "global_px_p50": 0.122,
+  "bounce_time_share": 0.268,
+  "moving_time_share": 0.304,
+  "static_time_share": 0.929,
+  "longest_static_s": 33.0,
+  "cuts_per_min": 7.51,
+  "still_image_time_share": 1.0,
+  "mouth": {
+   "excess_change_speech": -0.551,
+   "excess_change_silence": -0.392,
+   "energy_corr": 0.09,
+   "energy_corr_lag_ms": -333,
+   "viseme_change_excess": null,
+   "no_change_excess": null,
+   "skipped": null
+  },
+  "sync": {
+   "lipsync_lag_ms": -333,
+   "lipsync_corr": -0.075,
+   "lipsync_measured": false,
+   "start_offset_s": 0.0,
+   "duration_diff_s": 0.003
+  },
+  "floating": {
+   "ok": true,
+   "feet_visible_share": 0.0,
+   "note": "feet not in frame: no ground contact expected"
+  },
+  "loudness": {
+   "integrated_lufs": -18.1,
+   "true_peak_dbtp": -2.9
+  }
+ },
+ "demo-scifi-01-tern": {
+  "expect": "fail",
+  "ok": false,
+  "failed": [
+   "whole_frame_bounce",
+   "slideshow_static",
+   "still_image_cuts",
+   "static_mouth",
+   "loudness"
+  ],
+  "subject": "face",
+  "median_window_peak_residual": 7.32,
+  "subject_residual_p50": 4.58,
+  "subject_residual_p90": 8.63,
+  "global_px_p50": 0.486,
+  "bounce_time_share": 0.527,
+  "moving_time_share": 0.673,
+  "static_time_share": 0.782,
+  "longest_static_s": 21.0,
+  "cuts_per_min": 13.19,
+  "still_image_time_share": 0.697,
+  "mouth": {
+   "excess_change_speech": -0.464,
+   "excess_change_silence": -0.072,
+   "energy_corr": -0.108,
+   "energy_corr_lag_ms": 233,
+   "viseme_change_excess": null,
+   "no_change_excess": null,
+   "skipped": null
+  },
+  "sync": {
+   "lipsync_lag_ms": -533,
+   "lipsync_corr": 0.024,
+   "lipsync_measured": false,
+   "start_offset_s": 0.0,
+   "duration_diff_s": 0.004
+  },
+  "floating": {
+   "ok": true,
+   "feet_visible_share": 0.0,
+   "note": "feet not in frame: no ground contact expected"
+  },
+  "loudness": {
+   "integrated_lufs": -18.6,
+   "true_peak_dbtp": -3.0
+  }
+ },
+ "kenburns": {
+  "expect": "fail",
+  "ok": false,
+  "failed": [
+   "whole_frame_bounce",
+   "slideshow_static"
+  ],
+  "subject": "frame",
+  "median_window_peak_residual": 4.55,
+  "subject_residual_p50": 3.12,
+  "subject_residual_p90": 4.8,
+  "global_px_p50": 0.394,
+  "bounce_time_share": 0.7,
+  "moving_time_share": 0.7,
+  "static_time_share": 1.0,
+  "longest_static_s": 10.0,
+  "cuts_per_min": 0.0,
+  "still_image_time_share": 1.0,
+  "mouth": {
+   "excess_change_speech": null,
+   "excess_change_silence": null,
+   "energy_corr": null,
+   "energy_corr_lag_ms": null,
+   "viseme_change_excess": null,
+   "no_change_excess": null,
+   "skipped": "no mouth track"
+  },
+  "sync": {
+   "lipsync_lag_ms": null,
+   "lipsync_corr": null,
+   "lipsync_measured": null,
+   "start_offset_s": null,
+   "duration_diff_s": null
+  },
+  "floating": {
+   "ok": null,
+   "skipped": "no character track"
+  },
+  "loudness": {
+   "integrated_lufs": null,
+   "true_peak_dbtp": null
+  }
+ },
+ "liveportrait-d3": {
+  "expect": "pass:motion",
+  "ok": false,
+  "failed": [
+   "loudness"
+  ],
+  "subject": "frame",
+  "median_window_peak_residual": 39.55,
+  "subject_residual_p50": 12.37,
+  "subject_residual_p90": 40.12,
+  "global_px_p50": 2.062,
+  "bounce_time_share": 0.167,
+  "moving_time_share": 1.0,
+  "static_time_share": 0.167,
+  "longest_static_s": 2.0,
+  "cuts_per_min": 0.0,
+  "still_image_time_share": 0.0,
+  "mouth": {
+   "excess_change_speech": null,
+   "excess_change_silence": null,
+   "energy_corr": null,
+   "energy_corr_lag_ms": null,
+   "viseme_change_excess": null,
+   "no_change_excess": null,
+   "skipped": "no mouth track"
+  },
+  "sync": {
+   "lipsync_lag_ms": null,
+   "lipsync_corr": null,
+   "lipsync_measured": null,
+   "start_offset_s": 0.0,
+   "duration_diff_s": 0.006
+  },
+  "floating": {
+   "ok": null,
+   "skipped": "no character track"
+  },
+  "loudness": {
+   "integrated_lufs": -70.0,
+   "true_peak_dbtp": -Infinity
+  }
+ },
+ "liveportrait-d10": {
+  "expect": "pass:motion",
+  "ok": false,
+  "failed": [
+   "loudness"
+  ],
+  "subject": "frame",
+  "median_window_peak_residual": 59.1,
+  "subject_residual_p50": 14.65,
+  "subject_residual_p90": 52.49,
+  "global_px_p50": 0.939,
+  "bounce_time_share": 0.0,
+  "moving_time_share": 1.0,
+  "static_time_share": 0.0,
+  "longest_static_s": 0.0,
+  "cuts_per_min": 0.0,
+  "still_image_time_share": 0.0,
+  "mouth": {
+   "excess_change_speech": null,
+   "excess_change_silence": null,
+   "energy_corr": null,
+   "energy_corr_lag_ms": null,
+   "viseme_change_excess": null,
+   "no_change_excess": null,
+   "skipped": "no mouth track"
+  },
+  "sync": {
+   "lipsync_lag_ms": null,
+   "lipsync_corr": null,
+   "lipsync_measured": null,
+   "start_offset_s": 0.0,
+   "duration_diff_s": 0.043
+  },
+  "floating": {
+   "ok": null,
+   "skipped": "no character track"
+  },
+  "loudness": {
+   "integrated_lufs": -11.0,
+   "true_peak_dbtp": -2.3
+  }
+ },
+ "synth-local-motion": {
+  "expect": "pass:motion",
+  "ok": true,
+  "failed": [],
+  "subject": "frame",
+  "median_window_peak_residual": 150.05,
+  "subject_residual_p50": 113.58,
+  "subject_residual_p90": 143.89,
+  "global_px_p50": 6.896,
+  "bounce_time_share": 0.0,
+  "moving_time_share": 1.0,
+  "static_time_share": 0.0,
+  "longest_static_s": 0.0,
+  "cuts_per_min": 0.0,
+  "still_image_time_share": 0.0,
+  "mouth": {
+   "excess_change_speech": null,
+   "excess_change_silence": null,
+   "energy_corr": null,
+   "energy_corr_lag_ms": null,
+   "viseme_change_excess": null,
+   "no_change_excess": null,
+   "skipped": "no mouth track"
+  },
+  "sync": {
+   "lipsync_lag_ms": null,
+   "lipsync_corr": null,
+   "lipsync_measured": null,
+   "start_offset_s": null,
+   "duration_diff_s": null
+  },
+  "floating": {
+   "ok": null,
+   "skipped": "no character track"
+  },
+  "loudness": {
+   "integrated_lufs": null,
+   "true_peak_dbtp": null
+  }
+ },
+ "synth-slideshow": {
+  "expect": "fail",
+  "ok": false,
+  "failed": [
+   "whole_frame_bounce",
+   "slideshow_static",
+   "still_image_cuts"
+  ],
+  "subject": "frame",
+  "median_window_peak_residual": 3.95,
+  "subject_residual_p50": 3.32,
+  "subject_residual_p90": 4.79,
+  "global_px_p50": 0.876,
+  "bounce_time_share": 1.0,
+  "moving_time_share": 1.0,
+  "static_time_share": 1.0,
+  "longest_static_s": 9.0,
+  "cuts_per_min": 13.33,
+  "still_image_time_share": 1.0,
+  "mouth": {
+   "excess_change_speech": null,
+   "excess_change_silence": null,
+   "energy_corr": null,
+   "energy_corr_lag_ms": null,
+   "viseme_change_excess": null,
+   "no_change_excess": null,
+   "skipped": "no mouth track"
+  },
+  "sync": {
+   "lipsync_lag_ms": null,
+   "lipsync_corr": null,
+   "lipsync_measured": null,
+   "start_offset_s": null,
+   "duration_diff_s": null
+  },
+  "floating": {
+   "ok": null,
+   "skipped": "no character track"
+  },
+  "loudness": {
+   "integrated_lufs": null,
+   "true_peak_dbtp": null
+  }
+ },
+ "synth-grounded-shadow": {
+  "expect": "pass:floating",
+  "ok": false,
+  "failed": [
+   "slideshow_static",
+   "loudness"
+  ],
+  "subject": "character",
+  "median_window_peak_residual": 0.26,
+  "subject_residual_p50": 0.15,
+  "subject_residual_p90": 0.26,
+  "global_px_p50": 0.0,
+  "bounce_time_share": 0.0,
+  "moving_time_share": 0.0,
+  "static_time_share": 1.0,
+  "longest_static_s": 3.0,
+  "cuts_per_min": 0.0,
+  "still_image_time_share": 1.0,
+  "mouth": {
+   "excess_change_speech": null,
+   "excess_change_silence": null,
+   "energy_corr": null,
+   "energy_corr_lag_ms": null,
+   "viseme_change_excess": null,
+   "no_change_excess": null,
+   "skipped": "no mouth track"
+  },
+  "sync": {
+   "lipsync_lag_ms": null,
+   "lipsync_corr": null,
+   "lipsync_measured": null,
+   "start_offset_s": 0.0,
+   "duration_diff_s": 0.0
+  },
+  "floating": {
+   "ok": true,
+   "feet_visible_share": 1.0,
+   "no_contact_share": 0.0,
+   "median_contact_ratio": 0.615
+  },
+  "loudness": {
+   "integrated_lufs": -22.0,
+   "true_peak_dbtp": -14.6
+  }
+ },
+ "synth-floating-no-shadow": {
+  "expect": "fail:floating",
+  "ok": false,
+  "failed": [
+   "slideshow_static",
+   "floating",
+   "loudness"
+  ],
+  "subject": "character",
+  "median_window_peak_residual": 0.26,
+  "subject_residual_p50": 0.15,
+  "subject_residual_p90": 0.26,
+  "global_px_p50": 0.0,
+  "bounce_time_share": 0.0,
+  "moving_time_share": 0.0,
+  "static_time_share": 1.0,
+  "longest_static_s": 3.0,
+  "cuts_per_min": 0.0,
+  "still_image_time_share": 1.0,
+  "mouth": {
+   "excess_change_speech": null,
+   "excess_change_silence": null,
+   "energy_corr": null,
+   "energy_corr_lag_ms": null,
+   "viseme_change_excess": null,
+   "no_change_excess": null,
+   "skipped": "no mouth track"
+  },
+  "sync": {
+   "lipsync_lag_ms": null,
+   "lipsync_corr": null,
+   "lipsync_measured": null,
+   "start_offset_s": 0.0,
+   "duration_diff_s": 0.0
+  },
+  "floating": {
+   "ok": false,
+   "feet_visible_share": 1.0,
+   "no_contact_share": 1.0,
+   "median_contact_ratio": 1.108
+  },
+  "loudness": {
+   "integrated_lufs": -22.0,
+   "true_peak_dbtp": -14.6
+  }
+ },
+ "synth-mouth-talking": {
+  "expect": "pass:mouth",
+  "ok": false,
+  "failed": [
+   "loudness"
+  ],
+  "subject": "frame",
+  "median_window_peak_residual": 124.56,
+  "subject_residual_p50": 7.46,
+  "subject_residual_p90": 119.23,
+  "global_px_p50": 0.518,
+  "bounce_time_share": 0.0,
+  "moving_time_share": 0.667,
+  "static_time_share": 0.0,
+  "longest_static_s": 0.0,
+  "cuts_per_min": 0.0,
+  "still_image_time_share": 0.0,
+  "mouth": {
+   "excess_change_speech": 17.113,
+   "excess_change_silence": 1.73,
+   "energy_corr": 0.862,
+   "energy_corr_lag_ms": 33,
+   "viseme_change_excess": null,
+   "no_change_excess": null,
+   "skipped": null
+  },
+  "sync": {
+   "lipsync_lag_ms": 0,
+   "lipsync_corr": 0.862,
+   "lipsync_measured": true,
+   "start_offset_s": 0.0,
+   "duration_diff_s": 0.0
+  },
+  "floating": {
+   "ok": null,
+   "skipped": "no character track"
+  },
+  "loudness": {
+   "integrated_lufs": -24.4,
+   "true_peak_dbtp": -17.9
+  }
+ },
+ "synth-mouth-static": {
+  "expect": "fail:static_mouth",
+  "ok": false,
+  "failed": [
+   "slideshow_static",
+   "static_mouth",
+   "loudness"
+  ],
+  "subject": "frame",
+  "median_window_peak_residual": 0.0,
+  "subject_residual_p50": 0.0,
+  "subject_residual_p90": 0.0,
+  "global_px_p50": 0.0,
+  "bounce_time_share": 0.0,
+  "moving_time_share": 0.0,
+  "static_time_share": 1.0,
+  "longest_static_s": 6.0,
+  "cuts_per_min": 0.0,
+  "still_image_time_share": 1.0,
+  "mouth": {
+   "excess_change_speech": 0.0,
+   "excess_change_silence": -0.0,
+   "energy_corr": 0.211,
+   "energy_corr_lag_ms": -500,
+   "viseme_change_excess": null,
+   "no_change_excess": null,
+   "skipped": null
+  },
+  "sync": {
+   "lipsync_lag_ms": -533,
+   "lipsync_corr": 0.211,
+   "lipsync_measured": false,
+   "start_offset_s": 0.0,
+   "duration_diff_s": 0.0
+  },
+  "floating": {
+   "ok": null,
+   "skipped": "no character track"
+  },
+  "loudness": {
+   "integrated_lufs": -24.4,
+   "true_peak_dbtp": -17.9
+  }
+ }
+}

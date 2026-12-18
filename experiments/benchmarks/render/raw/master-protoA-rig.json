@@ -1,0 +1,23 @@
+{
+ "src": "/home/user/anim/protoA/protoA-rig.mp4",
+ "dst": "/home/user/anim/protoA/protoA-rig-mastered.mp4",
+ "target": {
+  "integrated_lufs": -14.0,
+  "true_peak_dbtp": -1.0,
+  "tolerance_lu": 0.5
+ },
+ "before": {
+  "integrated_lufs": -22.3,
+  "true_peak_dbtp": -6.3,
+  "lra_lu": 1.9
+ },
+ "after": {
+  "integrated_lufs": -14.0,
+  "true_peak_dbtp": -1.5,
+  "lra_lu": 2.0
+ },
+ "loudnorm_mode": "dynamic",
+ "correction_db": null,
+ "video_copied": true,
+ "ok": true
+}

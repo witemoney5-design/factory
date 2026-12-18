@@ -13,7 +13,7 @@ Updated 2026-12-18.
 
 **Running, or resume with SendMessage**
 - T-064: City episode render.
-- T-062: Prototype B (seated, book).
+- T-062: Prototype B v1 rendered (`/home/user/anim/protoB/protoB.mp4`); QC av_sync open (see protoB README).
 - T-053: render QC and loudness mastering.
 
 **Open issues**

@@ -1,0 +1,11 @@
+[
+ {"name": "seam", "polys": [[[222, 772], [690, 772], [690, 842], [222, 842]]], "feather": 8, "crop": [200, 560, 520],
+  "prompt": "masterpiece, high score, great score, absurdres, white coat, black belt, black strap, upper body, sitting, indoors, night, dim light",
+  "negative": "lowres, worst quality, low quality, blurry, seam, text, watermark, hands, arms", "strength": 0.55, "seed": 41},
+ {"name": "clean", "polys": [
+   [[113, 987], [117, 1027], [120, 1067], [133, 1120], [147, 1150], [193, 1160], [260, 1193], [300, 1202], [319, 1160], [315, 1120], [293, 1098], [260, 1073], [240, 1053], [220, 1020], [207, 987], [160, 945]],
+   [[345, 1118], [362, 1096], [594, 1096], [602, 1110], [478, 1207], [452, 1207]]],
+  "minus_discs": [[160, 995, 50]], "dilate": 7, "feather": 3, "crop": [96, 820, 524],
+  "prompt": "masterpiece, high score, great score, absurdres, no humans, wooden table, table top, wood grain, empty table, indoors, night, dim light, green light",
+  "negative": "1girl, hand, hands, arm, fingers, sleeve, book, paper, notebook, lowres, worst quality, low quality, blurry, text, watermark", "strength": 0.99, "seed": 43}
+]

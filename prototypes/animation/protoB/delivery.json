@@ -1,0 +1,51 @@
+{
+ "about": "Prototype B delivery (T-062). Curious, mysterious, a little sarcastic. The opening line runs near neutral pace while her hand goes to the book; the '...' pauses leave room for the cover to open and for her to look up. Pace and pauses are design judgments (Assumption); the result is measured in narration.timing.json.",
+ "voice": "af_heart",
+ "genre": "mystery",
+ "lead_in_s": 1.8,
+ "tail_s": 2.2,
+ "chunks": [
+  {
+   "text": "This one came back to me last night.",
+   "speed": 0.95,
+   "pause_after_s": 0.6,
+   "mood": "curious"
+  },
+  {
+   "text": "No name on the cover...",
+   "speed": 0.92,
+   "pause_after_s": 1.3,
+   "mood": "curious"
+  },
+  {
+   "text": "just my handwriting.",
+   "speed": 0.92,
+   "pause_after_s": 0.5,
+   "mood": "knowing"
+  },
+  {
+   "text": "I don't remember writing it.",
+   "speed": 0.9,
+   "pause_after_s": 1.3,
+   "mood": "ominous"
+  },
+  {
+   "text": "So either I'm losing my mind...",
+   "speed": 0.95,
+   "pause_after_s": 0.6,
+   "mood": "knowing"
+  },
+  {
+   "text": "or someone wants me to think I am.",
+   "speed": 0.93,
+   "pause_after_s": 0.45,
+   "mood": "knowing"
+  },
+  {
+   "text": "Let's find out which.",
+   "speed": 0.92,
+   "pause_after_s": 0.0,
+   "mood": "determined"
+  }
+ ]
+}

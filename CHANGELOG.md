@@ -6,6 +6,10 @@ Every change to this repository, newest first. Format and rules: [AGENTS.md](AGE
 - Three pilot true-story dossiers (1972 Vulović fall, disputed core; 1925 serum run; 1914 Christmas truce) with sourced claims, verification reports, Lotus scripts and media-licence leads. Several claims single_source or unverified and flagged; IWM, NYT, Guardian, Smithsonian unreachable from the build machine.
 - Files: data/research/pilot/*.json, data/research/pilot/*-report.md
 
+## 2026-12-18 · Claude · T-062 (Prototype B)
+- Prototype B v1: Lotus seated at a table opens a book (20 s, 1080x1920). The Prototype A frame is kept above the chest and the seated scene is inpainted below; the forearm and the book cover are separate animated layers with shadows; gaze goes down to the book and back.
+- Files: prototypes/animation/protoB/, prototypes/animation/remotion/src/ (ProtoB, RigPlayerB, shadersB)
+
 ## 2026-12-12 · Claude · T-031, T-026, T-041, T-046, T-039 (owner: "Do all")
 - Voice locked: Kokoro af_heart (measured warmth and pitch against the canon spec, package grade A); the build refuses any other voice.
 - Fixed a silent prompt bug: negative prompts over CLIP's 77 tokens had dropped "hood, dress, skirt, multiple girls"; gen.py now warns on any truncation. Headroom rule for chest-up poses.

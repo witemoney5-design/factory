@@ -1,0 +1,411 @@
+{
+ "candidate": {
+  "id": "1925-serum-run-nome",
+  "title": "The 1925 serum run to Nome",
+  "category": "Real-life heroes",
+  "year": 1925,
+  "place": "Nenana to Nome, Alaska",
+  "summary": "In January-February 1925 about twenty mushers relayed diphtheria antitoxin 674 miles by dog sled to Nome, reaching it on 2 February after about 127.5 hours.",
+  "discovered_via": "Wikipedia (discovery only): https://en.wikipedia.org/wiki/1925_serum_run_to_Nome",
+  "wikidata_qid": null,
+  "sitelinks": null,
+  "status": "researching",
+  "score": null,
+  "score_detail": null,
+  "dedupe_key": "1925 serum run nome",
+  "notes": "Core facts verified; some script claims single_source and need owner review. Death toll and some figures (temperatures, Kaasen mileage) not used or marked."
+ },
+ "sources": [
+  {
+   "id": 1,
+   "url": "https://archives.alaska.gov/education/serum.html",
+   "title": "Serum Run of 1925",
+   "publisher": "Alaska State Archives",
+   "published": "2019-09-26",
+   "accessed": "2026-12-18",
+   "kind": "primary",
+   "independence_group": "alaska-archives",
+   "credibility": "high",
+   "licence": "none (text cited, no media used)",
+   "notes": "State government archive education page; photos on it carry their own credits (not reviewed).",
+   "excerpt": "\"674 mile trail from Nenana to Nome\"; \"127.5 hours\"; \"without a single broken vial\"; page cites -85 degree temperatures."
+  },
+  {
+   "id": 2,
+   "url": "https://www.neh.gov/humanities/2013/novemberdecember/feature/dog-vs-airplane",
+   "title": "Dog vs. Airplane: The race to save Nome from a diphtheria outbreak",
+   "publisher": "Humanities (National Endowment for the Humanities)",
+   "published": "2013-11-01",
+   "accessed": "2026-12-18",
+   "kind": "secondary",
+   "independence_group": "neh",
+   "credibility": "high",
+   "licence": "none (text cited, no media used)",
+   "notes": "Author Steve Moyer. Publication date is the Nov/Dec 2013 issue.",
+   "excerpt": "Welch called diphtheria \"the strangling angel of children\"; \"I imagine that there were at least a hundred cases among the Natives\"; \"no telling how many deaths\" in outlying camps; first night -54 F; quarantine lifted Feb 21."
+  },
+  {
+   "id": 3,
+   "url": "https://www.gi.alaska.edu/alaska-science-forum/sled-dogs-were-lifesavers-serum-run",
+   "title": "Sled Dogs Were Lifesavers in the Serum Run",
+   "publisher": "Geophysical Institute, University of Alaska Fairbanks (Alaska Science Forum)",
+   "published": "2001-03-01",
+   "accessed": "2026-12-18",
+   "kind": "secondary",
+   "independence_group": "uaf",
+   "credibility": "high",
+   "licence": "none (text cited, no media used)",
+   "notes": "Author Ned Rozell.",
+   "excerpt": "\"Nome's population during January of 1925 was 1,429.\"; \"the package to Nome in five days, and seven-and-one-half hours\"; \"20-pound cylindrical package wrapped in canvas\"; first-leg temperature -35 F."
+  },
+  {
+   "id": 4,
+   "url": "https://www.history.com/articles/the-sled-dog-relay-that-inspired-the-iditarod",
+   "title": "The Sled Dog Relay That Inspired the Iditarod",
+   "publisher": "HISTORY (A+E Networks)",
+   "published": "2014-03-10",
+   "accessed": "2026-12-18",
+   "kind": "secondary",
+   "independence_group": "history-com",
+   "credibility": "medium",
+   "licence": "none (text cited, no media used)",
+   "notes": "Author Christopher Klein. Says first-night temperature 60 below; claims no human deaths, which conflicts with source 2 and 5; that claim not used.",
+   "excerpt": "Seppala \"epic 91-mile leg\"; Kaasen 53 miles, Balto reached Nome 5:30 A.M. Feb 2; 20 drivers, 150+ dogs; Balto statue Central Park Dec 1925."
+  },
+  {
+   "id": 5,
+   "url": "https://www.nlm.nih.gov/nativevoices/timeline/435.html",
+   "title": "Native Voices timeline: diphtheria threatens Nome, 1925",
+   "publisher": "U.S. National Library of Medicine",
+   "published": "",
+   "accessed": "2026-12-18",
+   "kind": "primary",
+   "independence_group": "nlm",
+   "credibility": "high",
+   "licence": "none (text cited, no media used)",
+   "notes": "US government library; publication date not on page.",
+   "excerpt": "Welch telegraphed: \"An epidemic of diphtheria is almost inevitable here.\"; two Iñupiaq children died; the only vaccine in stock had expired."
+  },
+  {
+   "id": 6,
+   "url": "https://en.wikipedia.org/wiki/1925_serum_run_to_Nome",
+   "title": "1925 serum run to Nome",
+   "publisher": "Wikipedia",
+   "published": "",
+   "accessed": "2026-12-18",
+   "kind": "tertiary",
+   "independence_group": "wikipedia",
+   "credibility": "low",
+   "licence": "none (text cited, no media used)",
+   "notes": "Discovery only. Not used for verification."
+  }
+ ],
+ "claims": [
+  {
+   "id": 1,
+   "text": "In January 1925 diphtheria threatened Nome, Alaska, whose only physician was Dr. Curtis Welch.",
+   "claim_type": "fact",
+   "status": "verified",
+   "source_ids": [
+    2,
+    4,
+    5
+   ],
+   "note": ""
+  },
+  {
+   "id": 2,
+   "text": "Nome's population was about 1,400 (1,429 per UAF).",
+   "claim_type": "fact",
+   "status": "verified",
+   "source_ids": [
+    3,
+    4
+   ],
+   "note": ""
+  },
+  {
+   "id": 3,
+   "text": "Welch telegraphed that 'An epidemic of diphtheria is almost inevitable here.'",
+   "claim_type": "fact",
+   "status": "single_source",
+   "source_ids": [
+    5
+   ],
+   "note": "Verbatim as quoted by NLM; original telegram not seen."
+  },
+  {
+   "id": 4,
+   "text": "The antitoxin travelled 674 miles from Nenana to Nome by dog-sled relay.",
+   "claim_type": "fact",
+   "status": "verified",
+   "source_ids": [
+    1,
+    2,
+    3
+   ],
+   "note": ""
+  },
+  {
+   "id": 5,
+   "text": "The serum left Nenana on 27 January 1925 and Kaasen's team reached Nome on 2 February 1925.",
+   "claim_type": "fact",
+   "status": "verified",
+   "source_ids": [
+    2,
+    3,
+    4
+   ],
+   "note": "UAF: 27 Jan start; NEH/History: 2 Feb arrival."
+  },
+  {
+   "id": 6,
+   "text": "The relay took about 127.5 hours (five days, seven and a half hours).",
+   "claim_type": "fact",
+   "status": "verified",
+   "source_ids": [
+    1,
+    3
+   ],
+   "note": "History.com says five and a half days (consistent)."
+  },
+  {
+   "id": 7,
+   "text": "About 20 mushers took part.",
+   "claim_type": "fact",
+   "status": "verified",
+   "source_ids": [
+    2,
+    4
+   ],
+   "note": ""
+  },
+  {
+   "id": 8,
+   "text": "More than 150 dogs took part.",
+   "claim_type": "fact",
+   "status": "single_source",
+   "source_ids": [
+    4
+   ],
+   "note": "Widely repeated; only one fetched source."
+  },
+  {
+   "id": 9,
+   "text": "The serum travelled in a 20-pound package.",
+   "claim_type": "fact",
+   "status": "verified",
+   "source_ids": [
+    3,
+    2,
+    4
+   ],
+   "note": "UAF, NEH (crate, 20 lb), History.com (20-lb)."
+  },
+  {
+   "id": 10,
+   "text": "Welch found only a small supply; Anchorage had 300,000 units, while Welch estimated Nome needed a million.",
+   "claim_type": "fact",
+   "status": "single_source",
+   "source_ids": [
+    2
+   ],
+   "note": ""
+  },
+  {
+   "id": 11,
+   "text": "Leonhard Seppala and his 12-year-old lead dog Togo ran the longest and most dangerous leg.",
+   "claim_type": "fact",
+   "status": "verified",
+   "source_ids": [
+    2,
+    4
+   ],
+   "note": "History.com gives 91 miles (single source); the mileage is not used."
+  },
+  {
+   "id": 12,
+   "text": "Gunnar Kaasen, with lead dog Balto, drove the final leg into Nome at about 5:30 a.m. on 2 February.",
+   "claim_type": "fact",
+   "status": "single_source",
+   "source_ids": [
+    4
+   ],
+   "note": "Kaasen leg of 53 miles from History.com only. Arrival date verified (claim 5)."
+  },
+  {
+   "id": 13,
+   "text": "Temperatures during the run: figures vary by source (-35 F first leg, -54 F, -60 F, -85 F).",
+   "claim_type": "fact",
+   "status": "disputed",
+   "source_ids": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "note": "Sources disagree; script says only 'far below zero'."
+  },
+  {
+   "id": 14,
+   "text": "The serum arrived without a single broken vial.",
+   "claim_type": "fact",
+   "status": "single_source",
+   "source_ids": [
+    1
+   ],
+   "note": "One later report says part was frozen on arrival and thawed; do not overstate."
+  },
+  {
+   "id": 15,
+   "text": "Welch lifted the Nome quarantine on 21 February 1925.",
+   "claim_type": "fact",
+   "status": "verified",
+   "source_ids": [
+    2,
+    3
+   ],
+   "note": ""
+  },
+  {
+   "id": 16,
+   "text": "Welch said there had been at least a hundred cases among Alaska Natives and no telling how many deaths in outlying camps.",
+   "claim_type": "eyewitness",
+   "status": "single_source",
+   "source_ids": [
+    2
+   ],
+   "note": "Welch's words as quoted by NEH; true death toll unknown."
+  },
+  {
+   "id": 17,
+   "text": "Two Iñupiaq children died of diphtheria before the telegram was sent.",
+   "claim_type": "fact",
+   "status": "single_source",
+   "source_ids": [
+    5
+   ],
+   "note": "Official death toll for the outbreak is not established in these sources."
+  },
+  {
+   "id": 18,
+   "text": "No human died of the outbreak (History.com).",
+   "claim_type": "fact",
+   "status": "false",
+   "source_ids": [
+    4,
+    2
+   ],
+   "note": "Contradicted by sources 2 and 5. Not used."
+  },
+  {
+   "id": 19,
+   "text": "A bronze statue of Balto was unveiled in Central Park in December 1925.",
+   "claim_type": "fact",
+   "status": "single_source",
+   "source_ids": [
+    4
+   ],
+   "note": "Verify with NYC Parks before use."
+  }
+ ],
+ "rsc_scripts": [
+  {
+   "version": 1,
+   "beats": [
+    {
+     "t0": 0,
+     "t1": 3,
+     "purpose": "hook",
+     "text": "In nineteen twenty-five, a town's last hope came in a twenty-pound package.",
+     "claim_ids": [
+      9
+     ],
+     "visual": "Dark; sled bell sound; close on a canvas-wrapped cylinder (AI recreation).",
+     "recreation": true
+    },
+    {
+     "t0": 3,
+     "t1": 10,
+     "purpose": "setting",
+     "text": "Nome, Alaska. About fourteen hundred people. One doctor, Curtis Welch. And a disease the children couldn't survive.",
+     "claim_ids": [
+      1,
+      2
+     ],
+     "visual": "Period map of Alaska with Nome and Nenana marked (original vector); Nome Front Street in winter (AI recreation).",
+     "recreation": true
+    },
+    {
+     "t0": 10,
+     "t1": 35,
+     "purpose": "tension",
+     "text": "Welch telegraphed a warning: an epidemic of diphtheria, he wrote, was almost inevitable. The nearest antitoxin was hundreds of miles away, and the only way to carry it was by dog. Six hundred and seventy-four miles, from Nenana to Nome. About twenty mushers, handing the package from sled to sled, far below zero, from the twenty-seventh of January.",
+     "claim_ids": [
+      3,
+      4,
+      7,
+      5,
+      13
+     ],
+     "visual": "Map animation of relay route (original); mushers hand-off silhouette (AI recreation); blizzard atmosphere.",
+     "recreation": true
+    },
+    {
+     "t0": 35,
+     "t1": 50,
+     "purpose": "extraordinary",
+     "text": "Leonhard Seppala and his twelve-year-old lead dog, Togo, took the longest and most dangerous leg. Then Gunnar Kaasen and his dog Balto drove the last stretch into Nome before dawn on the second of February. Five days and seven and a half hours.",
+     "claim_ids": [
+      11,
+      12,
+      6
+     ],
+     "visual": "Archival photos of Seppala/Togo/Balto: to be licensed (see media list); Lotus beside a sled trail (AI recreation).",
+     "recreation": true
+    },
+    {
+     "t0": 50,
+     "t1": 60,
+     "purpose": "outcome",
+     "text": "The quarantine lifted on the twenty-first of February. But Welch himself said there had been at least a hundred cases among Alaska Natives, and no telling how many deaths in the camps. The legend is true. The full count is not known.",
+     "claim_ids": [
+      15,
+      16
+     ],
+     "visual": "Archival newspaper headline (LOC/Chronicling America, to be confirmed); Lotus looking over Norton Sound at dusk (AI recreation).",
+     "recreation": true
+    }
+   ],
+   "words": 172,
+   "est_seconds": 68.8,
+   "notes": "~2.5 words/s; every beat text must stay within its claim types; recreation beats must show the label 'AI recreation'."
+  }
+ ],
+ "media_candidates": [
+  {
+   "item": "Chronicling America: February 1925 newspaper pages on the serum run (e.g. Nome Nugget / US dailies)",
+   "url": "https://chroniclingamerica.loc.gov/",
+   "licence": "Library of Congress: generally public domain, no known copyright for pre-1929 US papers; confirm item rights statement. Specific item NOT located (search endpoint unreachable from this machine).",
+   "status": "lead"
+  },
+  {
+   "item": "Photos of Balto, Togo, Seppala, Kaasen (Alaska State Library / LOC / Commons)",
+   "url": "https://commons.wikimedia.org/wiki/Category:Balto",
+   "licence": "UNCONFIRMED: Commons per-file licence required; many 1925 photos are PD-US-expired but verify each. Category URL not fetched.",
+   "status": "lead"
+  },
+  {
+   "item": "Alaska State Archives photo of Seppala (Harry T. Becker, ca. 1932-1945)",
+   "url": "https://archives.alaska.gov/education/serum.html",
+   "licence": "UNCONFIRMED: check rights on the Archives page before use.",
+   "status": "lead"
+  },
+  {
+   "item": "Route map",
+   "url": "",
+   "licence": "Original work generated by FACTORY",
+   "status": "available"
+  }
+ ]
+}

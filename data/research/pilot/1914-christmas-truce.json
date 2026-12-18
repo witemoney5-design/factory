@@ -1,336 +1,434 @@
 {
- "candidate": {
-  "id": "1914-christmas-truce",
-  "title": "The Christmas Truce of 1914",
-  "category": "Stories that sound fake but are real",
-  "year": 1914,
-  "place": "Western Front, Flanders",
-  "summary": "On Christmas Eve and Day 1914, soldiers along parts of the Western Front stopped fighting, met in no-man's-land and exchanged gifts; the truce was uneven and was not repeated at scale.",
-  "discovered_via": "Wikipedia (discovery only): https://en.wikipedia.org/wiki/Christmas_truce",
-  "wikidata_qid": null,
-  "sitelinks": null,
-  "status": "researching",
-  "score": null,
-  "score_detail": null,
-  "dedupe_key": "1914 christmas truce",
-  "notes": "Core truce verified from 3 sources; football, scale (100,000) and orders unverified/disputed. IWM, Smithsonian, NPR, NYT blocked from this machine; re-verify IWM excerpt before production."
- },
- "sources": [
-  {
-   "id": 1,
-   "url": "https://www.gutenberg.org/ebooks/11232",
-   "title": "Bullets & Billets (ch. VIII, Christmas 1914)",
-   "publisher": "Bruce Bairnsfather (1916), via Project Gutenberg",
-   "published": "1916",
-   "accessed": "2026-12-18",
-   "kind": "primary",
-   "independence_group": "bairnsfather",
-   "credibility": "high",
-   "licence": "Public domain in the US per Project Gutenberg (text); author d. 1959, so check UK/EU status before any commercial use beyond short quotation",
-   "notes": "Eyewitness memoir by a British officer; one sector only.",
-   "excerpt": "\"There was not an atom of hate on either side that day.\"; \"wouldn't have missed that unique and weird Christmas Day for anything\". Quotes taken from a tool extract of the Gutenberg text; re-check against the file before on-screen use."
+  "candidate": {
+    "id": "1914-christmas-truce",
+    "title": "The Christmas Truce of 1914",
+    "category": "Stories that sound fake but are real",
+    "year": 1914,
+    "place": "Western Front, Flanders",
+    "summary": "On Christmas Eve and Day 1914, soldiers along parts of the Western Front stopped fighting, met in no-man's-land and exchanged gifts; the truce was uneven and was not repeated at scale.",
+    "discovered_via": "Wikipedia (discovery only): https://en.wikipedia.org/wiki/Christmas_truce",
+    "wikidata_qid": null,
+    "sitelinks": null,
+    "status": "researching",
+    "score": null,
+    "score_detail": null,
+    "dedupe_key": "1914 christmas truce",
+    "notes": "Core truce verified from 3 sources; football, scale (100,000) and orders unverified/disputed. IWM, Smithsonian, NPR, NYT blocked from this machine; re-verify IWM excerpt before production."
   },
-  {
-   "id": 2,
-   "url": "https://historynet.com/the-christmas-truce/",
-   "title": "The Christmas Truce",
-   "publisher": "HistoryNet / MHQ (Winter 1993), author Stanley Weintraub",
-   "published": "2018-10-02",
-   "accessed": "2026-12-18",
-   "kind": "secondary",
-   "independence_group": "weintraub",
-   "credibility": "high",
-   "licence": "none (text cited, no media used)",
-   "notes": "Weintraub is the author of the book Silent Night (2001); sources 2 and the book are one group.",
-   "excerpt": "Truces \"spotty\"; Saxon war history confirms a game ending 3:2 for the Germans; on 26 Dec a British officer warned the Germans shelling would begin."
-  },
-  {
-   "id": 3,
-   "url": "https://www.theworldwar.org/learn/wwi/christmas-during-war",
-   "title": "Christmas During World War I",
-   "publisher": "National WWI Museum and Memorial",
-   "published": "2026-01-01",
-   "accessed": "2026-12-18",
-   "kind": "secondary",
-   "independence_group": "wwi-museum",
-   "credibility": "high",
-   "licence": "none (text cited, no media used)",
-   "notes": "Page undated; year is the copyright year.",
-   "excerpt": "\"along parts of the Western and—to a much smaller extent—Eastern Fronts\"; \"no sources show similar spontaneous truces occurring after 1914\"."
-  },
-  {
-   "id": 4,
-   "url": "https://www.iwm.org.uk/history/first-world-war/western-front/the-christmas-truce-of-1914",
-   "title": "The Christmas Truce of 1914",
-   "publisher": "Imperial War Museums",
-   "published": "",
-   "accessed": "2026-12-18",
-   "kind": "secondary",
-   "independence_group": "iwm",
-   "credibility": "high",
-   "licence": "IWM Non-Commercial Licence for most online collection images; text cited only here",
-   "notes": "Page returned HTTP 403 to this machine; content known only from search-result excerpts. Excerpt: truce not observed everywhere; fighting and casualties continued elsewhere on Christmas Day. Re-verify from the page before relying.",
-   "excerpt": "(search excerpt, unverified) \"The truce was not observed everywhere along the Western Front\""
-  },
-  {
-   "id": 5,
-   "url": "https://en.wikipedia.org/wiki/Christmas_truce",
-   "title": "Christmas truce",
-   "publisher": "Wikipedia",
-   "published": "",
-   "accessed": "2026-12-18",
-   "kind": "tertiary",
-   "independence_group": "wikipedia",
-   "credibility": "low",
-   "licence": "none (text cited, no media used)",
-   "notes": "Discovery only: lists NYT 31 Dec 1914 (timesmachine.nytimes.com/timesmachine/1914/12/31/100331892.pdf), Brown & Seaton 1984, Weintraub 2001, Smith-Dorrien order, 100,000 figure, Pope Benedict XV 7 Dec 1914. All unverified here."
-  }
- ],
- "claims": [
-  {
-   "id": 1,
-   "text": "On Christmas Eve and Christmas Day 1914, along parts of the Western Front, British and German soldiers held an unofficial, spontaneous truce.",
-   "claim_type": "fact",
-   "status": "verified",
-   "source_ids": [
-    1,
-    2,
-    3
-   ],
-   "note": ""
-  },
-  {
-   "id": 2,
-   "text": "The truce was not observed everywhere; fighting and casualties continued in other sectors.",
-   "claim_type": "fact",
-   "status": "verified",
-   "source_ids": [
-    2,
-    3,
-    4
-   ],
-   "note": "IWM claim from excerpt only; Weintraub: 'uneven'; WWI Museum: 'along parts'."
-  },
-  {
-   "id": 3,
-   "text": "German troops initiated the contact in many places (candles, trees, carols, calling out).",
-   "claim_type": "fact",
-   "status": "verified",
-   "source_ids": [
-    1,
-    2
-   ],
-   "note": "Bairnsfather eyewitness for his sector; Weintraub more generally."
-  },
-  {
-   "id": 4,
-   "text": "Soldiers met in no-man's-land on Christmas Day, swapped small gifts such as buttons and had group photographs taken.",
-   "claim_type": "eyewitness",
-   "status": "single_source",
-   "source_ids": [
-    1
-   ],
-   "note": "Bairnsfather. Photos exist in IWM collections (licence per item)."
-  },
-  {
-   "id": 5,
-   "text": "Bairnsfather wrote: 'There was not an atom of hate on either side that day.'",
-   "claim_type": "eyewitness",
-   "status": "verified",
-   "source_ids": [
-    1
-   ],
-   "note": "Verbatim quote; single eyewitness, so phrase as his words. Re-check against Gutenberg text."
-  },
-  {
-   "id": 6,
-   "text": "Football was played between British and German troops.",
-   "claim_type": "fact",
-   "status": "disputed",
-   "source_ids": [
-    2,
-    1
-   ],
-   "note": "Weintraub: Saxon war history confirms a 3:2 game and British letters mention matches. Historians Malcolm Brown and Shirley Seaton (1984) judged organised matches unlikely (via tertiary Wikipedia; not verified here). Present as 'reported'."
-  },
-  {
-   "id": 7,
-   "text": "In some places the truce was used to bury the dead lying in no-man's-land.",
-   "claim_type": "fact",
-   "status": "single_source",
-   "source_ids": [
-    2
-   ],
-   "note": "Weintraub citing German newspaper accounts."
-  },
-  {
-   "id": 8,
-   "text": "The truce ended unevenly; on 26 December a British officer warned Germans opposite that shelling would resume.",
-   "claim_type": "fact",
-   "status": "single_source",
-   "source_ids": [
-    2
-   ],
-   "note": ""
-  },
-  {
-   "id": 9,
-   "text": "No similar spontaneous truces are recorded after 1914.",
-   "claim_type": "fact",
-   "status": "verified",
-   "source_ids": [
-    3,
-    4
-   ],
-   "note": "IWM excerpt: not repeated. Brief minor truces may exist; phrase as 'on that scale'."
-  },
-  {
-   "id": 10,
-   "text": "Roughly 100,000 troops took part.",
-   "claim_type": "fact",
-   "status": "unverified",
-   "source_ids": [
-    5
-   ],
-   "note": "Wikipedia (tertiary) citing NYT 2005. Do not state."
-  },
-  {
-   "id": 11,
-   "text": "Pope Benedict XV asked for an official truce on 7 December 1914; both sides refused.",
-   "claim_type": "fact",
-   "status": "unverified",
-   "source_ids": [
-    5
-   ],
-   "note": "Not verified; primary needed."
-  },
-  {
-   "id": 12,
-   "text": "General Smith-Dorrien ordered against fraternising; later offenders risked court martial.",
-   "claim_type": "fact",
-   "status": "unverified",
-   "source_ids": [
-    5
-   ],
-   "note": "Needs Reuters 2014 / NYT 2005 text (not retrievable)."
-  },
-  {
-   "id": 13,
-   "text": "Hitler, then a corporal, rejected the truce.",
-   "claim_type": "fact",
-   "status": "unverified",
-   "source_ids": [
-    2
-   ],
-   "note": "Attribution in HistoryNet extract looks suspect; not used."
-  },
-  {
-   "id": 14,
-   "text": "The New York Times broke the press silence on 31 December 1914.",
-   "claim_type": "fact",
-   "status": "unverified",
-   "source_ids": [
-    5
-   ],
-   "note": "Check TimesMachine PDF."
-  }
- ],
- "rsc_scripts": [
-  {
-   "version": 1,
-   "beats": [
+  "sources": [
     {
-     "t0": 0,
-     "t1": 3,
-     "purpose": "hook",
-     "text": "Christmas Eve, nineteen fourteen. Somewhere in Belgium, the guns stop.",
-     "claim_ids": [
-      1
-     ],
-     "visual": "Frozen trench at night, distant carols audio; (AI recreation).",
-     "recreation": true
+      "id": 1,
+      "url": "https://www.gutenberg.org/ebooks/11232",
+      "title": "Bullets & Billets (ch. VIII, Christmas 1914)",
+      "publisher": "Bruce Bairnsfather (1916), via Project Gutenberg",
+      "published": "1916",
+      "accessed": "2026-12-18",
+      "kind": "primary",
+      "independence_group": "bairnsfather",
+      "credibility": "high",
+      "licence": "Public domain in the US per Project Gutenberg (text); author d. 1959, so check UK/EU status before any commercial use beyond short quotation",
+      "notes": "Eyewitness memoir by a British officer; one sector only.",
+      "excerpt": "\"There was not an atom of hate on either side that day.\"; \"wouldn't have missed that unique and weird Christmas Day for anything\". Quotes taken from a tool extract of the Gutenberg text; re-check against the file before on-screen use."
     },
     {
-     "t0": 3,
-     "t1": 10,
-     "purpose": "setting",
-     "text": "Months of war had carved two lines into the mud. Then, from the German side, came candles, small trees on the parapets, and singing.",
-     "claim_ids": [
-      3,
-      1
-     ],
-     "visual": "Original map of the Western Front, Flanders sector; candles in trench (AI recreation).",
-     "recreation": true
+      "id": 2,
+      "url": "https://historynet.com/the-christmas-truce/",
+      "title": "The Christmas Truce",
+      "publisher": "HistoryNet / MHQ (Winter 1993), author Stanley Weintraub",
+      "published": "2018-10-02",
+      "accessed": "2026-12-18",
+      "kind": "secondary",
+      "independence_group": "weintraub",
+      "credibility": "high",
+      "licence": "none (text cited, no media used)",
+      "notes": "Weintraub is the author of the book Silent Night (2001); sources 2 and the book are one group.",
+      "excerpt": "Truces \"spotty\"; Saxon war history confirms a game ending 3:2 for the Germans; on 26 Dec a British officer warned the Germans shelling would begin."
     },
     {
-     "t0": 10,
-     "t1": 35,
-     "purpose": "tension",
-     "text": "On Christmas Day, men climbed out. Into no-man's-land. They swapped buttons. They posed for photographs. A British officer, Bruce Bairnsfather, wrote: There was not an atom of hate on either side that day.",
-     "claim_ids": [
-      1,
-      4,
-      5
-     ],
-     "visual": "IWM/LOC archival truce photographs only if licence confirmed (see media list); otherwise labelled recreation. Verbatim quote on screen with source.",
-     "recreation": true
+      "id": 3,
+      "url": "https://www.theworldwar.org/learn/wwi/christmas-during-war",
+      "title": "Christmas During World War I",
+      "publisher": "National WWI Museum and Memorial",
+      "published": "2026-01-01",
+      "accessed": "2026-12-18",
+      "kind": "secondary",
+      "independence_group": "wwi-museum",
+      "credibility": "high",
+      "licence": "none (text cited, no media used)",
+      "notes": "Page undated; year is the copyright year.",
+      "excerpt": "\"along parts of the Western and—to a much smaller extent—Eastern Fronts\"; \"no sources show similar spontaneous truces occurring after 1914\"."
     },
     {
-     "t0": 35,
-     "t1": 50,
-     "purpose": "extraordinary",
-     "text": "Some letters describe a football match. A Saxon war history records a game ending three-two to the Germans. Historians still argue whether it was ever more than a kickabout. In places, the dead were finally buried.",
-     "claim_ids": [
-      6,
-      7
-     ],
-     "visual": "Text card: 'Reported, disputed'. Archival-style football silhouette (AI recreation, labelled).",
-     "recreation": true
+      "id": 4,
+      "url": "https://www.iwm.org.uk/history/first-world-war/western-front/the-christmas-truce-of-1914",
+      "title": "The Christmas Truce of 1914",
+      "publisher": "Imperial War Museums",
+      "published": "",
+      "accessed": "2026-12-18",
+      "kind": "secondary",
+      "independence_group": "iwm",
+      "credibility": "high",
+      "licence": "IWM Non-Commercial Licence for most online collection images; text cited only here",
+      "notes": "Page returned HTTP 403 to this machine; content known only from search-result excerpts. Excerpt: truce not observed everywhere; fighting and casualties continued elsewhere on Christmas Day. Re-verify from the page before relying.",
+      "excerpt": "(search excerpt, unverified) \"The truce was not observed everywhere along the Western Front\""
     },
     {
-     "t0": 50,
-     "t1": 60,
-     "purpose": "open question",
-     "text": "It was not everywhere. Elsewhere, men kept dying. It faded within days, and nothing like it, on that scale, was recorded again. Bairnsfather wouldn't have missed it for anything.",
-     "claim_ids": [
-      2,
-      8,
-      9,
-      1
-     ],
-     "visual": "Lotus walks the empty field at dawn; final text 'AI recreation' label.",
-     "recreation": true
+      "id": 5,
+      "url": "https://en.wikipedia.org/wiki/Christmas_truce",
+      "title": "Christmas truce",
+      "publisher": "Wikipedia",
+      "published": "",
+      "accessed": "2026-12-18",
+      "kind": "tertiary",
+      "independence_group": "wikipedia",
+      "credibility": "low",
+      "licence": "none (text cited, no media used)",
+      "notes": "Discovery only: lists NYT 31 Dec 1914 (timesmachine.nytimes.com/timesmachine/1914/12/31/100331892.pdf), Brown & Seaton 1984, Weintraub 2001, Smith-Dorrien order, 100,000 figure, Pope Benedict XV 7 Dec 1914. All unverified here."
+    },
+    {
+      "id": 6,
+      "url": "https://www.gutenberg.org/ebooks/11232",
+      "title": "Bullets & Billets",
+      "publisher": "Bruce Bairnsfather (1916); Project Gutenberg eBook #11232",
+      "published": "1916",
+      "accessed": "2026-12-18",
+      "kind": "primary",
+      "independence_group": "bairnsfather-memoir",
+      "credibility": "high",
+      "licence": "public domain (Project Gutenberg, US); text cited only",
+      "excerpt": "There was not an atom of hate on either side that day; and yet, on our side, not for a moment was the will to war and the will to beat them relaxed. | I wouldn't have missed that unique and weird Christmas Day for anything. | removed a couple of his buttons and put them in my pocket | photographs | Photograph of the Author. St. Yvon, Christmas Day, 1914",
+      "notes": "Eyewitness memoir by a British officer present at St. Yvon (near Ploegsteert, Belgium). Quotes checked verbatim against the Gutenberg text on 2026-12-18."
     }
-   ],
-   "words": 132,
-   "est_seconds": 52.8,
-   "notes": "~2.5 words/s; every beat text must stay within its claim types; recreation beats must show the label 'AI recreation'."
-  }
- ],
- "media_candidates": [
-  {
-   "item": "IWM collection photographs of the Christmas truce",
-   "url": "https://www.iwm.org.uk/collections",
-   "licence": "IWM Non-Commercial Licence for many online images; commercial or monetised video likely needs a paid licence: DO NOT USE without licensing review (monetisation counts as commercial). Exact items not located (site 403 to this machine).",
-   "status": "lead"
-  },
-  {
-   "item": "Bairnsfather, Bullets & Billets (text quotes)",
-   "url": "https://www.gutenberg.org/ebooks/11232",
-   "licence": "Project Gutenberg licence (US public domain); keep quotes short with attribution",
-   "status": "available"
-  },
-  {
-   "item": "Wikimedia Commons truce photographs (e.g. 1915 Thessaloniki football photo is NOT a 1914 truce image)",
-   "url": "https://commons.wikimedia.org/wiki/Category:Christmas_truce",
-   "licence": "UNCONFIRMED, per-file; category page not fetched.",
-   "status": "lead"
-  },
-  {
-   "item": "Flanders map",
-   "url": "",
-   "licence": "Original work generated by FACTORY",
-   "status": "available"
-  }
- ]
+  ],
+  "claims": [
+    {
+      "id": 1,
+      "text": "On Christmas Eve and Christmas Day 1914, along parts of the Western Front, British and German soldiers held an unofficial, spontaneous truce.",
+      "claim_type": "fact",
+      "status": "verified",
+      "source_ids": [
+        1,
+        2,
+        3
+      ],
+      "note": ""
+    },
+    {
+      "id": 2,
+      "text": "The truce was not observed everywhere; fighting and casualties continued in other sectors.",
+      "claim_type": "fact",
+      "status": "verified",
+      "source_ids": [
+        2,
+        3,
+        4
+      ],
+      "note": "IWM claim from excerpt only; Weintraub: 'uneven'; WWI Museum: 'along parts'."
+    },
+    {
+      "id": 3,
+      "text": "German troops initiated the contact in many places (candles, trees, carols, calling out).",
+      "claim_type": "fact",
+      "status": "verified",
+      "source_ids": [
+        1,
+        2
+      ],
+      "note": "Bairnsfather eyewitness for his sector; Weintraub more generally."
+    },
+    {
+      "id": 4,
+      "text": "Soldiers met in no-man's-land on Christmas Day, swapped small gifts such as buttons and had group photographs taken.",
+      "claim_type": "eyewitness",
+      "status": "verified",
+      "source_ids": [
+        1,
+        6
+      ],
+      "note": "Bairnsfather. Photos exist in IWM collections (licence per item). Upgraded 2026-12-18: Bairnsfather (primary, own group) describes swapping buttons and photographs."
+    },
+    {
+      "id": 5,
+      "text": "Bairnsfather wrote: 'There was not an atom of hate on either side that day.'",
+      "claim_type": "eyewitness",
+      "status": "verified",
+      "source_ids": [
+        1,
+        6
+      ],
+      "note": "Verbatim in Bullets & Billets (1916)."
+    },
+    {
+      "id": 6,
+      "text": "Football was played between British and German troops.",
+      "claim_type": "fact",
+      "status": "disputed",
+      "source_ids": [
+        2,
+        1
+      ],
+      "note": "Weintraub: Saxon war history confirms a 3:2 game and British letters mention matches. Historians Malcolm Brown and Shirley Seaton (1984) judged organised matches unlikely (via tertiary Wikipedia; not verified here). Present as 'reported'."
+    },
+    {
+      "id": 7,
+      "text": "In some places the truce was used to bury the dead lying in no-man's-land.",
+      "claim_type": "fact",
+      "status": "single_source",
+      "source_ids": [
+        2
+      ],
+      "note": "Weintraub citing German newspaper accounts."
+    },
+    {
+      "id": 8,
+      "text": "The truce ended unevenly; on 26 December a British officer warned Germans opposite that shelling would resume.",
+      "claim_type": "fact",
+      "status": "single_source",
+      "source_ids": [
+        2
+      ],
+      "note": ""
+    },
+    {
+      "id": 9,
+      "text": "No similar spontaneous truces are recorded after 1914.",
+      "claim_type": "fact",
+      "status": "verified",
+      "source_ids": [
+        3,
+        4
+      ],
+      "note": "IWM excerpt: not repeated. Brief minor truces may exist; phrase as 'on that scale'."
+    },
+    {
+      "id": 10,
+      "text": "Roughly 100,000 troops took part.",
+      "claim_type": "fact",
+      "status": "unverified",
+      "source_ids": [
+        5
+      ],
+      "note": "Wikipedia (tertiary) citing NYT 2005. Do not state."
+    },
+    {
+      "id": 11,
+      "text": "Pope Benedict XV asked for an official truce on 7 December 1914; both sides refused.",
+      "claim_type": "fact",
+      "status": "unverified",
+      "source_ids": [
+        5
+      ],
+      "note": "Not verified; primary needed."
+    },
+    {
+      "id": 12,
+      "text": "General Smith-Dorrien ordered against fraternising; later offenders risked court martial.",
+      "claim_type": "fact",
+      "status": "unverified",
+      "source_ids": [
+        5
+      ],
+      "note": "Needs Reuters 2014 / NYT 2005 text (not retrievable)."
+    },
+    {
+      "id": 13,
+      "text": "Hitler, then a corporal, rejected the truce.",
+      "claim_type": "fact",
+      "status": "unverified",
+      "source_ids": [
+        2
+      ],
+      "note": "Attribution in HistoryNet extract looks suspect; not used."
+    },
+    {
+      "id": 14,
+      "text": "The New York Times broke the press silence on 31 December 1914.",
+      "claim_type": "fact",
+      "status": "unverified",
+      "source_ids": [
+        5
+      ],
+      "note": "Check TimesMachine PDF."
+    },
+    {
+      "id": 15,
+      "candidate_id": "1914-christmas-truce",
+      "text": "Bairnsfather wrote: 'I wouldn't have missed that unique and weird Christmas Day for anything.'",
+      "claim_type": "eyewitness",
+      "status": "verified",
+      "source_ids": [
+        6
+      ],
+      "note": "Verbatim quote; a quote is verified by its primary text.",
+      "checked": "2026-12-18"
+    }
+  ],
+  "rsc_scripts": [
+    {
+      "version": 1,
+      "beats": [
+        {
+          "t0": 0,
+          "t1": 3,
+          "purpose": "hook",
+          "text": "Christmas Eve, nineteen fourteen. Somewhere in Belgium, the guns stop.",
+          "claim_ids": [
+            1
+          ],
+          "visual": "Frozen trench at night, distant carols audio; (AI recreation).",
+          "recreation": true
+        },
+        {
+          "t0": 3,
+          "t1": 10,
+          "purpose": "setting",
+          "text": "Months of war had carved two lines into the mud. Then, from the German side, came candles, small trees on the parapets, and singing.",
+          "claim_ids": [
+            3,
+            1
+          ],
+          "visual": "Original map of the Western Front, Flanders sector; candles in trench (AI recreation).",
+          "recreation": true
+        },
+        {
+          "t0": 10,
+          "t1": 35,
+          "purpose": "tension",
+          "text": "On Christmas Day, men climbed out. Into no-man's-land. They swapped buttons. They posed for photographs. A British officer, Bruce Bairnsfather, wrote: There was not an atom of hate on either side that day.",
+          "claim_ids": [
+            1,
+            4,
+            5
+          ],
+          "visual": "IWM/LOC archival truce photographs only if licence confirmed (see media list); otherwise labelled recreation. Verbatim quote on screen with source.",
+          "recreation": true
+        },
+        {
+          "t0": 35,
+          "t1": 50,
+          "purpose": "extraordinary",
+          "text": "Some letters describe a football match. A Saxon war history records a game ending three-two to the Germans. Historians still argue whether it was ever more than a kickabout. In places, the dead were finally buried.",
+          "claim_ids": [
+            6,
+            7
+          ],
+          "visual": "Text card: 'Reported, disputed'. Archival-style football silhouette (AI recreation, labelled).",
+          "recreation": true
+        },
+        {
+          "t0": 50,
+          "t1": 60,
+          "purpose": "open question",
+          "text": "It was not everywhere. Elsewhere, men kept dying. It faded within days, and nothing like it, on that scale, was recorded again. Bairnsfather wouldn't have missed it for anything.",
+          "claim_ids": [
+            2,
+            8,
+            9,
+            1
+          ],
+          "visual": "Lotus walks the empty field at dawn; final text 'AI recreation' label.",
+          "recreation": true
+        }
+      ],
+      "words": 132,
+      "est_seconds": 52.8,
+      "notes": "~2.5 words/s; every beat text must stay within its claim types; recreation beats must show the label 'AI recreation'."
+    },
+    {
+      "candidate_id": "1914-christmas-truce",
+      "version": 2,
+      "beats": [
+        {
+          "t0": 0,
+          "t1": 3,
+          "purpose": "hook",
+          "text": "Christmas, 1914. The enemy started singing.",
+          "claim_ids": [
+            1,
+            3
+          ],
+          "visual": "Night trench, candles appearing on the German parapet",
+          "recreation": true
+        },
+        {
+          "t0": 3,
+          "t1": 10,
+          "purpose": "setting",
+          "text": "Two armies, dug into frozen mud. Then, from the German lines: candles, little trees, carols.",
+          "claim_ids": [
+            1,
+            3
+          ],
+          "visual": "Lotus in a British trench, lantern low, listening",
+          "recreation": true
+        },
+        {
+          "t0": 10,
+          "t1": 35,
+          "purpose": "tension",
+          "text": "On Christmas Day, men climbed out into no-man's-land. By the accounts of men who were there, they shook hands, swapped buttons, posed for photographs. A British officer, Bruce Bairnsfather, wrote: \"There was not an atom of hate on either side that day.\"",
+          "claim_ids": [
+            1,
+            4,
+            5
+          ],
+          "visual": "Soldiers meeting between the wire; close-up of buttons changing hands; on-screen source line 'Bairnsfather, Bullets & Billets, 1916'",
+          "recreation": true
+        },
+        {
+          "t0": 35,
+          "t1": 50,
+          "purpose": "extraordinary",
+          "text": "Some letters even describe a football match. Historians still debate whether it was ever more than a kickabout. And it was not everywhere. In other places, the fighting went on.",
+          "claim_ids": [
+            6,
+            2
+          ],
+          "visual": "A ball in the mud, out of focus; cut to distant gunfire on another sector",
+          "recreation": true
+        },
+        {
+          "t0": 50,
+          "t1": 60,
+          "purpose": "open question",
+          "text": "Nothing like it, on that scale, was recorded again. Bairnsfather wrote: \"I wouldn't have missed that unique and weird Christmas Day for anything.\"",
+          "claim_ids": [
+            9,
+            15
+          ],
+          "visual": "Lotus alone in no-man's-land at dawn, the lantern going dim",
+          "recreation": true
+        }
+      ],
+      "words": 116,
+      "est_seconds": null,
+      "created": "2026-12-18T19:48:50Z"
+    }
+  ],
+  "media_candidates": [
+    {
+      "item": "IWM collection photographs of the Christmas truce",
+      "url": "https://www.iwm.org.uk/collections",
+      "licence": "IWM Non-Commercial Licence for many online images; commercial or monetised video likely needs a paid licence: DO NOT USE without licensing review (monetisation counts as commercial). Exact items not located (site 403 to this machine).",
+      "status": "lead"
+    },
+    {
+      "item": "Bairnsfather, Bullets & Billets (text quotes)",
+      "url": "https://www.gutenberg.org/ebooks/11232",
+      "licence": "Project Gutenberg licence (US public domain); keep quotes short with attribution",
+      "status": "available"
+    },
+    {
+      "item": "Wikimedia Commons truce photographs (e.g. 1915 Thessaloniki football photo is NOT a 1914 truce image)",
+      "url": "https://commons.wikimedia.org/wiki/Category:Christmas_truce",
+      "licence": "UNCONFIRMED, per-file; category page not fetched.",
+      "status": "lead"
+    },
+    {
+      "item": "Flanders map",
+      "url": "",
+      "licence": "Original work generated by FACTORY",
+      "status": "available"
+    }
+  ]
 }

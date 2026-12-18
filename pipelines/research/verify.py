@@ -29,7 +29,8 @@ def _contradicts(src) -> bool:
 
 
 def source_ids(claim) -> list[int]:
-    v = rdb.jload(claim["source_ids"], []) or []
+    raw = claim["source_ids"]
+    v = raw if isinstance(raw, list) else (rdb.jload(raw, []) or [])  # DB rows hold JSON text; dossiers hold lists
     return [int(x) for x in v if str(x).lstrip("-").isdigit()]
 
 

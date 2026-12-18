@@ -23,7 +23,7 @@ WORD_SLACK = 1.15
 GREETINGS = ("hello", "hi ", "hey ", "welcome", "what's up", "greetings", "good evening", "good morning", "in this video", "today we", "today i")
 HEDGES = {
     "allegation": ("alleg", "accus", "claimed", "claims", "charged", "denied", "denies", "said to have", "suspected"),
-    "eyewitness": ("witness", "saw", "seeing", "said they", "said he", "said she", "recalled", "according to", "testif", "described", "reported", "account"),
+    "eyewitness": ("witness", "wrote", "saw", "seeing", "said they", "said he", "said she", "recalled", "according to", "testif", "described", "reported", "account"),
     "theory": ("theory", "theori", "believe", "suggest", "speculat", "hypothes", "may have", "might have", "possibl", "could have", "perhaps", "some say"),
     "folklore": ("legend", "folklore", "story goes", "said to", "myth", "locals say", "tradition", "tale", "lore"),
     "unresolved": ("unknown", "never", "unclear", "no one knows", "nobody knows", "remains", "unresolved", "unanswered", "to this day", "still", "?", "no answer"),

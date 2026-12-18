@@ -1,0 +1,81 @@
+{
+"url": "https://query.wikidata.org/sparql",
+"body": {
+"head": {
+"vars": [
+"item",
+"itemLabel",
+"desc",
+"sl",
+"year",
+"place"
+]
+},
+"results": {
+"bindings": [
+{
+"item": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q150857"
+},
+"itemLabel": {
+"xml:lang": "en",
+"type": "literal",
+"value": "Bismarck"
+},
+"desc": {
+"xml:lang": "en",
+"type": "literal",
+"value": "1939 Bismarck-class battleship"
+},
+"sl": {
+"datatype": "http://www.w3.org/2001/XMLSchema#integer",
+"type": "literal",
+"value": "59"
+}
+},
+{
+"item": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q35926"
+},
+"itemLabel": {
+"type": "literal",
+"value": "Q35926"
+},
+"desc": {
+"xml:lang": "en",
+"type": "literal",
+"value": "1820 Cherokee-class brig-sloop"
+},
+"sl": {
+"datatype": "http://www.w3.org/2001/XMLSchema#integer",
+"type": "literal",
+"value": "54"
+}
+},
+{
+"item": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q2992278"
+},
+"itemLabel": {
+"xml:lang": "en",
+"type": "literal",
+"value": "Moskva"
+},
+"desc": {
+"xml:lang": "en",
+"type": "literal",
+"value": "1979 Slava-class guided missile cruiser"
+},
+"sl": {
+"datatype": "http://www.w3.org/2001/XMLSchema#integer",
+"type": "literal",
+"value": "52"
+}
+}
+]
+}
+}
+}

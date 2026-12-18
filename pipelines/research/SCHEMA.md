@@ -109,3 +109,12 @@ Each finished item's `grw_packages.metadata` carries:
 - `media_licences`: each asset with its origin and licence, and `ai_generated` true or false.
 
 Platforms: youtube, tiktok and instagram_reels.
+
+## Implementation notes (T-067)
+
+- `rsc_candidates.notes` exists (the schema above refers to it). Automatic rejections write `notes` beginning `auto:`; a later `score` run lifts them if the flag clears.
+- Additive table `rsc_features(candidate_id, key, value JSON, ts)`: `hits` (source-hit counts from LOC, Chronicling America, Internet Archive, NASA, Crossref), `excerpts` ({source id: stored text, used to check quotes}), `media_candidates`.
+- `score_detail` JSON: `label` "heuristic", `criteria` (value, weight, inputs per criterion), `heuristic_total`, `reject_flags`, and the reserved `model_score` and `owner_score` (null until set; when set, `score` takes owner, then model, then heuristic).
+- Claim sources that contradict a claim carry `notes` beginning `contradicts` or `disputes`. Reviewer decisions `disputed` and `false` on a claim are never auto-upgraded.
+- Script beat purposes: hook, setting, tension, extraordinary, outcome (aliases such as "open question" map to outcome). Narration pace constant `WPS = 2.5` words/s for Kokoro af_heart is an Assumption.
+- Platforms in `grw_packages`: `youtube_shorts`, `tiktok`, `youtube_long`, `instagram_reels` (researched stories only). The Instagram caption limit (2,200), hashtag cap (5) and Reels length (3 min) are Assumptions: not verified from Meta's documentation.

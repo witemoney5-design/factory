@@ -1,0 +1,52 @@
+{
+"url": "https://api.crossref.org/works?query.title=shipwreck&rows=2&select=DOI%2Ctitle%2Cissued%2Ccontainer-title%2Ctype",
+"body": {
+"status": "ok",
+"message-type": "work-list",
+"message-version": "1.0.0",
+"message": {
+"facets": {},
+"total-results": 2024,
+"items": [
+{
+"DOI": "10.59704/d23b3b20e150eefe",
+"title": [
+"Shipwreck after Shipwreck"
+],
+"issued": {
+"date-parts": [
+[
+2024,
+3,
+11
+]
+]
+},
+"type": "posted-content"
+},
+{
+"DOI": "10.1007/978-1-349-02632-6_15",
+"title": [
+"Shipwreck"
+],
+"issued": {
+"date-parts": [
+[
+1975
+]
+]
+},
+"container-title": [
+"Michael Bakunin"
+],
+"type": "book-chapter"
+}
+],
+"items-per-page": 2,
+"query": {
+"start-index": 0,
+"search-terms": null
+}
+}
+}
+}

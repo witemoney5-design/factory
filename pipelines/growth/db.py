@@ -15,7 +15,7 @@ SCHEMA = """
 CREATE TABLE IF NOT EXISTS grw_packages(
   item_id TEXT NOT NULL,
   version INTEGER NOT NULL,
-  platform TEXT NOT NULL CHECK(platform IN ('youtube_shorts','tiktok','youtube_long')),
+  platform TEXT NOT NULL CHECK(platform IN ('youtube_shorts','tiktok','youtube_long','instagram_reels')),
   video_path TEXT,
   thumbnail_path TEXT,
   title TEXT NOT NULL,
@@ -62,10 +62,35 @@ CREATE TABLE IF NOT EXISTS grw_performance(
 """
 
 
+def widen_platform_check(con, table: str) -> bool:
+    """Databases created before instagram_reels (T-067) carry a CHECK without it: rebuild the table with the wider CHECK.
+    Returns True when a rebuild happened. Safe to call repeatedly."""
+    row = con.execute("SELECT sql FROM sqlite_master WHERE type='table' AND name=?", (table,)).fetchone()
+    if not row or "instagram_reels" in row[0] or "'youtube_long')" not in row[0]:
+        return False
+    new_sql = row[0].replace("'youtube_long')", "'youtube_long','instagram_reels')", 1).replace(f"CREATE TABLE {table}", f"CREATE TABLE {table}__new", 1)
+    new_sql = new_sql.replace(f"CREATE TABLE IF NOT EXISTS {table}", f"CREATE TABLE {table}__new", 1)
+    idx = [r[0] for r in con.execute("SELECT sql FROM sqlite_master WHERE type='index' AND tbl_name=? AND sql IS NOT NULL", (table,))]
+    con.execute("BEGIN IMMEDIATE")
+    try:
+        con.execute(new_sql)
+        con.execute(f"INSERT INTO {table}__new SELECT * FROM {table}")
+        con.execute(f"DROP TABLE {table}")
+        con.execute(f"ALTER TABLE {table}__new RENAME TO {table}")
+        for q in idx:
+            con.execute(q)
+        con.execute("COMMIT")
+    except Exception:
+        con.execute("ROLLBACK")
+        raise
+    return True
+
+
 def connect() -> sqlite3.Connection:
     """A connection to the shared database with the grw_ tables present (common.HOME is read at call time)."""
     con = common.db()
     con.executescript(SCHEMA)
+    widen_platform_check(con, "grw_packages")
     return con
 
 

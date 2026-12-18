@@ -17,9 +17,10 @@ SUBSYSTEMS = {
     "business": ("pipelines.business.status",),
     "registry": ("pipelines.registry.status", "skills.status", "pipelines.skills.status"),
     "ops": ("pipelines.ops.status",),
+    "research": ("pipelines.research.status",),
 }
 LABELS = {"engine": "Engine: queue and workers", "render": "Render", "growth": "Distribution: reserve and releases",
-          "business": "Business objectives", "registry": "Skill and experiment registry", "ops": "Operations"}
+          "business": "Business objectives", "registry": "Skill and experiment registry", "ops": "Operations", "research": "True-story research"}
 TIMEOUT_S = 3.0
 _overrides: dict = {}  # tests inject fake modules here: name -> callable
 

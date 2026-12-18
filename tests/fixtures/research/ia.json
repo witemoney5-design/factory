@@ -1,0 +1,35 @@
+{
+"url": "https://archive.org/advancedsearch.php?q=title%3A%28%22shipwreck%22%29+AND+%28mediatype%3Atexts+OR+mediatype%3Amovies+OR+mediatype%3Aimage%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=licenseurl&fl%5B%5D=mediatype&rows=2&output=json",
+"body": {
+"responseHeader": {
+"status": 0,
+"QTime": 186,
+"params": {
+"query": "title:&quot;shipwreck&quot; AND (mediatype:texts OR mediatype:movies OR mediatype:image)",
+"qin": "title:(&quot;shipwreck&quot;) AND (mediatype:texts OR mediatype:movies OR mediatype:image)",
+"fields": "identifier,title,date,licenseurl,mediatype",
+"wt": "json",
+"rows": 2,
+"start": 0
+}
+},
+"response": {
+"numFound": 719,
+"start": 0,
+"docs": [
+{
+"identifier": "dickleslieslucka27909gut",
+"licenseurl": "http://www.gnu.org/licenses/gpl.html",
+"mediatype": "texts",
+"title": "Dick Leslie's Luck A Story of Shipwreck and Adventure"
+},
+{
+"date": "2000-01-01T00:00:00Z",
+"identifier": "farallonshipwrec0000lloy_f1w0",
+"mediatype": "texts",
+"title": "Farallon : shipwreck and survival on the Alaska shore"
+}
+]
+}
+}
+}

@@ -2,6 +2,11 @@
 
 Every change to this repository, newest first. Format and rules: [AGENTS.md](AGENTS.md#4-formats).
 
+## 2026-12-18 · Claude · T-067
+- True-story research engine (`pipelines/research/`, stdlib only): rsc_ tables per SCHEMA.md; 30 owner categories with Wikidata queries and keywords; cached, rate-limited connectors (Wikidata, LOC, Chronicling America, Internet Archive, NASA, Crossref, Wikipedia; Reddit and Google Trends report "unavailable: needs API access"); discovery with duplicate detection; deterministic 0-100 heuristic score with stored inputs; verification rule, report and dossier importer; script validator (beats, claim ids, quotes, recreation marks); delivery metadata and Instagram Reels in growth packaging.
+- Touched other tasks' files minimally: growth/db.py and packaging.py (instagram_reels, migration), ops/db.py and ops/inbox.py (instagram_reels platform).
+- Files: pipelines/research/*, pipelines/growth/db.py, pipelines/growth/packaging.py, pipelines/ops/db.py, pipelines/ops/inbox.py, tests/test_research_*.py, tests/fixtures/research/
+
 ## 2026-12-18 · Claude · T-068
 - Three pilot true-story dossiers (1972 Vulović fall, disputed core; 1925 serum run; 1914 Christmas truce) with sourced claims, verification reports, Lotus scripts and media-licence leads. Several claims single_source or unverified and flagged; IWM, NYT, Guardian, Smithsonian unreachable from the build machine.
 - Files: data/research/pilot/*.json, data/research/pilot/*-report.md

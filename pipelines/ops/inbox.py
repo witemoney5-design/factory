@@ -17,7 +17,8 @@ from urllib.parse import urlparse
 from pipelines import common
 from pipelines.ops.db import init_db
 
-PLATFORMS = {"youtube_shorts": "YouTube Shorts", "tiktok": "TikTok", "youtube_long": "YouTube long-form"}
+PLATFORMS = {"youtube_shorts": "YouTube Shorts", "tiktok": "TikTok", "youtube_long": "YouTube long-form",
+             "instagram_reels": "Instagram Reels"}
 REQUEST_KINDS = ("regenerate_package", "regenerate_thumbnail", "revise_video")
 RESERVE_TARGET_DAYS = 7
 CADENCE_KEY = "cadence_videos_per_day"   # owner setting; see controls.py
@@ -34,11 +35,14 @@ PLATFORM_NOTES = {
                "Paste hashtags into the caption; check music rights in the TikTok editor."],
     "youtube_long": ["Set 'Altered or synthetic content' in YouTube Studio when applicable.",
                      "Add chapters in the description when the video has sections."],
+    "instagram_reels": ["Turn on Instagram's 'AI info' label when the video contains realistic AI-generated visuals (Assumption: check the label in the app).",
+                        "Paste the caption and hashtags into the Reels share screen."],
 }
 URL_RULES = {
     "youtube_shorts": re.compile(r"^(www\.|m\.)?youtube\.com$|^youtu\.be$"),
     "youtube_long": re.compile(r"^(www\.|m\.)?youtube\.com$|^youtu\.be$"),
     "tiktok": re.compile(r"^(www\.|m\.|vm\.|vt\.)?tiktok\.com$"),
+    "instagram_reels": re.compile(r"^(www\.)?instagram\.com$|^instagr\.am$"),
 }
 
 
@@ -227,7 +231,7 @@ def validate_url(platform: str, url: str) -> str:
         raise ValueError("paste the full https:// link of the published video")
     host = u.hostname or ""
     if not URL_RULES[platform].match(host):
-        want = "tiktok.com" if platform == "tiktok" else "youtube.com or youtu.be"
+        want = {"tiktok": "tiktok.com", "instagram_reels": "instagram.com"}.get(platform, "youtube.com or youtu.be")
         raise ValueError(f"a {PLATFORMS[platform]} link must be on {want}")
     if len(url) > 500 or (host.endswith("youtu.be") and len(u.path) < 2) or (not host.endswith("youtu.be") and u.path in ("", "/")
                                                                            and "v=" not in u.query):

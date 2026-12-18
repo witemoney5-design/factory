@@ -1,6 +1,6 @@
 """Publishing packages for the owner's manual uploads (CONTRACT.md "Manual publishing mode"). FACTORY never uploads.
 
-Deterministic code, no model calls. Per finished production and platform (youtube_shorts, tiktok, youtube_long):
+Deterministic code, no model calls. Per finished production and platform (youtube_shorts, tiktok, youtube_long, and instagram_reels for researched true stories):
 title plus 2-4 alternatives, description, hashtags, suggested pinned comment, platform metadata, recommended posting
 time with its basis, a thumbnail, and checks. Each run writes one new version (all platforms) into grw_packages.
 
@@ -30,14 +30,18 @@ from pathlib import Path
 from pipelines import common
 from pipelines.growth import db as gdb, media, stories, thumbnails, timing
 
-PLATFORMS = ("youtube_shorts", "tiktok", "youtube_long")
+PLATFORMS = ("youtube_shorts", "tiktok", "youtube_long", "instagram_reels")
 LIMITS = {  # Verified (see module docstring)
     "youtube_shorts": {"title": 100, "description": 5000, "max_duration_s": 180},
     "youtube_long": {"title": 100, "description": 5000},
     "tiktok": {"title": 100, "description": 2200, "max_duration_s": 600, "all_creators_duration_s": 180},
+    # Assumption (T-067): Instagram caption limit 2,200 characters and Reels up to 3 minutes are widely reported but were not
+    # confirmed on Meta's own documentation (developers.facebook.com answered with a redirect only). Verify before relying on them.
+    "instagram_reels": {"title": 100, "description": 2200, "max_duration_s": 180},
 }
 # Assumption: the TikTok "title" here is the caption's first line; 100 characters keeps it whole on screen.
-HASHTAG_CAP = {"youtube_shorts": 3, "youtube_long": 3, "tiktok": 5}   # Assumption: few and relevant
+HASHTAG_CAP = {"youtube_shorts": 3, "youtube_long": 3, "tiktok": 5, "instagram_reels": 5}   # Assumption: few and relevant (Instagram: not verified from Meta docs)
+CAPTION_PLATFORMS = ("tiktok", "instagram_reels")   # caption-style: first line is the title, '<' and '>' are fine
 GENRE_TAGS = {  # Assumption: plain genre tags a viewer would search for; no generic reach tags
     "horror": ["#horror", "#horrorstory", "#scarystories"],
     "scifi": ["#scifi", "#sciencefiction", "#scifistory"],
@@ -48,11 +52,12 @@ GENRE_TAGS = {  # Assumption: plain genre tags a viewer would search for; no gen
     "myth": ["#mythology", "#folklore", "#legend"],                    # myth-history without sources
     "philosophical": ["#philosophy", "#whatif", "#thoughtexperiment"],
     "comedy-adventure": ["#comedy", "#funnystory", "#ghoststory"],
+    "true-story": ["#truestory", "#truestories", "#history"],          # T-067 researched stories (sources and verification report)
 }
 COMMON_TAGS = ["#shortstory", "#animation", "#storytelling"]
 BANNED_TAGS = {"#fyp", "#foryou", "#foryoupage", "#viral", "#trending", "#xyzbca", "#explore", "#blowthisup"}
 GENRE_WORD = {"horror": "Horror", "scifi": "Sci-Fi", "dark-fantasy": "Dark Fantasy", "mystery": "Mystery", "emotional": "Emotional",
-              "myth-history": "History", "myth": "Myth", "philosophical": "What-If", "comedy-adventure": "Comedy"}
+              "myth-history": "History", "myth": "Myth", "philosophical": "What-If", "comedy-adventure": "Comedy", "true-story": "True Story"}
 FRAMING = {"a", "an", "the", "short", "story", "stories", "episode", "series", "part", "and", "of", "in", "horror", "sci-fi", "scifi",
            "dark", "fantasy", "mystery", "emotional", "history", "myth", "what-if", "comedy", "philosophical", "told", "by", "lotus"}
 STOP = {"a", "an", "the", "and", "or", "of", "to", "in", "on", "at", "for", "with", "from", "by", "is", "it", "its", "his", "her",
@@ -74,8 +79,10 @@ PINNED = {  # Assumption: one genuine question per genre (no requests to like, f
     "myth-history": "Which detail surprised you most?",
     "philosophical": "What would you choose?",
     "comedy-adventure": "What should he try next?",
+    "true-story": "Which detail surprised you most?",
 }
 DISCLOSURE_TEXT = "Visuals and narration were made with AI tools."
+RECREATION_TEXT = "Contains AI-generated recreations."   # T-067: required in the description when any beat is a recreation
 
 
 # ---------------------------------------------------------------- words and grounding
@@ -156,7 +163,9 @@ def title_candidates(spec: dict, platform: str) -> list[str]:
     out = [t]
     if 15 <= len(hook1) <= 95:
         out.append(hook1.rstrip("."))
-    if gw:
+    if gw and tag_genre(spec) == "true-story":
+        out.append(f"{t} | A True Story")
+    elif gw:
         art = "An" if gw[0] in "AEIOU" else "A"
         out.append(f"{t} | {art} {gw} Short Story" if not s else f"{t} | {gw} Series")
     else:
@@ -220,7 +229,7 @@ def description(spec: dict, platform: str, tags: list[str], *, duration: float, 
     label = stories.series_label(spec)
     nxt = stories.next_episode(spec)
     lines = []
-    if platform == "tiktok":
+    if platform in CAPTION_PLATFORMS:
         lines.append(stories.first_sentence(spec.get("hook", "")) or spec["title"])
         if spec.get("logline"):
             lines.append(spec["logline"])
@@ -233,8 +242,10 @@ def description(spec: dict, platform: str, tags: list[str], *, duration: float, 
     if spec.get("sources"):
         lines.append("Sources: " + "; ".join(str(s) for s in spec["sources"][:5]))
     else:
-        lines.append("An original story told by Lotus." if platform != "tiktok" else "Original story, told by Lotus.")
+        lines.append("An original story told by Lotus." if platform not in CAPTION_PLATFORMS else "Original story, told by Lotus.")
     lines.append(DISCLOSURE_TEXT)
+    if (spec.get("research") or {}).get("has_recreation"):
+        lines.append(RECREATION_TEXT)
     ch = _chapters(tl, duration) if platform == "youtube_long" else ""
     if ch:
         lines += ["", ch]
@@ -280,6 +291,15 @@ def metadata(spec: dict, platform: str, probe: dict, thumb: dict, slot: dict, *,
         if is_short:
             md["shorts_eligible"] = {"ok": probe["duration_s"] <= 180 and probe["height"] >= probe["width"],
                                      "rule": "Verified: up to 3 minutes, square or vertical (https://support.google.com/youtube/answer/12779649)"}
+    elif platform == "instagram_reels":
+        md["ai_disclosure"] = {
+            "setting": "Instagram share screen: add the 'AI info' label when the video has realistic AI-generated visuals",
+            "recommendation": "On (Assumption: conservative choice; the exact label name and availability vary by app version and were not verified on Meta's documentation).",
+            "source": "Assumption: not verified from Meta documentation"}
+        md["caption_limit"] = {"characters": LIMITS["instagram_reels"]["description"], "hashtag_cap": HASHTAG_CAP["instagram_reels"],
+                               "label": "Assumption: not verified from Meta documentation"}
+        md["duration_ok"] = {"ok": probe["duration_s"] <= LIMITS["instagram_reels"]["max_duration_s"],
+                             "rule": "Assumption: Reels up to 3 minutes (not verified from Meta documentation)"}
     else:
         md["ai_disclosure"] = {
             "setting": "TikTok post settings: 'AI-generated content' label ON (API field post_info.is_aigc)",
@@ -292,6 +312,13 @@ def metadata(spec: dict, platform: str, probe: dict, thumb: dict, slot: dict, *,
         md["duration_ok"] = {"ok": probe["duration_s"] <= LIMITS["tiktok"]["all_creators_duration_s"],
                              "rule": "Verified: all creators can post 3-minute videos; some 5 or 10 minutes "
                                      "(https://developers.tiktok.com/doc/content-posting-api-media-requirements)"}
+    r = spec.get("research")
+    if r:   # T-067: what the owner needs to check and cite (pipelines/research/delivery.py builds spec["research"])
+        md["sources"] = list(spec.get("sources") or [])
+        md["verification_report"] = r.get("verification_report")
+        md["media_licences"] = list(r.get("media_licences") or [])
+        md["contains_ai_recreations"] = bool(r.get("has_recreation"))
+        md["research_candidate"] = r.get("candidate_id")
     if spec.get("dry_run") or spec.get("demo"):
         md["do_not_publish"] = "Dry run / demo package: not for publication."
     md["inspection"] = {"ok": inspection.get("ok"), "source": inspection.get("source")}
@@ -345,10 +372,11 @@ def item(item_id: str) -> dict | None:
     return d
 
 
-def platforms_for(probe: dict) -> list[str]:
+def platforms_for(probe: dict, spec: dict | None = None) -> list[str]:
     vertical = probe["height"] >= probe["width"]
     if vertical and probe["duration_s"] <= LIMITS["youtube_shorts"]["max_duration_s"]:
-        return ["youtube_shorts", "tiktok"]
+        # Instagram Reels is offered for researched true stories only (spec["research"], T-067)
+        return ["youtube_shorts", "tiktok"] + (["instagram_reels"] if (spec or {}).get("research") else [])
     plats = ["youtube_long"]
     if probe["duration_s"] <= LIMITS["tiktok"]["all_creators_duration_s"]:
         plats.append("tiktok")
@@ -384,7 +412,7 @@ def build(item_id: str, video: str | Path | None = None, story: str | Path | dic
         insp = inspection or inspection_for(con, [str(src), str(Path(video))])
         version = gdb.next_version(con, item_id)
         prev = gdb.latest_packages(con, item_id).get(item_id, {})
-        plats = platforms_for(probe)
+        plats = platforms_for(probe, spec)
         tl = stories.timeline(spec)
         # media inside FACTORY_HOME/packages so the inbox may serve it (pipelines/ops/inbox.py media_roots)
         pkg_dir = common.HOME / "packages" / item_id
@@ -423,12 +451,18 @@ def build(item_id: str, video: str | Path | None = None, story: str | Path | dic
                 "inspection": insp,
                 "title": tchecks[title],
                 "alternatives": {"ok": len(alts) >= 2, "count": len(alts), "rejected": {c: v["failures"] for c, v in tchecks.items() if not v["ok"]}},
-                "description": text_checks(desc, spec, kind="tiktok_caption" if p == "tiktok" else "description", limit=LIMITS[p]["description"]),
+                "description": text_checks(desc, spec, kind="tiktok_caption" if p in CAPTION_PLATFORMS else "description", limit=LIMITS[p]["description"]),
                 "hashtags": hashtag_checks(tags, spec, p),
                 "pinned_comment": text_checks(pin, spec, kind="pinned"),
                 "thumbnail": th["checks"],
                 "ai_disclosure_in_description": {"ok": DISCLOSURE_TEXT in desc},
             }
+            rs = spec.get("research")
+            if rs:   # T-067: a researched story must ship its sources, its report and honest labels
+                checks["sources_listed"] = {"ok": bool(spec.get("sources")) and "Sources:" in desc}
+                checks["verification_report"] = {"ok": bool(rs.get("verification_report")) and Path(str(rs["verification_report"])).exists()}
+                if rs.get("has_recreation"):
+                    checks["recreation_disclosed"] = {"ok": RECREATION_TEXT in desc}
             if p == "youtube_shorts":
                 checks["shorts_format"] = {"ok": probe["duration_s"] <= 180 and probe["height"] >= probe["width"],
                                            "duration_s": probe["duration_s"]}

@@ -1,0 +1,343 @@
+{
+"url": "https://www.loc.gov/collections/chronicling-america/?q=Nome+serum+diphtheria&fo=json&c=2&dl=page",
+"body": {
+"pagination": {
+"current": 1,
+"first": null,
+"from": 1,
+"last": "https://www.loc.gov/collections/chronicling-america/?c=2&dl=page&fo=json&q=nome+serum+diphtheria&sp=4",
+"next": "https://www.loc.gov/collections/chronicling-america/?c=2&dl=page&fo=json&q=nome+serum+diphtheria&sp=2",
+"of": 124,
+"page_list": [
+{
+"number": 1,
+"url": null
+},
+{
+"number": 2,
+"url": "https://www.loc.gov/collections/chronicling-america/?c=2&dl=page&fo=json&q=nome+serum+diphtheria&sp=2"
+},
+{
+"number": 3,
+"url": "https://www.loc.gov/collections/chronicling-america/?c=2&dl=page&fo=json&q=nome+serum+diphtheria&sp=3"
+},
+{
+"number": "...",
+"url": "https://www.loc.gov/collections/chronicling-america/?c=2&dl=page&fo=json&q=nome+serum+diphtheria&sp=4"
+}
+],
+"perpage": 2,
+"perpage_options": [
+20,
+40,
+80,
+160
+],
+"previous": null,
+"results": "1 - 2",
+"to": 2,
+"total": 62
+},
+"results": [
+{
+"access_restricted": false,
+"aka": [
+"http://www.loc.gov/resource/sn83045462/1925-01-31/ed-1/?sp=2"
+],
+"batch": [
+"dlc_dorsey_ver02"
+],
+"campaigns": [],
+"composite_location": [
+"0/united states/",
+"1/united states/district of columbia/",
+"3/united states/district of columbia/washington/"
+],
+"contributor": [
+"library of congress, washington, dc"
+],
+"date": "1925-01-31",
+"dates": [
+"1925-01-31"
+],
+"description": "['2 HIGH TRIBUTE PAID KELLOGG IN ADIEU Brilliant Farewell Dinner At tended by British Officials and Diplomats Pt th AMoelntHl lr LONDON January SI A brilliant farewell dinner w given by the Pilgrims C",
+"digitized": true,
+"extract_timestamp": "2020-09-15T06:59:49.112Z",
+"group": [
+"ndnp/dlc-2017_2017",
+"library-of-congress-washington-dc-awardee-6"
+],
+"hassegments": false,
+"id": "http://www.loc.gov/resource/sn83045462/1925-01-31/ed-1/?sp=2",
+"image_url": "['https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_dorsey_ver02:data:sn83045462:00280657670:1925013101:0629/full/pct:3.125/0/default.jpg#h=260&w=204', 'https://tile.loc.gov/image-se",
+"index": 1,
+"language": [
+"english"
+],
+"location": [
+"district of columbia",
+"washington",
+"washington d.c.",
+"united states"
+],
+"location_city": [
+"washington"
+],
+"location_country": [
+"united states"
+],
+"location_state": [
+"district of columbia"
+],
+"mime_type": [
+"image/jp2",
+"application/pdf",
+"text/xml",
+"image/jpeg",
+"image/jpeg",
+"image/jpeg",
+"application/json",
+"text/plain"
+],
+"number": [
+"0000000002",
+"sn83045462",
+"5",
+"7",
+"8",
+"6",
+"2",
+"1",
+"0"
+],
+"number_edition": [
+"1"
+],
+"number_lccn": [
+"sn83045462"
+],
+"number_page": [
+"0000000002"
+],
+"number_reel": [
+"0",
+"0",
+"2",
+"8",
+"0",
+"6",
+"5",
+"7",
+"6",
+"7",
+"0"
+],
+"online_format": [
+"image",
+"pdf",
+"online text"
+],
+"original_format": [
+"newspaper"
+],
+"other_title": [
+"Sunday star",
+"Star"
+],
+"page_id": "sn83045462-1925-01-31-ed-1-0629",
+"partof": [
+"serial and government publications division",
+"evening star (washington, d.c.) 1854-1972",
+"chronicling america"
+],
+"partof_collection": [
+"chronicling america"
+],
+"partof_division": [
+"serial and government publications division"
+],
+"partof_title": [
+"evening star (washington, d.c.) 1854-1972"
+],
+"publication_frequency": [
+"daily"
+],
+"resources": [
+{
+"files": 1,
+"url": "https://www.loc.gov/resource/sn83045462/1925-01-31/ed-1/?sp=2"
+}
+],
+"segmentof": [
+"http://www.loc.gov/resource/sn83045462/1925-01-31/ed-1/"
+],
+"shelf_id": "02",
+"site": [
+"chroniclingamerica"
+],
+"subject": [
+"district of columbia",
+"united states",
+"washington (d.c.)",
+"washington",
+"newspapers"
+],
+"timestamp": "2022-10-24T17:31:45.306Z",
+"title": "Image 2 of Evening star (Washington, D.C.), January 31, 1925",
+"type": [
+"segment"
+],
+"url": "https://www.loc.gov/resource/sn83045462/1925-01-31/ed-1/?sp=2&q=nome+serum+diphtheria",
+"word_coordinates_url": "https://tile.loc.gov/text-services/word-coordinates-service?format=alto_xml&segment=%2Fservice%2Fndnp%2Fdlc%2Fbatch_dlc_dorsey_ver02%2Fdata%2Fsn83045462%2F00280657670%2F1925013101%2F0629.xml&q=nome+serum+diphtheria&relevant_snippet=1"
+},
+{
+"access_restricted": false,
+"aka": [
+"http://www.loc.gov/resource/sn83045462/1933-04-02/ed-1/?sp=73"
+],
+"batch": [
+"dlc_1chagall_ver01"
+],
+"campaigns": [],
+"composite_location": [
+"0/united states/",
+"1/united states/district of columbia/",
+"3/united states/district of columbia/washington/"
+],
+"contributor": [
+"library of congress, washington, dc"
+],
+"date": "1933-04-02",
+"dates": [
+"1933-04-02"
+],
+"description": "['eluded some of the best talent obtainable In deed there was so much talent that some of the characters were taken by different persons from day to day throughout the week On Monday the opening night",
+"digitized": true,
+"extract_timestamp": "2020-09-15T06:36:47.012Z",
+"group": [
+"ndnp/dlc-2018_2019",
+"library-of-congress-washington-dc-awardee-7"
+],
+"hassegments": false,
+"id": "http://www.loc.gov/resource/sn83045462/1933-04-02/ed-1/?sp=73",
+"image_url": "['https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_1chagall_ver01:data:sn83045462:00280601020:1933040201:0155/full/pct:6.25/0/default.jpg#h=399&w=263', 'https://tile.loc.gov/image-s",
+"index": 2,
+"language": [
+"english"
+],
+"location": [
+"district of columbia",
+"washington",
+"washington d.c.",
+"united states"
+],
+"location_city": [
+"washington"
+],
+"location_country": [
+"united states"
+],
+"location_state": [
+"district of columbia"
+],
+"mime_type": [
+"image/jp2",
+"application/pdf",
+"text/xml",
+"image/jpeg",
+"image/jpeg",
+"application/json",
+"text/plain"
+],
+"number": [
+"sn83045462",
+"8",
+"6",
+"2",
+"1",
+"0",
+"0000000073"
+],
+"number_edition": [
+"1"
+],
+"number_lccn": [
+"sn83045462"
+],
+"number_page": [
+"0000000073"
+],
+"number_reel": [
+"0",
+"0",
+"2",
+"8",
+"0",
+"6",
+"0",
+"1",
+"0",
+"2",
+"0"
+],
+"online_format": [
+"image",
+"pdf",
+"online text"
+],
+"original_format": [
+"newspaper"
+],
+"other_title": [
+"Sunday star",
+"Star"
+],
+"page_id": "sn83045462-1933-04-02-ed-1-0155",
+"partof": [
+"serial and government publications division",
+"evening star (washington, d.c.) 1854-1972",
+"chronicling america"
+],
+"partof_collection": [
+"chronicling america"
+],
+"partof_division": [
+"serial and government publications division"
+],
+"partof_title": [
+"evening star (washington, d.c.) 1854-1972"
+],
+"publication_frequency": [
+"daily"
+],
+"resources": [
+{
+"files": 1,
+"url": "https://www.loc.gov/resource/sn83045462/1933-04-02/ed-1/?sp=73"
+}
+],
+"segmentof": [
+"http://www.loc.gov/resource/sn83045462/1933-04-02/ed-1/"
+],
+"shelf_id": "73",
+"site": [
+"chroniclingamerica"
+],
+"subject": [
+"district of columbia",
+"united states",
+"washington (d.c.)",
+"washington",
+"newspapers"
+],
+"timestamp": "2022-10-24T16:04:43.162Z",
+"title": "Image 73 of Evening star (Washington, D.C.), April 2, 1933",
+"type": [
+"segment"
+],
+"url": "https://www.loc.gov/resource/sn83045462/1933-04-02/ed-1/?sp=73&q=nome+serum+diphtheria",
+"word_coordinates_url": "https://tile.loc.gov/text-services/word-coordinates-service?format=alto_xml&segment=%2Fservice%2Fndnp%2Fdlc%2Fbatch_dlc_1chagall_ver01%2Fdata%2Fsn83045462%2F00280601020%2F1933040201%2F0155.xml&q=nome+serum+diphtheria&relevant_snippet=1"
+}
+]
+}
+}

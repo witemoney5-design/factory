@@ -110,7 +110,7 @@ CREATE INDEX IF NOT EXISTS ops_requests_item ON ops_requests(item_id, status);
 CREATE TABLE IF NOT EXISTS ops_publications(
   id INTEGER PRIMARY KEY,
   item_id TEXT NOT NULL,
-  platform TEXT NOT NULL CHECK(platform IN ('youtube_shorts','tiktok','youtube_long')),
+  platform TEXT NOT NULL CHECK(platform IN ('youtube_shorts','tiktok','youtube_long','instagram_reels')),
   url TEXT NOT NULL,
   published_at TEXT NOT NULL,
   actor TEXT NOT NULL,
@@ -121,7 +121,7 @@ CREATE INDEX IF NOT EXISTS ops_publications_item ON ops_publications(item_id, pl
 CREATE TABLE IF NOT EXISTS ops_manual_stats(
   id INTEGER PRIMARY KEY,
   item_id TEXT NOT NULL,
-  platform TEXT NOT NULL CHECK(platform IN ('youtube_shorts','tiktok','youtube_long')),
+  platform TEXT NOT NULL CHECK(platform IN ('youtube_shorts','tiktok','youtube_long','instagram_reels')),
   observed_at TEXT NOT NULL,
   views INTEGER, likes INTEGER, comments INTEGER, shares INTEGER, saves INTEGER,
   avg_view_duration_s REAL, avg_percent_viewed REAL, followers_gained INTEGER,
@@ -145,6 +145,9 @@ CREATE TABLE IF NOT EXISTS ops_inbox_events(
 def init_db(con=None):
     con = con or common.db()
     con.executescript(SCHEMA)
+    from pipelines.growth.db import widen_platform_check   # T-067: instagram_reels on databases created earlier
+    for t in ("ops_publications", "ops_manual_stats"):
+        widen_platform_check(con, t)
     return con
 
 
